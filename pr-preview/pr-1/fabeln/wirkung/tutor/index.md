@@ -163,11 +163,11 @@ Du kannst jetzt eine Fabel mit allen drei Fragen der Lupe lesen: Was sagt sie (d
 
 ### Aufgabe wirkung-hund
 
-- Aufgabe: Phaedrus 1,4,1: Āmittit meritō proprium / quī aliēnum appetit (Überkreuzstellung). Welche Deutung passt zu dieser Stelle?
+- Aufgabe: Phaedrus 1,4,1: Āmittit meritō proprium quī aliēnum appetit (Überkreuzstellung). Welche Deutung passt zu dieser Stelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Überkreuzstellung macht jeden Satz schöner. – Das passt auf jeden Text und nennt nichts von dieser Stelle.
-  - ✗ Die Überkreuzstellung zeigt, dass das Fremde wertvoller ist als das Eigene. – Die Lehre sagt das Gegenteil, wer Fremdes will, verliert das Eigene.
+  - ✗ Die Überkreuzstellung zeigt, dass das Fremde wertvoller ist als das Eigene. – Über den Wert sagt die Lehre nichts. Sie sagt: Wer Fremdes will, verliert das Eigene.
   - ✓ proprium und aliēnum stehen in der Mitte nah beieinander; so springt ins Auge, dass man das Eigene verliert, weil man das Fremde will. – Die Deutung nennt die Wörter und sagt, was die Stellung hier zeigt.
 - Lösung: proprium und aliēnum stehen in der Mitte nah beieinander; so springt ins Auge, dass man das Eigene verliert, weil man das Fremde will.
 - Erklärung: Eine passende Deutung nennt Wörter der Stelle und ihre Wirkung genau hier.

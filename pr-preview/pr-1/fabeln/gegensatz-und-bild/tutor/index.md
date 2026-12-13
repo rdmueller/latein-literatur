@@ -62,7 +62,7 @@ Interaktiv: Phaedrus, Fabeln 1,1,2–3: *sitī compulsī. Superior stābat lupus
 Eine **Steigerung (Klimax)** braucht mindestens drei Stufen (Glieder), und jede geht weiter als die davor. Der Frosch
 aus Phaedrus 1,24 bläst sich auf, stärker, bis er platzt. In einem selbst gebauten Satz:
 
-Interaktiv: Selbst gebaut, frei nach Phaedrus 1,24: *Rāna sē īnflat, magis sē īnflat, rumpitur.* – „Der Frosch bläst sich auf, bläst sich stärker auf, platzt.“ Markiert als Steigerung (Klimax), grün, dick unterstrichen, Stufen 1, 2, 3: **īnflat** (1), **magis sē īnflat** (2), **rumpitur** (3).
+Interaktiv: Selbst gebaut, frei nach Phaedrus 1,24: *Rāna sē īnflat, magis sē īnflat, rumpitur.* – „Der Frosch bläst sich auf, bläst sich stärker auf, platzt.“ Markiert als Steigerung (Klimax), grün, dick unterstrichen, Stufen 1, 2, 3: **sē īnflat** (1), **magis sē īnflat** (2), **rumpitur** (3).
 
 Berühmt ist Caesars Meldung nach einem schnellen Sieg im Jahr 47 v. Chr. Nebenbei ist sie auch ein gleicher Anlaut (v, gesprochen w):
 
@@ -187,8 +187,8 @@ Nr. | Aufgabe | Stelle | Lösung | F1
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Agnus bibit, lupus bibit. – „Das Lamm trinkt, der Wolf trinkt.“ – Zwei Glieder, gleich stark. Eine Steigerung braucht drei Stufen, die stärker werden.
-  - ✓ Lupus clāmat, minātur, agnum necat. – „Der Wolf schreit, droht, tötet das Lamm.“ – Drei Stufen, jede geht weiter als die davor.
-  - ✗ Lupus agnum necat, minātur, clāmat. – „Der Wolf tötet das Lamm, droht, schreit.“ – Drei Stufen, aber sie werden schwächer: Nach dem Töten kommt nur noch Drohen und Schreien.
-- Lösung: Lupus clāmat, minātur, agnum necat. – „Der Wolf schreit, droht, tötet das Lamm.“
-- Erklärung: Nur in clāmat – minātur – necat wird jede Stufe stärker; dieselben Wörter rückwärts steigern nicht.
+  - ✓ Rāna bibit, plūs bibit, plūrimum bibit. – „Der Frosch trinkt, trinkt mehr, trinkt am meisten.“ – Drei Stufen, jede geht weiter als die davor.
+  - ✗ Rāna plūrimum bibit, plūs bibit, bibit. – „Der Frosch trinkt am meisten, trinkt mehr, trinkt.“ – Drei Stufen, aber sie werden schwächer statt stärker.
+- Lösung: Rāna bibit, plūs bibit, plūrimum bibit. – „Der Frosch trinkt, trinkt mehr, trinkt am meisten.“
+- Erklärung: Nur in bibit – plūs bibit – plūrimum bibit wird jede Stufe stärker; dieselben Stufen rückwärts steigern nicht.
 - Link: [../?via=tutor#klimax-erkennen](../?via=tutor#klimax-erkennen)

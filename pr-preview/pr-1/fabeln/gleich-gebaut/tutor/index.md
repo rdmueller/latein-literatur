@@ -56,7 +56,7 @@ Nach dieser Seite erkennst du drei Stilmittel, bei denen es auf die Reihenfolge 
 
 ### Reihenfolge der Satzglieder
 
-Interaktiv: Phaedrus, Fabeln 1,4,1: *Āmittit meritō proprium / quī aliēnum appetit.* – „Zu Recht verliert sein Eigenes, wer Fremdes haben will.“ Markiert als Überkreuzstellung (Chiasmus), indigo, unterstrichen, Buchstaben: āmittit (a, Prädikat), proprium (b, Objekt), aliēnum (b, Objekt), appetit (a, Prädikat).
+Interaktiv: Phaedrus, Fabeln 1,4,1: *Āmittit meritō proprium quī aliēnum appetit.* – „Zu Recht verliert sein Eigenes, wer Fremdes haben will.“ Markiert als Überkreuzstellung (Chiasmus), indigo, unterstrichen, Buchstaben: āmittit (a, Prädikat), proprium (b, Objekt), aliēnum (b, Objekt), appetit (a, Prädikat).
 
 Wir vergleichen immer die **Satzglieder**: Subjekt, Prädikat, Objekt, Adverbiale. Hier steht a b, dann b a –
 über Kreuz wie der Buchstabe X. Das heißt **Überkreuzstellung (Chiasmus)**. Stehen die Satzglieder in
