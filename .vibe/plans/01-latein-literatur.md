@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -51,6 +51,24 @@ eigenes Urteil über die Wirkung mit Textbelegen.
   Latein), Klang und Betonung nur über Markierungen.
 
 ## Notes
+
+### Vorgaben des Creators nach Checkpoint (a)
+
+- Definitionen: Metapher = übertragener Ausdruck ohne „wie“ (mit „wie“: Vergleich); Klimax = Steigerung über
+  mindestens drei Glieder; Antithese = Gegenüberstellung gegensätzlicher Begriffe; Ellipse = Auslassung eines leicht
+  ergänzbaren Wortes, oft *est/sunt*; Trikolon = drei gleichartige Glieder; Alliteration = gleicher Anlaut von
+  mindestens zwei Inhaltswörtern in enger Folge (kleine Wörter dazwischen erlaubt); Parallelismus/Chiasmus: Ebene
+  festlegen und dabei bleiben → **Ebene: Satzglieder** (guess; Schulpraxis, passt zum Satzbild von #532).
+- Überlappungen: Markieren fragt nur nach einem Stilmittel; Wortmenge eindeutig, strittige Stellen weglassen; die
+  Lösung nennt weitere Stilmittel derselben Stelle.
+- Textgrundlage: jede Stelle mit einer zweiten Quelle (la.wikisource oder Perseus) abgleichen, Ausgabe nennen, bei
+  Abweichung Lesart begründen (z. B. 1,13 *fere/serae*).
+- Klimax 1,5 nur mit gelesener Quelle, sonst Aufzählung; selbst gebaute Übungssätze „frei nach Phaedrus“ erlaubt,
+  wenn gekennzeichnet.
+- Pro-/Epimythion jeder Fabel am Text prüfen (1,1 Epimythion, 1,24 Promythion, 4,3 Epimythion).
+- Originalverse immer mit vollständiger eigener Übersetzung und Glossen; Ziel ist Erkennen, nicht Übersetzen.
+- Suchwörter: „Stilmittel Latein“, „Phaedrus Fabeln“, „Stilmittel erkennen Klasse 8“, „Latein Lektüre Fabel“,
+  „Phaedrus Latein“, „Wolf und Lamm Latein“.
 
 ### Fach, Bausteine, Kapitel
 
@@ -168,9 +186,10 @@ eigenes Urteil über die Wirkung mit Textbelegen.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Ja, Recherche und Plan sind bestätigt: zwei Seiten je Stilmittel-Baustein, die drei eigenen Bausteine, Ella und Jonas (erfunden, 14), grades [7, 8, 9]. Go für Code: Muster (LupenText + Kartei, Markieren, Seite 2) → Checkpoint (b).
 
 ### Answers
 
@@ -207,20 +226,21 @@ Aus dem Bauauftrag des Creators (#538), in seinen Worten:
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja, Recherche und Plan sind bestätigt: zwei Seiten je Stilmittel-Baustein, die drei eigenen Bausteine, Ella und Jonas (erfunden, 14), grades [7, 8, 9]. Go für Code.
 
 ### Content method
 
@@ -319,12 +339,21 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Bausteine LupenText und Kartei bauen, mit Unit-Tests (Marken mit Farbe und Linie/Form, Legende, Tastatur, 360 px)
+- [ ] Übungsbaustein Markieren mit Logik-Modul und Tests bauen (Wörter antippen, Wortmenge prüfen, Rückmeldungen nach typischem Fehler)
+- [ ] Musterseite fabeln/gleiche-laute (Alliteration, Anapher) komplett bauen, mit belege.yaml; zeigt LupenText, Markieren, Kartei
+<!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Wiederholungsseite fabeln/das-brauchst-du (Textsorten, Gliedern, Deuten, KNG) bauen
+- [ ] Seite fabeln/fabel (Tiere mit einer Lehre: Promythion, Epimythion, Wirkungs-Lupe) bauen
+- [ ] Seite fabeln/gegensatz-und-bild (Antithese, Klimax, Metapher) bauen
+- [ ] Seite fabeln/getrennt-und-doch-zusammen (Hyperbaton über KNG, Ellipse) bauen
+- [ ] Seite fabeln/gleich-gebaut (Parallelismus, Chiasmus, Trikolon) bauen
+- [ ] Seite fabeln/wirkung (Wirkung deuten, eigenes Urteil mit open-task und scope) bauen
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
