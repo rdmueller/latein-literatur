@@ -417,6 +417,24 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Die Wirkungs-Lupe: Literatur lesen und deuten"
+subject: latein
+grades: [7, 8, 9]
+summary: >-
+  Lateinische Fabeln des Phaedrus unter der Wirkungs-Lupe: Was sagt der Text, wie ist er gemacht, was soll er bei
+  den Lesern bewirken? Die Lernenden finden die Lehre einer Fabel, erkennen zehn Stilmittel im markierten
+  Originaltext, sammeln sie in einer Stilmittel-Kartei und begründen am Ende ein eigenes Urteil über die Wirkung.
+url: https://rdmueller.github.io/latein-literatur/
+keywords: [Stilmittel Latein, Phaedrus Fabeln, Stilmittel erkennen Klasse 8, Latein Lektüre Fabel, Phaedrus Latein, Wolf und Lamm Latein]
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-literatur
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
