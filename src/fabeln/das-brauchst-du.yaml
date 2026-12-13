@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Textsorten, einen Text gliedern, einen Text deuten und die KNG-Regel."
+recap: [latein/textsorten-erkennen, latein/text-gliedern, latein/text-deuten, latein/kng-kongruenz]
+scope: |
+  Wiederholung von vier Fähigkeiten, die das Kapitel voraussetzt und nicht selbst übt. Textsorten: Erzählung, Dialog,
+  Brief und Rede an ihren Merkmalen unterscheiden. Text gliedern und wiedergeben: einen Text in Abschnitte teilen und
+  den Inhalt mit eigenen Worten sagen. Text deuten und bewerten: zu einer Aussage eines Textes begründet Stellung
+  nehmen, mit einem Textbeleg, und sie mit heute vergleichen. KNG-Kongruenz: Ein Adjektiv gehört zu dem Substantiv, mit
+  dem es in Kasus, Numerus und Genus übereinstimmt, auch wenn andere Wörter dazwischen stehen. Ausführlich geübt
+  werden diese Fähigkeiten in den Apps „Der Übersetzungsweg“ und „Sätze bauen“.
+blocks:
+  - type: section
+    id: ueberblick
+    title: Kannst du das schon?
+    blocks:
+      - type: text
+        text: |
+          In diesem Kapitel brauchst du vier Dinge, die du aus anderen Apps kennst. Prüfe dich kurz selbst. Was du
+          nicht sicher kannst, übst du auf den verlinkten Seiten.
+
+          1. **Textsorten:** Ich kann Erzählung, Dialog, Brief und Rede an ihren Merkmalen unterscheiden.
+             ([Textsorten erkennen](https://rdmueller.github.io/latein-uebersetzen/vor-dem-uebersetzen/textsorten/))
+          2. **Text gliedern und wiedergeben:** Ich kann einen Text in Abschnitte gliedern und seinen Inhalt mit eigenen
+             Worten wiedergeben.
+             ([Den Text gliedern](https://rdmueller.github.io/latein-uebersetzen/nach-dem-uebersetzen/gliedern/))
+          3. **Text deuten und bewerten:** Ich kann zu einer Aussage eines lateinischen Textes begründet Stellung
+             nehmen und sie mit heutigen Vorstellungen vergleichen.
+             ([Den Text deuten](https://rdmueller.github.io/latein-uebersetzen/nach-dem-uebersetzen/deuten/))
+          4. **KNG-Kongruenz:** Ich kann mit der KNG-Regel (Kasus, Numerus, Genus) erkennen, welches Adjektiv zu
+             welchem Substantiv gehört, auch wenn sie weit auseinander stehen.
+             ([KNG-Kongruenz](https://rdmueller.github.io/latein-saetze/zusammen/kng-kongruenz/))
+  - type: section
+    id: selbsttest
+    title: Kurzer Selbsttest
+    blocks:
+      - type: self-test
+        question: Ein Text besteht vor allem aus wörtlicher Rede von zwei Personen, die abwechselnd sprechen. Welche Textsorte ist das?
+        options:
+          - text: Brief
+            correct: false
+            info: Ein Brief richtet sich schriftlich an jemanden, der nicht da ist.
+          - text: Dialog
+            correct: true
+            info: Im Dialog sprechen zwei oder mehr Personen abwechselnd.
+          - text: Rede
+            correct: false
+            info: In einer Rede spricht eine Person zu vielen.
+        right: Gut, das sitzt.
+        wrong: Schau dir die Merkmale der Textsorten noch einmal an.
+      - type: self-test
+        question: Was gehört zu einer guten Deutung?
+        options:
+          - text: Eine Meinung und eine Stelle aus dem Text, die sie stützt
+            correct: true
+            info: Eine Stelle, die eine Aussage stützt, heißt Textbeleg.
+          - text: Eine Meinung, die möglichst viele teilen
+            correct: false
+            info: Auch eine ungewöhnliche Meinung ist gut, wenn ein Textbeleg sie stützt.
+          - text: Eine Nacherzählung des ganzen Textes
+            correct: false
+            info: Eine Nacherzählung gibt den Inhalt wieder, nimmt aber nicht Stellung.
+        right: Genau, ohne Textbeleg keine Deutung.
+        wrong: Lies auf der Seite „Den Text deuten“ nach.
+      - type: self-test
+        question: "servī magnīs saxīs mūrum aedificant – „die Sklaven bauen mit großen Steinen eine Mauer“. Zu welchem Wort gehört magnīs?"
+        options:
+          - text: servī
+            correct: false
+            info: servī ist Nominativ Plural; magnīs ist Ablativ Plural.
+          - text: saxīs
+            correct: true
+            info: magnīs und saxīs stehen beide im Ablativ Plural Neutrum.
+          - text: mūrum
+            correct: false
+            info: mūrum ist Akkusativ Singular; magnīs ist Ablativ Plural.
+        right: Richtig, KNG stimmt überein.
+        wrong: Vergleiche Kasus, Numerus und Genus.

@@ -352,7 +352,7 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten dürfen diesem Muster folgen, mit drei Änderungen: strittige Wahr/Falsch-Aufgabe (vulpēs … vīneā) durch klaren Fall ersetzen; nie „Schulaussprache“ für c = k, sondern „die Aussprache, die du in diesen Apps lernst“ mit Link auf #528; keine Alliteration an c vor e, i, ae, oe.
-- [ ] Wiederholungsseite fabeln/das-brauchst-du (Textsorten, Gliedern, Deuten, KNG) bauen
+- [x] Wiederholungsseite fabeln/das-brauchst-du (Textsorten, Gliedern, Deuten, KNG) bauen
 - [ ] Seite fabeln/fabel (Tiere mit einer Lehre: Promythion, Epimythion, Wirkungs-Lupe) bauen
 - [ ] Seite fabeln/gegensatz-und-bild (Antithese, Klimax, Metapher) bauen
 - [ ] Seite fabeln/getrennt-und-doch-zusammen (Hyperbaton über KNG, Ellipse) bauen
