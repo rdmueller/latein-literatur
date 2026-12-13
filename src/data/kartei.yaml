@@ -23,7 +23,7 @@
   merkmal: Gegensätzliche Begriffe werden einander gegenübergestellt.
   kapitel: 1
   zeichen: "⇄"
-  aussehen: violett, doppelt unterstrichen
+  aussehen: violett, doppelt unterstrichen, gleiche Zahl je Paar
 - id: klimax
   name: Steigerung (Klimax)
   merkmal: Eine Steigerung über mindestens drei Glieder.
@@ -53,7 +53,7 @@
   merkmal: Aufeinanderfolgende Glieder haben dieselbe Reihenfolge der Satzglieder (a b – a b).
   kapitel: 1
   zeichen: "∥"
-  aussehen: pink, gestrichelt unterstrichen, Buchstaben a und b
+  aussehen: pink, gestrichelt unterstrichen, Buchstaben a, b, c
 - id: chiasmus
   name: Überkreuzstellung (Chiasmus)
   merkmal: Aufeinanderfolgende Glieder haben die umgekehrte Reihenfolge der Satzglieder (a b – b a).

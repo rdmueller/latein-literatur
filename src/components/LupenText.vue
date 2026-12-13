@@ -23,7 +23,8 @@ const props = defineProps<{
 }>();
 
 // marks that carry a group sign (a number or a letter) beside the word
-const MIT_ZEICHEN: string[] = ["klimax", "hyperbaton", "parallelismus", "chiasmus", "trikolon"];
+const MIT_ZEICHEN: string[] = ["antithese", "klimax", "hyperbaton", "parallelismus", "chiasmus", "trikolon"];
+const MIT_BUCHSTABEN: string[] = ["parallelismus", "chiasmus"];
 const text = computed(() => findeStelle(props.stellen, props.stelle));
 const eintraege = computed(() => legendeVon(text.value, props.karten));
 </script>
@@ -70,7 +71,9 @@ const eintraege = computed(() => legendeVon(text.value, props.karten));
               aria-hidden="true"
               ><template v-if="eintrag.marke === 'alliteration'"><b>A</b>bc</template
               ><template v-else-if="eintrag.marke !== 'lehre'">Abc</template
-              ><sup v-if="MIT_ZEICHEN.includes(eintrag.marke)">1</sup></span
+              ><sup v-if="MIT_ZEICHEN.includes(eintrag.marke)">{{
+                MIT_BUCHSTABEN.includes(eintrag.marke) ? "a" : "1"
+              }}</sup></span
             >
             <span
               ><b>{{ eintrag.name }}</b
