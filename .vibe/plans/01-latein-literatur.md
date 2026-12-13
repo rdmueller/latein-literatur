@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: latein-literatur, first version
@@ -353,7 +353,7 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
       and wait. A change: change the pattern first.
       Creator: Ja, die anderen Seiten dürfen diesem Muster folgen, mit drei Änderungen: strittige Wahr/Falsch-Aufgabe (vulpēs … vīneā) durch klaren Fall ersetzen; nie „Schulaussprache“ für c = k, sondern „die Aussprache, die du in diesen Apps lernst“ mit Link auf #528; keine Alliteration an c vor e, i, ae, oe.
 - [x] Wiederholungsseite fabeln/das-brauchst-du (Textsorten, Gliedern, Deuten, KNG) bauen
-- [ ] Seite fabeln/fabel (Tiere mit einer Lehre: Promythion, Epimythion, Wirkungs-Lupe) bauen
+- [x] Seite fabeln/fabel (Tiere mit einer Lehre: Promythion, Epimythion, Wirkungs-Lupe) bauen
 - [ ] Seite fabeln/gegensatz-und-bild (Antithese, Klimax, Metapher) bauen
 - [ ] Seite fabeln/getrennt-und-doch-zusammen (Hyperbaton über KNG, Ellipse) bauen
 - [ ] Seite fabeln/gleich-gebaut (Parallelismus, Chiasmus, Trikolon) bauen

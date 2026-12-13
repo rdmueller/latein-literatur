@@ -69,3 +69,210 @@
         - w: vincās
         - w: bonīs.
       deutsch: "du [Tochter] sollst dein Aussehen durch gute Sitten übertreffen."
+- id: wolf-lamm-handlung
+  stelle: Phaedrus 1,1,1–13
+  zeilen:
+    - woerter:
+        - w: Ad
+        - w: rīvum
+        - w: eundem
+        - w: lupus
+        - w: et
+        - w: agnus
+        - w: "vēnerant,"
+      deutsch: "An denselben Bach waren ein Wolf und ein Lamm gekommen,"
+    - woerter:
+        - w: sitī
+        - w: compulsī.
+        - w: Superior
+        - w: stābat
+        - w: "lupus,"
+      deutsch: "vom Durst getrieben. Weiter oben stand der Wolf,"
+    - woerter:
+        - w: longēque
+        - w: īnferior
+        - w: agnus.
+        - w: Tunc
+        - w: fauce
+        - w: improbā
+      deutsch: "weit unterhalb das Lamm. Da brachte der Räuber, von seinem gierigen Rachen"
+    - woerter:
+        - w: latrō
+        - w: incitātus
+        - w: iūrgiī
+        - w: causam
+        - w: "intulit:"
+      deutsch: "getrieben, einen Grund für einen Streit vor:"
+    - woerter:
+        - w: "„Cūr“"
+        - w: inquit
+        - w: "„turbulentam"
+        - w: fēcistī
+        - w: mihi
+      deutsch: "„Warum“, sagte er, „hast du mir das Wasser trüb gemacht,"
+    - woerter:
+        - w: aquam
+        - w: "bibentī?“"
+        - w: Lāniger
+        - w: contrā
+        - w: "timēns:"
+      deutsch: "während ich trinke?“ Der Wollträger [das Lamm] dagegen, ängstlich:"
+    - woerter:
+        - w: "„Quī"
+        - w: "possum,"
+        - w: "quaesō,"
+        - w: facere
+        - w: quod
+        - w: "quereris,"
+        - w: lupe?
+      deutsch: "„Wie kann ich denn, bitte, tun, worüber du klagst, Wolf?"
+    - woerter:
+        - w: Ā
+        - w: tē
+        - w: dēcurrit
+        - w: ad
+        - w: meōs
+        - w: haustūs
+        - w: "liquor.“"
+      deutsch: "Von dir fließt das Wasser herab zu meinen Schlucken.“"
+    - woerter:
+        - w: Repulsus
+        - w: ille
+        - w: vēritātis
+        - w: "vīribus:"
+      deutsch: "Jener, zurückgeschlagen von der Kraft der Wahrheit:"
+    - woerter:
+        - w: "„Ante"
+        - w: hōs
+        - w: sex
+        - w: mēnsēs
+        - w: "male“"
+        - w: ait
+        - w: "„dīxistī"
+        - w: "mihi.“"
+      deutsch: "„Vor sechs Monaten“, sagt er, „hast du schlecht über mich geredet.“"
+    - woerter:
+        - w: Respondit
+        - w: "agnus:"
+        - w: "„Equidem"
+        - w: nātus
+        - w: nōn
+        - w: "eram.“"
+      deutsch: "Das Lamm antwortete: „Da war ich doch noch gar nicht geboren.“"
+    - woerter:
+        - w: "„Pater"
+        - w: hercle
+        - w: "tuus“"
+        - w: ille
+        - w: inquit
+        - w: "„male"
+        - w: dīxit
+        - w: "mihi.“"
+      deutsch: "„Dann hat, beim Herkules, dein Vater schlecht über mich geredet“, sagt jener,"
+    - woerter:
+        - w: atque
+        - w: ita
+        - w: correptum
+        - w: lacerat
+        - w: iniūstā
+        - w: nece.
+      deutsch: "und so packt er es und zerreißt es – ein ungerechter Tod."
+- id: wolf-lamm-lehre
+  stelle: Phaedrus 1,1,14–15
+  zeilen:
+    - woerter:
+        - w: Haec
+        - w: propter
+        - w: illōs
+        - w: scrīpta
+        - w: est
+        - w: hominēs
+        - w: "fābula,"
+      deutsch: "Diese Fabel ist wegen jener Menschen geschrieben,"
+      art: lehre
+    - woerter:
+        - w: quī
+        - w: fictīs
+        - w: causīs
+        - w: innocentēs
+        - w: opprimunt.
+      deutsch: "die mit erfundenen Gründen Unschuldige unterdrücken."
+      art: lehre
+- id: frosch-rind
+  stelle: Phaedrus 1,24
+  zeilen:
+    - woerter:
+        - w: "Inops,"
+        - w: potentem
+        - w: dum
+        - w: vult
+        - w: "imitārī,"
+        - w: perit.
+      deutsch: "Der Schwache geht zugrunde, wenn er einen Mächtigen nachahmen will."
+    - woerter:
+        - w: In
+        - w: prātō
+        - w: quondam
+        - w: rāna
+        - w: cōnspexit
+        - w: bovem
+      deutsch: "Auf einer Wiese sah einst ein Frosch ein Rind"
+    - woerter:
+        - w: et
+        - w: tācta
+        - w: invidiā
+        - w: tantae
+        - w: magnitūdinis
+      deutsch: "und, von Neid auf so große Größe gepackt,"
+    - woerter:
+        - w: rūgōsam
+        - w: īnflāvit
+        - w: pellem.
+        - w: Tum
+        - w: nātōs
+        - w: suōs
+      deutsch: "blies er seine runzlige Haut auf. Dann fragte er seine Kinder,"
+    - woerter:
+        - w: interrogāvit
+        - w: an
+        - w: bove
+        - w: esset
+        - w: lātior.
+      deutsch: "ob er breiter sei als das Rind."
+    - woerter:
+        - w: Illī
+        - w: negārunt.
+        - w: Rūrsus
+        - w: intendit
+        - w: cutem
+      deutsch: "Die sagten nein. Wieder spannte er seine Haut"
+    - woerter:
+        - w: maiōre
+        - w: nīsū
+        - w: et
+        - w: similī
+        - w: quaesīvit
+        - w: "modō,"
+      deutsch: "mit größerer Anstrengung und fragte auf ähnliche Weise,"
+    - woerter:
+        - w: quis
+        - w: maior
+        - w: esset.
+        - w: Illī
+        - w: dīxērunt
+        - w: bovem.
+      deutsch: "wer größer sei. Sie sagten: das Rind."
+    - woerter:
+        - w: Novissimē
+        - w: indignāta,
+        - w: dum
+        - w: vult
+        - w: validius
+      deutsch: "Zuletzt wurde er wütend, und während er sich noch kräftiger"
+    - woerter:
+        - w: īnflāre
+        - w: "sēsē,"
+        - w: ruptō
+        - w: iacuit
+        - w: corpore.
+      deutsch: "aufblasen will, lag er mit geplatztem Körper da."
