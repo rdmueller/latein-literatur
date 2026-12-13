@@ -276,3 +276,69 @@
         - w: iacuit
         - w: corpore.
       deutsch: "aufblasen will, lag er mit geplatztem Körper da."
+- id: wolf-oben-unten
+  stelle: Phaedrus 1,1,2–3
+  zeilen:
+    - woerter:
+        - w: sitī
+        - w: compulsī.
+        - w: Superior
+          m: antithese
+          g: "1"
+        - w: stābat
+        - w: "lupus,"
+      deutsch: "vom Durst getrieben. Weiter oben stand der Wolf,"
+    - woerter:
+        - w: longēque
+        - w: īnferior
+          m: antithese
+          g: "1"
+        - w: agnus.
+      deutsch: "weit unterhalb das Lamm."
+- id: frosch-klimax
+  stelle: selbst gebaut, frei nach Phaedrus 1,24
+  zeilen:
+    - woerter:
+        - w: Rāna
+        - w: sē
+        - w: īnflat,
+          m: klimax
+          g: "1"
+        - w: magis
+          m: klimax
+          g: "2"
+        - w: īnflat,
+          m: klimax
+          g: "2"
+        - w: rumpitur.
+          m: klimax
+          g: "3"
+      deutsch: "Der Frosch bläst sich auf, bläst sich stärker auf, platzt."
+- id: caesar-klimax
+  stelle: Caesar, nach Plutarch und Sueton
+  zeilen:
+    - woerter:
+        - w: Vēnī,
+          m: klimax
+          g: "1"
+        - w: vīdī,
+          m: klimax
+          g: "2"
+        - w: vīcī.
+          m: klimax
+          g: "3"
+      deutsch: "Ich kam, ich sah, ich siegte."
+- id: wolf-raeuber
+  stelle: Phaedrus 1,1,3–4
+  zeilen:
+    - woerter:
+        - w: Tunc
+        - w: fauce
+        - w: improbā
+        - w: latrō
+          m: metapher
+        - w: incitātus
+        - w: iūrgiī
+        - w: causam
+        - w: intulit.
+      deutsch: "Da brachte der Räuber [der Wolf], von seinem gierigen Rachen getrieben, einen Grund für einen Streit vor."

@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gegensatz, Steigerung, Bild
+description: "Gegensatz (Antithese), Steigerung (Klimax) und bildlichen Ausdruck (Metapher) in Fabeln des Phaedrus erkennen und benennen."
+competencies: [stilmittel-wort-und-klang]
+scope: |
+  Die Seite führt die drei übrigen Stilmittel des Bausteins ein. Gegensatz (Antithese): gegensätzliche Begriffe werden
+  einander gegenübergestellt, z. B. superior – īnferior (weiter oben – weiter unten, Phaedrus 1,1,2–3). Steigerung
+  (Klimax): eine Steigerung über mindestens drei Glieder, z. B. Vēnī, vīdī, vīcī (Caesar) und der selbst gebaute Satz
+  Rāna sē īnflat, magis īnflat, rumpitur. Bildlicher Ausdruck (Metapher): ein Ausdruck wird in einen anderen Bereich
+  übertragen, ohne „wie“, z. B. latrō (Räuber) für den Wolf (Phaedrus 1,1,4). Mit „wie“ (lateinisch ut) ist es ein
+  Vergleich, keine Metapher. Die Lernenden markieren Gegensätze, unterscheiden Metapher und Vergleich und erkennen
+  Steigerungen. Die Wirkung wird auf der letzten Seite des Kapitels geübt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Oben und unten
+    blocks:
+      - type: text
+        text: |
+          **Jonas:** Beim Wolf steht einer oben und einer unten. Für das Plakat will ich zeigen, wie Phaedrus das
+          gleich am Anfang klarmacht: *Superior stābat lupus, longēque īnferior agnus.*
+
+          Nach dieser Seite kannst du drei weitere Stilmittel erkennen und benennen. Auf der Seite davor ging es um
+          wiederholte Laute und Wörter.
+      - type: single-choice
+        id: antithese-einstieg
+        text: "superior heißt „weiter oben“, īnferior „weiter unten“. Wie hängen die beiden Wörter zusammen?"
+        options:
+          - text: Sie beginnen mit demselben Laut.
+            correct: false
+            info: superior beginnt mit s, īnferior mit ī.
+          - text: Sie sagen dasselbe mit anderen Wörtern.
+            correct: false
+            info: Oben und unten sind keine Wörter für dasselbe.
+          - text: Sie bezeichnen Gegenteile.
+            correct: true
+            info: Oben und unten sind Gegenteile, so wie Wolf und Lamm.
+        explanation: Phaedrus stellt zwei gegensätzliche Wörter einander gegenüber.
+  - type: section
+    id: erklaerung
+    title: Drei neue Stilmittel
+    blocks:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-oben-unten
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,2–3 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,2–3: *sitī compulsī. Superior stābat lupus, / longēque īnferior agnus.* – „vom Durst
+          getrieben. Weiter oben stand der Wolf, weit unterhalb das Lamm.“ Markiert als Gegensatz (Antithese), violett,
+          doppelt unterstrichen, Zahl 1: **superior** und **īnferior**.
+      - type: definition
+        term: Gegensatz (Antithese)
+        explanation: Gegensätzliche Begriffe werden einander gegenübergestellt.
+      - type: text
+        text: |
+          Eine **Steigerung (Klimax)** braucht mindestens drei Glieder, und jedes geht weiter als das davor. Der Frosch
+          aus Phaedrus 1,24 bläst sich auf, stärker, bis er platzt. In einem selbst gebauten Satz:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: frosch-klimax
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Selbst gebaut, frei nach Phaedrus 1,24 (Frosch und Rind)"
+          legende: Legende
+        nojs: |
+          Selbst gebaut, frei nach Phaedrus 1,24: *Rāna sē īnflat, magis īnflat, rumpitur.* – „Der Frosch bläst sich
+          auf, bläst sich stärker auf, platzt.“ Markiert als Steigerung (Klimax), grün, dick unterstrichen, Stufen 1, 2,
+          3: **īnflat** (1), **magis īnflat** (2), **rumpitur** (3).
+      - type: text
+        text: "Berühmt ist Caesars Meldung nach einem schnellen Sieg im Jahr 47 v. Chr.:"
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: caesar-klimax
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Caesar, überliefert bei Plutarch und Sueton; Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Caesar: *Vēnī, vīdī, vīcī.* – „Ich kam, ich sah, ich siegte.“ Markiert als Steigerung (Klimax), Stufen 1, 2,
+          3: **vēnī**, **vīdī**, **vīcī**.
+      - type: definition
+        term: Steigerung (Klimax)
+        explanation: Eine Steigerung über mindestens drei Glieder.
+      - type: text
+        text: |
+          Phaedrus nennt den Wolf an einer Stelle nicht Wolf, sondern **latrō**, „Räuber“. Ein Wort aus einem anderen
+          Bereich wird auf den Wolf übertragen, ohne „wie“:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-raeuber
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,3–4 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,3–4: *Tunc fauce improbā latrō incitātus iūrgiī causam intulit.* – „Da brachte der
+          Räuber [der Wolf], von seinem gierigen Rachen getrieben, einen Grund für einen Streit vor.“ Markiert als
+          bildlicher Ausdruck (Metapher), petrol, wellig unterstrichen: **latrō**.
+      - type: definition
+        term: Bildlicher Ausdruck (Metapher)
+        explanation: Ein Ausdruck wird in einen anderen Bereich übertragen, ohne „wie“.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              „Der Wolf ist ein Räuber“ ist ein bildlicher Ausdruck (Metapher). „Der Wolf ist **wie** ein Räuber“ ist ein
+              **Vergleich**: Das Wort „wie“ (lateinisch *ut*) zeigt, dass zwei Dinge verglichen werden. Eine Steigerung
+              braucht drei Glieder, die immer stärker werden; zwei reichen nicht.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: inops, forms: [inopis], source: "arm, schwach" }
+          - { target: "tribuere, tribuō, tribuī", source: zuteilen }
+          - { target: "auferre, auferō, abstulī", source: wegnehmen }
+          - { target: vulgāris, source: gewöhnlich }
+          - { target: rārus, source: selten }
+          - { target: fidēs, forms: [fideī], gender: f, source: die Treue }
+          - { target: speculum, forms: [speculī], gender: n, source: der Spiegel }
+          - { target: lympha, forms: [lymphae], gender: f, source: das Wasser }
+          - {
+              target: cēnsor,
+              forms: [cēnsōris],
+              gender: m,
+              source: "der Zensor (römischer Beamter, der über die Sitten der Bürger urteilte)",
+            }
+          - { target: "clāmāre, clāmō", source: schreien }
+          - { target: "minārī, minor", source: drohen }
+          - { target: "necāre, necō", source: töten }
+          - { target: ut, source: wie }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: antithese-markieren
+        component: Markieren
+        props:
+          aufgaben:
+            - aufgabe: Tippe die zwei Wörter an, die den Gegensatz (Antithese) bilden.
+              stelle: Phaedrus 1,24,1
+              woerter: ["Inops,", potentem, dum, vult, "imitārī,", perit.]
+              deutsch: "Der Schwache geht zugrunde, wenn er einen Mächtigen nachahmen will."
+              loesung: [0, 1]
+              fehler:
+                - woerter: [4, 5]
+                  meldung: Nachahmen und zugrunde gehen sind keine Gegenteile. Welche zwei Menschen stellt Phaedrus einander gegenüber?
+            - aufgabe: Tippe die zwei Wörter an, die den Gegensatz (Antithese) bilden.
+              stelle: Phaedrus 1,7,3–4
+              woerter: [quibus, honōrem, et, glōriam, Fortūna, "tribuit,", sēnsum, commūnem, abstulit.]
+              deutsch: "(gesagt über die,) denen das Glück Ehre und Ruhm gegeben, den gesunden Verstand aber genommen hat."
+              loesung: [5, 8]
+              fehler:
+                - woerter: [1, 3]
+                  meldung: Ehre und Ruhm sind fast dasselbe, keine Gegenteile. Was tut Fortūna in den zwei Gliedern?
+            - aufgabe: Tippe die zwei Wörter an, die den Gegensatz (Antithese) bilden.
+              stelle: Phaedrus 3,9,1
+              woerter: [Vulgāre, amīcī, "nōmen,", sed, rāra, est, fidēs.]
+              deutsch: "Gewöhnlich ist das Wort „Freund“, aber selten ist die Treue."
+              loesung: [0, 4]
+              fehler:
+                - woerter: [2, 6]
+                  meldung: Wort und Treue werden verglichen, aber sie sind keine Gegenteile. Welche zwei Eigenschaften stehen gegeneinander?
+          zuWenig: Ein Gegensatz hat zwei Seiten. Welches Wort ist das Gegenteil des angetippten?
+          zuViel: Mindestens ein angetipptes Wort ist kein Gegenteil des anderen. Welches?
+          nichts: Tippe zuerst die zwei Wörter an, die du für Gegenteile hältst.
+          auswahl: "Gewählt: {woerter}"
+          keine: Noch kein Wort gewählt.
+        examples:
+          accepted:
+            - { answer: [0, 1], seed: 1 }
+            - { answer: [8, 5], seed: 2 }
+            - { answer: [0, 4], seed: 3 }
+          rejected:
+            - { answer: [4, 5], seed: 1 }
+            - { answer: [1, 3], seed: 2 }
+            - { answer: [0], seed: 3 }
+      - type: true-false
+        id: metapher-vergleich
+        text: "Im selbst gebauten Satz Lupus ut latrō agnum petit („Der Wolf greift das Lamm an wie ein Räuber“) steht ein bildlicher Ausdruck (Metapher)."
+        answer: false
+        hint: Achte auf das kleine Wort ut.
+        explanation: "ut heißt „wie“. Mit „wie“ werden Wolf und Räuber verglichen: Das ist ein Vergleich, keine Metapher."
+      - type: single-choice
+        id: metapher-spiegel
+        text: "Ein Hund sieht im Fluss sein Spiegelbild: Lymphārum in speculō vīdit simulācrum suum (Phaedrus 1,4,3) – „Im Spiegel der Wasser sah er sein Abbild.“ Welches Wort ist der bildliche Ausdruck (Metapher)?"
+        options:
+          - text: lymphārum (des Wassers)
+            correct: false
+            info: Das Wasser ist hier wirklich Wasser.
+          - text: simulācrum (das Abbild)
+            correct: false
+            info: Der Hund sieht tatsächlich ein Abbild von sich.
+          - text: speculō (im Spiegel)
+            correct: true
+            info: Die Wasseroberfläche ist kein Spiegel; das Wort wird auf sie übertragen.
+        explanation: Die glatte Wasserfläche wird ohne „wie“ ein Spiegel genannt.
+      - type: matching
+        id: stilmittel-zuordnen
+        text: Ordne jeder Stelle zu, was in ihr steckt.
+        pairs:
+          - left: "Lupus clāmat, minātur, agnum necat. (selbst gebaut) – „Der Wolf schreit, droht, tötet das Lamm.“"
+            right: Steigerung (Klimax)
+          - left: "Vērum est aviditās dīves et pauper pudor. (Phaedrus 2,1,12) – „Wahr ist: Die Gier ist reich und die Scham arm.“"
+            right: Gegensatz (Antithese)
+          - left: "Aliī simul dēlinquunt, cēnsōrēs sumus. (Phaedrus 4,10,5) – „Sobald andere einen Fehler machen, sind wir Sittenrichter.“"
+            right: Bildlicher Ausdruck (Metapher)
+          - left: "Lupus ut latrō agnum petit. (selbst gebaut) – „Der Wolf greift das Lamm an wie ein Räuber.“"
+            right: Vergleich mit „wie“ (ut)
+        explanation: Drei Glieder werden stärker (Klimax); reich und arm stehen gegeneinander (Antithese); wir sind keine echten Zensoren (Metapher); ut heißt „wie“ (Vergleich).
+      - type: multiple-choice
+        id: klimax-erkennen
+        text: In welchen selbst gebauten Sätzen steht eine Steigerung (Klimax)? Wähle alle passenden.
+        options:
+          - text: "Agnus bibit, lupus bibit. – „Das Lamm trinkt, der Wolf trinkt.“"
+            correct: false
+            info: Zwei Glieder, die gleich stark sind. Eine Steigerung braucht drei, die immer stärker werden.
+          - text: "Vulpēs salit, altius salit, altissimē salit. – „Der Fuchs springt, springt höher, springt am höchsten.“"
+            correct: true
+            info: Drei Glieder, jedes geht weiter als das davor.
+          - text: "Vulpēs salit, cadit, salit. – „Der Fuchs springt, fällt, springt.“"
+            correct: false
+            info: "Drei Glieder, aber sie werden nicht stärker: Der Fuchs springt am Ende wie am Anfang."
+        explanation: Nur beim Fuchs, der höher und am höchsten springt, wird jedes Glied stärker.
+  - type: section
+    id: kartei
+    title: Deine Kartei
+    blocks:
+      - type: text
+        text: "★ neu auf dieser Seite, ✓ schon gesammelt, gestrichelt: kommt auf den nächsten Seiten."
+      - type: vue-component
+        component: Kartei
+        props:
+          karten: { data: kartei }
+          neu: [antithese, klimax, metapher]
+          bisher: [lehre, alliteration, anapher]
+          stand: "{neu} Karten neu, {gesammelt} schon gesammelt, {leer} noch leer"
+          labelNeu: neu
+          labelGesammelt: gesammelt
+          labelLeer: noch leer
+        nojs: |
+          Deine Stilmittel-Kartei: neu auf dieser Seite sind **Gegensatz (Antithese)**, **Steigerung (Klimax)** und
+          **Bildlicher Ausdruck (Metapher)**. Schon gesammelt: Lehre vorn oder hinten (Promythion, Epimythion), Gleicher
+          Anlaut (Alliteration), Gleicher Anfang (Anapher). Noch leer: Sperrung (Hyperbaton), Auslassung (Ellipse),
+          Gleichlauf (Parallelismus), Überkreuzstellung (Chiasmus), Dreierfigur (Trikolon).
+      - type: text
+        text: |
+          **Ella:** Fünf Stilmittel! Aber mir fällt auf: Bei Phaedrus stehen Wörter oft weit auseinander, die
+          zusammengehören. *turbulentam fēcistī mihi aquam* – was ist da trüb?
+
+          **Jonas:** Das klären wir auf dem nächsten Plakat.
