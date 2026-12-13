@@ -405,3 +405,91 @@
           m: ellipse
         - w: fugāx.
       deutsch: "(gesagt über den,) der in günstiger Lage tapfer ist, in unsicherer [Lage] zur Flucht bereit [ist]."
+- id: saecke-gleichlauf
+  stelle: Phaedrus 4,10,2–3
+  zeilen:
+    - woerter:
+        - w: Propriīs
+          m: parallelismus
+          g: a
+        - w: replētam
+        - w: vitiīs
+          m: parallelismus
+          g: a
+        - w: post
+          m: parallelismus
+          g: b
+        - w: tergum
+          m: parallelismus
+          g: b
+        - w: "dedit,"
+          m: parallelismus
+          g: c
+      deutsch: "Den [Sack], gefüllt mit den eigenen Fehlern, hat er uns hinter den Rücken gegeben,"
+    - woerter:
+        - w: aliēnīs
+          m: parallelismus
+          g: a
+        - w: ante
+          m: parallelismus
+          g: b
+        - w: pectus
+          m: parallelismus
+          g: b
+        - w: suspendit
+          m: parallelismus
+          g: c
+        - w: gravem.
+      deutsch: "den [Sack], schwer von fremden [Fehlern], hat er uns vor die Brust gehängt."
+- id: hund-ueberkreuz
+  stelle: Phaedrus 1,4,1
+  zeilen:
+    - woerter:
+        - w: Āmittit
+          m: chiasmus
+          g: a
+        - w: meritō
+        - w: proprium
+          m: chiasmus
+          g: b
+      deutsch: "Zu Recht verliert sein Eigenes,"
+    - woerter:
+        - w: quī
+        - w: aliēnum
+          m: chiasmus
+          g: b
+        - w: appetit.
+          m: chiasmus
+          g: a
+      deutsch: "wer Fremdes haben will."
+- id: simonides-dreierfigur
+  stelle: Phaedrus 4,23,16–17
+  zeilen:
+    - woerter:
+        - w: Praedōnēs
+          m: trikolon
+          g: "1"
+        - w: "adsunt,"
+          m: trikolon
+          g: "1"
+        - w: rapiunt
+          m: trikolon
+          g: "2"
+        - w: quod
+          m: trikolon
+          g: "2"
+        - w: quisque
+          m: trikolon
+          g: "2"
+        - w: "extulit,"
+          m: trikolon
+          g: "2"
+      deutsch: "Räuber sind da, rauben, was jeder [aus dem Schiffbruch] gerettet hat,"
+    - woerter:
+        - w: nūdōs
+          m: trikolon
+          g: "3"
+        - w: relinquunt.
+          m: trikolon
+          g: "3"
+      deutsch: "lassen sie nackt zurück."

@@ -1,0 +1,211 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gleich gebaut, über Kreuz, zu dritt
+description: "Gleichlauf (Parallelismus), Überkreuzstellung (Chiasmus) und Dreierfigur (Trikolon) in Fabeln des Phaedrus erkennen und benennen."
+competencies: [stilmittel-satzbau]
+scope: |
+  Die Seite führt drei Stilmittel des Satzbaus ein; verglichen werden immer die Satzglieder (Subjekt, Prädikat,
+  Objekt, Adverbiale). Gleichlauf (Parallelismus): aufeinanderfolgende Glieder haben dieselbe Reihenfolge der
+  Satzglieder (a b – a b), z. B. Propriīs … vitiīs post tergum dedit, / aliēnīs ante pectus suspendit (Phaedrus
+  4,10,2–3). Überkreuzstellung (Chiasmus): die Reihenfolge ist umgekehrt (a b – b a), z. B. Āmittit meritō proprium
+  quī aliēnum appetit (Phaedrus 1,4,1: Prädikat – Objekt, Objekt – Prädikat). Dreierfigur (Trikolon): drei
+  gleichartige Glieder, z. B. Praedōnēs adsunt, rapiunt quod quisque extulit, nūdōs relinquunt (Phaedrus 4,23,16–17).
+  Eine Stelle kann mehrere Stilmittel tragen: Vēnī, vīdī, vīcī ist Steigerung und Dreierfigur. Gleiche Wörter sind für
+  einen Gleichlauf nicht nötig. Die Wirkung wird auf der nächsten Seite geübt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Hälften
+    blocks:
+      - type: text
+        text: |
+          **Ella:** Für das Plakat zum Hund im Fluss (Phaedrus 1,4) habe ich die Lehre in zwei Hälften geschrieben:
+
+          *Āmittit meritō proprium* – „Zu Recht verliert sein Eigenes,“
+          *quī aliēnum appetit.* – „wer Fremdes haben will.“
+
+          Nach dieser Seite erkennst du drei Stilmittel, bei denen es auf die Reihenfolge der Satzglieder ankommt.
+      - type: single-choice
+        id: chiasmus-einstieg
+        text: "Prädikate sind āmittit (verliert) und appetit (will haben), Objekte proprium (das Eigene) und aliēnum (das Fremde). Was fällt an der Reihenfolge auf?"
+        options:
+          - text: Sie ist gleich, zweimal erst Prädikat, dann Objekt.
+            correct: false
+            info: In der zweiten Hälfte steht aliēnum vor appetit.
+          - text: Sie ist umgekehrt, erst Prädikat – Objekt, dann Objekt – Prädikat.
+            correct: true
+            info: āmittit … proprium, dann aliēnum appetit.
+          - text: In beiden Hälften fehlt das Prädikat.
+            correct: false
+            info: āmittit und appetit sind die Prädikate.
+        explanation: Die Satzglieder stehen in der zweiten Hälfte in umgekehrter Reihenfolge.
+  - type: section
+    id: erklaerung
+    title: Reihenfolge der Satzglieder
+    blocks:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: hund-ueberkreuz
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,4,1 (Der Hund im Fluss); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,4,1: *Āmittit meritō proprium / quī aliēnum appetit.* – „Zu Recht verliert sein Eigenes,
+          wer Fremdes haben will.“ Markiert als Überkreuzstellung (Chiasmus), indigo, unterstrichen, Buchstaben: āmittit
+          (a, Prädikat), proprium (b, Objekt), aliēnum (b, Objekt), appetit (a, Prädikat).
+      - type: text
+        text: |
+          Wir vergleichen immer die **Satzglieder**: Subjekt, Prädikat, Objekt, Adverbiale. Hier steht a b, dann b a –
+          über Kreuz wie der Buchstabe X. Das heißt **Überkreuzstellung (Chiasmus)**. Stehen die Satzglieder in
+          derselben Reihenfolge, ist es ein **Gleichlauf (Parallelismus)**. Phaedrus erzählt, wo Jupiter unsere Fehler
+          hingehängt hat:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: saecke-gleichlauf
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 4,10,2–3 (Die zwei Säcke); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 4,10,2–3: *Propriīs replētam vitiīs post tergum dedit, / aliēnīs ante pectus suspendit
+          gravem.* – „Den [Sack], gefüllt mit den eigenen Fehlern, hat er uns hinter den Rücken gegeben, den [Sack],
+          schwer von fremden [Fehlern], hat er uns vor die Brust gehängt.“ Markiert als Gleichlauf (Parallelismus), pink,
+          gestrichelt unterstrichen: a = propriīs … vitiīs / aliēnīs (womit), b = post tergum / ante pectus (wohin),
+          c = dedit / suspendit (Prädikat).
+      - type: text
+        text: |
+          Beide Zeilen haben a b c: womit – wohin – Prädikat. Die Wörter sind verschieden; gleich ist nur der Bau.
+          Drei gleichartige Glieder hintereinander heißen **Dreierfigur (Trikolon)**. Bei Phaedrus erleiden
+          Schiffbrüchige das:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: simonides-dreierfigur
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 4,23,16–17 (Simonides); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 4,23,16–17: *Praedōnēs adsunt, rapiunt quod quisque extulit, / nūdōs relinquunt.* – „Räuber
+          sind da, rauben, was jeder gerettet hat, lassen sie nackt zurück.“ Markiert als Dreierfigur (Trikolon), gold,
+          Zahlen 1 bis 3: **Praedōnēs adsunt** (1), **rapiunt quod quisque extulit** (2), **nūdōs relinquunt** (3).
+      - type: definition
+        term: Gleichlauf (Parallelismus)
+        explanation: Aufeinanderfolgende Glieder haben dieselbe Reihenfolge der Satzglieder (a b – a b).
+      - type: definition
+        term: Überkreuzstellung (Chiasmus)
+        explanation: Aufeinanderfolgende Glieder haben die umgekehrte Reihenfolge der Satzglieder (a b – b a).
+      - type: definition
+        term: Dreierfigur (Trikolon)
+        explanation: Drei gleichartige Glieder folgen aufeinander.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Schreib die Glieder untereinander und gib jedem Satzglied einen Buchstaben. a b – a b ist Gleichlauf,
+              a b – b a ist Überkreuzstellung. Eine Stelle kann mehrere Stilmittel tragen: Caesars *Vēnī, vīdī, vīcī*
+              ist eine Steigerung und zugleich eine Dreierfigur.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: honor, forms: [honōris], gender: m, source: die Ehre }
+          - { target: glōria, forms: [glōriae], gender: f, source: der Ruhm }
+          - { target: "sēnsus commūnis", source: der gesunde Verstand }
+          - { target: "terrēre, terreō", source: erschrecken }
+          - { target: "fallere, fallō", source: täuschen }
+          - { target: corvus, forms: [corvī], gender: m, source: der Rabe }
+          - { target: "imitārī, imitor", source: nachahmen }
+          - { target: vacca, forms: [vaccae], gender: f, source: die Kuh }
+          - { target: capella, forms: [capellae], gender: f, source: die Ziege }
+          - { target: ovis, forms: [ovis], gender: f, source: das Schaf }
+          - { target: vestis, forms: [vestis], gender: f, source: die Kleidung }
+          - { target: nummus, forms: [nummī], gender: m, source: die Münze }
+          - { target: familia, forms: [familiae], gender: f, source: die Dienerschaft }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: true-false
+        id: gleichlauf-gleiche-woerter
+        text: Für einen Gleichlauf (Parallelismus) müssen in beiden Gliedern dieselben Wörter stehen.
+        answer: false
+        hint: Vergleiche die zwei Zeilen von den zwei Säcken. Welche Wörter sind dort gleich?
+        explanation: Gleich ist die Reihenfolge der Satzglieder, nicht die Wörter.
+      - type: single-choice
+        id: gleichlauf-erkennen
+        text: "Phaedrus 1,7,3–4: quibus honōrem et glōriam Fortūna tribuit, / sēnsum commūnem abstulit – „denen das Glück Ehre und Ruhm gegeben, den gesunden Verstand aber genommen hat“. Welches Stilmittel des Satzbaus steckt in der Reihenfolge?"
+        options:
+          - text: Überkreuzstellung (Chiasmus)
+            correct: false
+            info: Dafür müsste die zweite Hälfte mit dem Prädikat beginnen.
+          - text: Dreierfigur (Trikolon)
+            correct: false
+            info: Es gibt zwei Glieder, nicht drei.
+          - text: Gleichlauf (Parallelismus)
+            correct: true
+            info: Zweimal erst das Objekt, dann das Prädikat.
+        explanation: "Objekt – Prädikat, dann wieder Objekt – Prädikat: a b – a b."
+      - type: ordering
+        id: ueberkreuz-bauen
+        text: "Erstes Glied: Vulpēs ūvās petit (Subjekt – Objekt – Prädikat), „Der Fuchs will Trauben“. Bring die Wörter des zweiten Glieds in eine Reihenfolge, die eine Überkreuzstellung (Chiasmus) bildet: „der Frosch ahmt das Rind nach“."
+        items: [imitātur (Prädikat), bovem (Objekt), rāna (Subjekt)]
+        explanation: "a b c – c b a: Vulpēs ūvās petit, imitātur bovem rāna."
+      - type: matching
+        id: satzbau-zuordnen
+        text: Ordne jeder Stelle ihr Stilmittel zu.
+        pairs:
+          - left: "Lupus agnum terret, vulpēs corvum fallit. (selbst gebaut) – „Der Wolf erschreckt das Lamm, der Fuchs täuscht den Raben.“"
+            right: Gleichlauf (Parallelismus)
+          - left: "Lupus agnum terret, fallit corvum vulpēs. (selbst gebaut) – „Der Wolf erschreckt das Lamm, der Fuchs täuscht den Raben.“"
+            right: Überkreuzstellung (Chiasmus)
+          - left: "veste, nummīs, familiā hominem exōrnāvit (Phaedrus 4,23,23–24) – „mit Kleidung, Geld und Dienern stattete er den Mann aus“"
+            right: Dreierfigur (Trikolon)
+        explanation: "Subjekt – Objekt – Prädikat zweimal ist Gleichlauf; umgekehrt im zweiten Glied ist Überkreuzstellung; drei gleichartige Glieder sind eine Dreierfigur."
+      - type: multiple-choice
+        id: dreierfigur-erkennen
+        text: In welchen Stellen steht eine Dreierfigur (Trikolon)? Wähle alle passenden.
+        options:
+          - text: "Superior stābat lupus, longēque īnferior agnus. (Phaedrus 1,1,2–3) – „Weiter oben stand der Wolf, weit unterhalb das Lamm.“"
+            correct: false
+            info: Zwei Glieder, nicht drei.
+          - text: "Vacca et capella et patiēns ovis iniūriae (Phaedrus 1,5,3) – „Die Kuh und die Ziege und das Schaf, das Unrecht erduldet“"
+            correct: true
+            info: Drei gleichartige Glieder, drei Tiere als Subjekt.
+          - text: "Hī zōnās, illī rēs pretiōsās colligunt. (Phaedrus 4,23,11) – „Diese sammeln Gürtel, jene wertvolle Dinge ein.“"
+            correct: false
+            info: Zwei Glieder, hī und illī.
+        explanation: Nur bei Kuh, Ziege und Schaf folgen drei gleichartige Glieder aufeinander.
+  - type: section
+    id: kartei
+    title: Deine Kartei
+    blocks:
+      - type: text
+        text: "★ neu auf dieser Seite, ✓ schon gesammelt. Jetzt fehlt keine Karte mehr."
+      - type: vue-component
+        component: Kartei
+        props:
+          karten: { data: kartei }
+          neu: [parallelismus, chiasmus, trikolon]
+          bisher: [lehre, alliteration, anapher, antithese, klimax, metapher, hyperbaton, ellipse]
+          stand: "{neu} Karten neu, {gesammelt} schon gesammelt"
+          labelNeu: neu
+          labelGesammelt: gesammelt
+          labelLeer: noch leer
+        nojs: |
+          Deine Stilmittel-Kartei ist für Kapitel 1 voll: neu sind **Gleichlauf (Parallelismus)**, **Überkreuzstellung
+          (Chiasmus)** und **Dreierfigur (Trikolon)**. Schon gesammelt: Lehre vorn oder hinten (Promythion, Epimythion),
+          Gleicher Anlaut (Alliteration), Gleicher Anfang (Anapher), Gegensatz (Antithese), Steigerung (Klimax),
+          Bildlicher Ausdruck (Metapher), Sperrung (Hyperbaton), Auslassung (Ellipse).
+      - type: text
+        text: |
+          **Ella:** Alle Karten! Aber ein Plakat, auf dem nur Namen stehen, ist langweilig.
+
+          **Jonas:** Dann fragen wir als Letztes die dritte Lupen-Frage: Was soll das alles bei den Lesern bewirken?
