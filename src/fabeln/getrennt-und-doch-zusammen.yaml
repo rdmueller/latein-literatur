@@ -54,7 +54,7 @@ blocks:
           darüber, Zahl 1: **turbulentam** und **aquam**.
       - type: text
         text: |
-          *turbulentam* und *aquam* gehören nach KNG zusammen, aber drei Wörter stehen dazwischen. Das heißt
+          *turbulentam* und *aquam* gehören nach KNG zusammen, aber zwei Wörter stehen dazwischen. Das heißt
           **Sperrung (Hyperbaton)**. Das Substantiv kann auch vorn stehen:
       - type: vue-component
         component: LupenText
@@ -203,21 +203,21 @@ blocks:
             - { answer: [0, 1], seed: 2 }
             - { answer: [3, 4], seed: 3 }
       - type: true-false
-        id: ellipse-subjekt
-        text: "In vīdit (er sah) fehlt das Subjekt. Das ist eine Auslassung (Ellipse)."
-        answer: false
-        hint: Steckt „er“ vielleicht schon in der Endung von vīdit?
-        explanation: Das Subjekt steckt in der Verbendung -it. Das ist im Lateinischen normal, keine Ellipse.
+        id: ellipse-vulgare
+        text: "In Vulgāre amīcī nōmen, sed rāra est fidēs („Gewöhnlich ist das Wort ‚Freund‘, aber selten ist die Treue“, Phaedrus 3,9,1) fehlt im ersten Teil ein leicht ergänzbares est. Das ist eine Auslassung (Ellipse)."
+        answer: true
+        hint: Wo steht est, und welcher Teil des Satzes braucht es noch einmal?
+        explanation: "Vulgāre [est] amīcī nōmen: Das est denkt man aus dem zweiten Teil mit."
       - type: single-choice
         id: ellipse-ergaenzen
         text: "Frosch und Rind (Phaedrus 1,24,8): Der Frosch fragt, wer größer sei. Illī dīxērunt bovem – „Sie sagten: das Rind.“ Was muss man im Lateinischen ergänzen?"
         options:
-          - text: "nōn esse (sei nicht)"
+          - text: "minōrem esse (sei kleiner)"
             correct: false
-            info: Dann würden die Kinder sagen, das Rind sei nicht da. Sie antworten aber auf die Frage, wer größer sei.
-          - text: "bibere (trinken)"
+            info: Gefragt war, wer größer sei, nicht wer kleiner sei.
+          - text: "rānam esse (sei ein Frosch)"
             correct: false
-            info: Vom Trinken ist in der Frage keine Rede.
+            info: Dass das Rind kein Frosch ist, war nicht gefragt.
           - text: "maiōrem esse (sei größer)"
             correct: true
             info: Die Frage war, wer größer sei. Die Antwort lässt das leicht Ergänzbare weg.
@@ -228,7 +228,7 @@ blocks:
         options:
           - text: "summīs saliēns vīribus (Phaedrus 4,3,2) – „mit allen Kräften springend“"
             correct: true
-            info: summīs und vīribus sind beide Ablativ Plural; saliēns steht dazwischen.
+            info: summīs und vīribus sind beide Ablativ Plural; saliēns steht dazwischen. Nebenbei ist summīs saliēns ein gleicher Anlaut.
           - text: "lacerat iniūstā nece (Phaedrus 1,1,13) – „er zerreißt es in einem ungerechten Tod“"
             correct: false
             info: iniūstā und nece gehören zusammen, stehen aber direkt nebeneinander.
@@ -259,5 +259,5 @@ blocks:
           Gleichlauf (Parallelismus), Überkreuzstellung (Chiasmus), Dreierfigur (Trikolon).
       - type: text
         text: |
-          **Jonas:** Bei den zwei Säcken (*Pērās … duās*) geht es weiter: Die beiden nächsten Zeilen sind fast gleich
-          gebaut. Das schauen wir uns auf dem nächsten Plakat an.
+          **Ella:** Das Plakat zu Wolf und Lamm ist fertig. Jetzt kommt das zweite: Der Hund im Fluss. Dort will ich
+          zeigen, wie Phaedrus die Lehre gebaut hat.

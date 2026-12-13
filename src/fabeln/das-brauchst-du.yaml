@@ -2,6 +2,11 @@
 title: Das brauchst du hier
 description: "Kurz wiederholt: Textsorten, einen Text gliedern, einen Text deuten und die KNG-Regel."
 recap: [latein/textsorten-erkennen, latein/text-gliedern, latein/text-deuten, latein/kng-kongruenz]
+recapTitles:
+  latein/textsorten-erkennen: Textsorten
+  latein/text-gliedern: Text gliedern und wiedergeben
+  latein/text-deuten: Text deuten und bewerten
+  latein/kng-kongruenz: KNG-Kongruenz
 scope: |
   Wiederholung von vier Fähigkeiten, die das Kapitel voraussetzt und nicht selbst übt. Textsorten: Erzählung, Dialog,
   Brief und Rede an ihren Merkmalen unterscheiden. Text gliedern und wiedergeben: einen Text in Abschnitte teilen und
@@ -63,7 +68,7 @@ blocks:
         right: Genau, ohne Textbeleg keine Deutung.
         wrong: Lies auf der Seite „Den Text deuten“ nach.
       - type: self-test
-        question: "servī magnīs saxīs mūrum aedificant – „die Sklaven bauen mit großen Steinen eine Mauer“. Zu welchem Wort gehört magnīs?"
+        question: "servī magnīs saxīs mūrum aedificant (selbst gebaut) – „die Sklaven bauen mit großen Steinen eine Mauer“. Zu welchem Wort gehört magnīs?"
         options:
           - text: servī
             correct: false

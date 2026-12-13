@@ -6,7 +6,7 @@ scope: |
   Die Seite führt die drei übrigen Stilmittel des Bausteins ein. Gegensatz (Antithese): gegensätzliche Begriffe werden
   einander gegenübergestellt, z. B. superior – īnferior (weiter oben – weiter unten, Phaedrus 1,1,2–3). Steigerung
   (Klimax): eine Steigerung über mindestens drei Glieder, z. B. Vēnī, vīdī, vīcī (Caesar) und der selbst gebaute Satz
-  Rāna sē īnflat, magis īnflat, rumpitur. Bildlicher Ausdruck (Metapher): ein Ausdruck wird in einen anderen Bereich
+  Rāna sē īnflat, magis sē īnflat, rumpitur. Bildlicher Ausdruck (Metapher): ein Ausdruck wird in einen anderen Bereich
   übertragen, ohne „wie“, z. B. latrō (Räuber) für den Wolf (Phaedrus 1,1,4). Mit „wie“ (lateinisch ut) ist es ein
   Vergleich, keine Metapher. Die Lernenden markieren Gegensätze, unterscheiden Metapher und Vergleich und erkennen
   Steigerungen. Die Wirkung wird auf der letzten Seite des Kapitels geübt.
@@ -57,7 +57,7 @@ blocks:
         explanation: Gegensätzliche Begriffe werden einander gegenübergestellt.
       - type: text
         text: |
-          Eine **Steigerung (Klimax)** braucht mindestens drei Glieder, und jedes geht weiter als das davor. Der Frosch
+          Eine **Steigerung (Klimax)** braucht mindestens drei Stufen (Glieder), und jede geht weiter als die davor. Der Frosch
           aus Phaedrus 1,24 bläst sich auf, stärker, bis er platzt. In einem selbst gebauten Satz:
       - type: vue-component
         component: LupenText
@@ -68,11 +68,11 @@ blocks:
           unterschrift: "Selbst gebaut, frei nach Phaedrus 1,24 (Frosch und Rind)"
           legende: Legende
         nojs: |
-          Selbst gebaut, frei nach Phaedrus 1,24: *Rāna sē īnflat, magis īnflat, rumpitur.* – „Der Frosch bläst sich
+          Selbst gebaut, frei nach Phaedrus 1,24: *Rāna sē īnflat, magis sē īnflat, rumpitur.* – „Der Frosch bläst sich
           auf, bläst sich stärker auf, platzt.“ Markiert als Steigerung (Klimax), grün, dick unterstrichen, Stufen 1, 2,
-          3: **īnflat** (1), **magis īnflat** (2), **rumpitur** (3).
+          3: **īnflat** (1), **magis sē īnflat** (2), **rumpitur** (3).
       - type: text
-        text: "Berühmt ist Caesars Meldung nach einem schnellen Sieg im Jahr 47 v. Chr.:"
+        text: "Berühmt ist Caesars Meldung nach einem schnellen Sieg im Jahr 47 v. Chr. Nebenbei ist sie auch ein gleicher Anlaut (v, gesprochen w):"
       - type: vue-component
         component: LupenText
         props:
@@ -86,7 +86,7 @@ blocks:
           3: **vēnī**, **vīdī**, **vīcī**.
       - type: definition
         term: Steigerung (Klimax)
-        explanation: Eine Steigerung über mindestens drei Glieder.
+        explanation: Mindestens drei Stufen (Glieder), und jede geht weiter als die davor.
       - type: text
         text: |
           Phaedrus nennt den Wolf an einer Stelle nicht Wolf, sondern **latrō**, „Räuber“. Ein Wort aus einem anderen
@@ -111,9 +111,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Der Wolf ist ein Räuber“ ist ein bildlicher Ausdruck (Metapher). „Der Wolf ist **wie** ein Räuber“ ist ein
-              **Vergleich**: Das Wort „wie“ (lateinisch *ut*) zeigt, dass zwei Dinge verglichen werden. Eine Steigerung
-              braucht drei Glieder, die immer stärker werden; zwei reichen nicht.
+              „Mein Bruder ist ein Fuchs“ ist ein bildlicher Ausdruck (Metapher). „Mein Bruder ist schlau **wie** ein Fuchs“
+              ist ein **Vergleich**: Das Wort „wie“ (lateinisch *ut*) zeigt, dass zwei Dinge verglichen werden. Eine
+              Steigerung braucht drei Stufen, die immer stärker werden; zwei reichen nicht.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -134,7 +134,7 @@ blocks:
               target: cēnsor,
               forms: [cēnsōris],
               gender: m,
-              source: "der Zensor (römischer Beamter, der über die Sitten der Bürger urteilte)",
+              source: "der Sittenrichter (cēnsor: römischer Beamter, der über die Sitten urteilte)",
             }
           - { target: "clāmāre, clāmō", source: schreien }
           - { target: "minārī, minor", source: drohen }
@@ -165,14 +165,6 @@ blocks:
               fehler:
                 - woerter: [1, 3]
                   meldung: Ehre und Ruhm sind fast dasselbe, keine Gegenteile. Was tut Fortūna in den zwei Gliedern?
-            - aufgabe: Tippe die zwei Wörter an, die den Gegensatz (Antithese) bilden.
-              stelle: Phaedrus 3,9,1
-              woerter: [Vulgāre, amīcī, "nōmen,", sed, rāra, est, fidēs.]
-              deutsch: "Gewöhnlich ist das Wort „Freund“, aber selten ist die Treue."
-              loesung: [0, 4]
-              fehler:
-                - woerter: [2, 6]
-                  meldung: Wort und Treue werden verglichen, aber sie sind keine Gegenteile. Welche zwei Eigenschaften stehen gegeneinander?
           zuWenig: Ein Gegensatz hat zwei Seiten. Welches Wort ist das Gegenteil des angetippten?
           zuViel: Mindestens ein angetipptes Wort ist kein Gegenteil des anderen. Welches?
           nichts: Tippe zuerst die zwei Wörter an, die du für Gegenteile hältst.
@@ -182,11 +174,10 @@ blocks:
           accepted:
             - { answer: [0, 1], seed: 1 }
             - { answer: [8, 5], seed: 2 }
-            - { answer: [0, 4], seed: 3 }
           rejected:
             - { answer: [4, 5], seed: 1 }
             - { answer: [1, 3], seed: 2 }
-            - { answer: [0], seed: 3 }
+            - { answer: [0], seed: 1 }
       - type: true-false
         id: metapher-vergleich
         text: "Im selbst gebauten Satz Lupus ut latrō agnum petit („Der Wolf greift das Lamm an wie ein Räuber“) steht ein bildlicher Ausdruck (Metapher)."
@@ -211,29 +202,29 @@ blocks:
         id: stilmittel-zuordnen
         text: Ordne jeder Stelle zu, was in ihr steckt.
         pairs:
-          - left: "Lupus clāmat, minātur, agnum necat. (selbst gebaut) – „Der Wolf schreit, droht, tötet das Lamm.“"
+          - left: "Vulpēs salit, altius salit, altissimē salit. (selbst gebaut) – „Der Fuchs springt, springt höher, springt am höchsten.“"
             right: Steigerung (Klimax)
-          - left: "Vērum est aviditās dīves et pauper pudor. (Phaedrus 2,1,12) – „Wahr ist: Die Gier ist reich und die Scham arm.“"
+          - left: "Vulgāre amīcī nōmen, sed rāra est fidēs. (Phaedrus 3,9,1) – „Gewöhnlich ist das Wort ‚Freund‘, aber selten ist die Treue.“"
             right: Gegensatz (Antithese)
           - left: "Aliī simul dēlinquunt, cēnsōrēs sumus. (Phaedrus 4,10,5) – „Sobald andere einen Fehler machen, sind wir Sittenrichter.“"
             right: Bildlicher Ausdruck (Metapher)
           - left: "Lupus ut latrō agnum petit. (selbst gebaut) – „Der Wolf greift das Lamm an wie ein Räuber.“"
             right: Vergleich mit „wie“ (ut)
-        explanation: Drei Glieder werden stärker (Klimax); reich und arm stehen gegeneinander (Antithese); wir sind keine echten Zensoren (Metapher); ut heißt „wie“ (Vergleich).
+        explanation: Drei Stufen werden stärker (Klimax); gewöhnlich und selten stehen gegeneinander (Antithese); wir sind keine echten Sittenrichter (Metapher); ut heißt „wie“ (Vergleich).
       - type: multiple-choice
         id: klimax-erkennen
         text: In welchen selbst gebauten Sätzen steht eine Steigerung (Klimax)? Wähle alle passenden.
         options:
           - text: "Agnus bibit, lupus bibit. – „Das Lamm trinkt, der Wolf trinkt.“"
             correct: false
-            info: Zwei Glieder, die gleich stark sind. Eine Steigerung braucht drei, die immer stärker werden.
-          - text: "Vulpēs salit, altius salit, altissimē salit. – „Der Fuchs springt, springt höher, springt am höchsten.“"
+            info: Zwei Glieder, gleich stark. Eine Steigerung braucht drei Stufen, die stärker werden.
+          - text: "Lupus clāmat, minātur, agnum necat. – „Der Wolf schreit, droht, tötet das Lamm.“"
             correct: true
-            info: Drei Glieder, jedes geht weiter als das davor.
-          - text: "Vulpēs salit, cadit, salit. – „Der Fuchs springt, fällt, springt.“"
+            info: Drei Stufen, jede geht weiter als die davor.
+          - text: "Lupus agnum necat, minātur, clāmat. – „Der Wolf tötet das Lamm, droht, schreit.“"
             correct: false
-            info: "Drei Glieder, aber sie werden nicht stärker: Der Fuchs springt am Ende wie am Anfang."
-        explanation: Nur beim Fuchs, der höher und am höchsten springt, wird jedes Glied stärker.
+            info: "Drei Stufen, aber sie werden schwächer: Nach dem Töten kommt nur noch Drohen und Schreien."
+        explanation: Nur in clāmat – minātur – necat wird jede Stufe stärker; dieselben Wörter rückwärts steigern nicht.
   - type: section
     id: kartei
     title: Deine Kartei
@@ -260,4 +251,4 @@ blocks:
           **Ella:** Fünf Stilmittel! Aber mir fällt auf: Bei Phaedrus stehen Wörter oft weit auseinander, die
           zusammengehören. *turbulentam fēcistī mihi aquam* – was ist da trüb?
 
-          **Jonas:** Das klären wir auf dem nächsten Plakat.
+          **Jonas:** Das klären wir als Nächstes.

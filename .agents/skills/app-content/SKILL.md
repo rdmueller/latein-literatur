@@ -43,9 +43,9 @@ recap `aussprache-und-betonung` (#528), `griechische-sagen` (#541).
 | `das-brauchst-du` | – | drei `self-test` (Dialog, Textbeleg, KNG *magnīs saxīs*) |
 | `fabel` | `wolf-lamm-handlung` (1,1,1–13), `wolf-lamm-lehre` (1,1,14–15), Lupen-Tabelle | `fabel-einstieg`, `fabel-promythion` (1,3,1–4), `fabel-lehre-zuordnen` (1,4; 1,5; 1,8; 1,25), `fabel-rede-keine-lehre` (4,3), `fabel-eigene-worte` (4,3), `frosch-rind` + `fabel-lehre-heute` (open-task) |
 | `gleiche-laute` | `wolf-wahrheit` (1,1,9), `geschwister-anapher` (3,8,15–16), `dohle-anapher` (1,3,13–16) | `alliteration-einstieg`, `alliteration-erkennen`, `alliteration-endung`, `alliteration-markieren` (4,3,2; 1,3,5; 5,3,1), `anapher-erkennen`, `anapher-ende` (3,2), `alliteration-paar` (generated, `belege.yaml`) |
-| `gegensatz-und-bild` | `wolf-oben-unten` (1,1,2–3), `frosch-klimax` (selbst gebaut), `caesar-klimax`, `wolf-raeuber` (1,1,3–4) | `antithese-einstieg`, `antithese-markieren` (1,24,1; 1,7,3–4; 3,9,1), `metapher-vergleich`, `metapher-spiegel` (1,4,3), `stilmittel-zuordnen`, `klimax-erkennen` |
-| `getrennt-und-doch-zusammen` | `wolf-truebes-wasser` (1,1,5–6), `saecke-sperrung` (4,10,1), `wolf-auslassung` (1,1,2–3), `feigling-auslassung` (5,2,15) | `hyperbaton-einstieg`, `hyperbaton-kng` (choice), `hyperbaton-markieren` (1,13,4; 1,13,11; 4,10,2), `ellipse-subjekt`, `ellipse-ergaenzen` (1,24,8), `hyperbaton-erkennen` |
-| `gleich-gebaut` | `hund-ueberkreuz` (1,4,1), `saecke-gleichlauf` (4,10,2–3), `simonides-dreierfigur` (4,23,16–17) | `chiasmus-einstieg`, `gleichlauf-gleiche-woerter`, `gleichlauf-erkennen` (1,7,3–4), `ueberkreuz-bauen` (ordering), `satzbau-zuordnen`, `dreierfigur-erkennen` |
+| `gegensatz-und-bild` | `wolf-oben-unten` (1,1,2–3), `frosch-klimax` (selbst gebaut), `caesar-klimax`, `wolf-raeuber` (1,1,3–4) | `antithese-einstieg`, `antithese-markieren` (1,24,1; 1,7,3–4), `metapher-vergleich`, `metapher-spiegel` (1,4,3), `stilmittel-zuordnen`, `klimax-erkennen` |
+| `getrennt-und-doch-zusammen` | `wolf-truebes-wasser` (1,1,5–6), `saecke-sperrung` (4,10,1), `wolf-auslassung` (1,1,2–3), `feigling-auslassung` (5,2,15) | `hyperbaton-einstieg`, `hyperbaton-kng` (choice), `hyperbaton-markieren` (1,13,4; 1,13,11; 4,10,2), `ellipse-vulgare` (3,9,1), `ellipse-ergaenzen` (1,24,8), `hyperbaton-erkennen` |
+| `gleich-gebaut` | `hund-ueberkreuz` (1,4,1), `simonides-gleichlauf` (4,23,11), `simonides-dreierfigur` (4,23,16–17) | `chiasmus-einstieg`, `ueberkreuz-pruefen`, `ueberkreuz-bauen` (ordering), `satzbau-zuordnen`, `dreierfigur-erkennen` |
 | `wirkung` | `saecke-ganz` (4,10), Deutung A/B | `wirkung-einstieg`, `wirkung-feste-regel`, `wirkung-belege`, `wirkung-zuordnen`, `wirkung-hund` (1,4,1), `wirkung-urteil` (open-task) |
 
 Selbst gebaute Sätze (immer als „selbst gebaut“ gekennzeichnet): *Rāna sē īnflat, magis īnflat, rumpitur.*; *Lupus
@@ -165,6 +165,8 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
     höchstens eine Marke; für eine andere Sicht auf dieselbe Stelle eine eigene Stelle-id anlegen.
     Farbe und Linie/Form immer zusammen; die Legende unter dem Text zeigt ein Musterwort („Abc“) in der Marke, den
     Namen und `aussehen` aus `kartei.yaml`.
+  - Prop `zeilennummern: true`, wenn Aufgaben Zeilen nennen (Seite `wirkung`). Sind an einer Stelle nicht alle
+    Stilmittel markiert, sagt die Unterschrift, welche fehlen.
   - Ohne JavaScript: `nojs` gibt den Text mit den Marken in Worten.
 - `Kartei` zeigt alle Karten aus `src/data/kartei.yaml` (`id`, `name`, `merkmal`, `kapitel`, `zeichen`, `aussehen`);
   Props `neu` und `bisher` (ids) sagen, welche auf dieser Seite dazukommen und welche schon gesammelt sind. Ein Satz
@@ -172,7 +174,7 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
   Kapitel: Kapitel 2–3 hängen ihre Karten an.
 - `Markieren`: Props `aufgaben` (je `aufgabe`, `stelle`, `woerter`, `deutsch`, `loesung`, `fehler`, `weitere`),
   `zuWenig`, `zuViel`, `nichts`, `auswahl` („Gewählt: {woerter}“), `keine`. Ein typischer Fehler greift auch, wenn
-  seine Wörter unter anderen gewählt sind. Mindestens drei Aufgaben je Block. `weitere` nennt kein Stilmittel einer
+  seine Wörter unter anderen gewählt sind. Mindestens zwei Aufgaben je Block, jede mit eindeutiger Wortmenge. `weitere` nennt kein Stilmittel einer
   späteren Seite beim Namen, nur die Seite.
 - Tabellen bei 360 px höchstens zwei Spalten. Unten ≥ 50 px frei.
 
@@ -217,3 +219,8 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
 - Lückenaufgaben: Übersetzung und Wortblock dürfen das Lückenwort nicht verraten (*aliī … aliī* war abschreibbar).
 - Ablenker der generierten Aufgabe sind Fehlvorstellungen, nicht einfach andere Wortpaare.
 - Seitenverweise nur auf Seiten, die es gibt; Kartei ohne Platzhalter späterer Kapitel (Lernenden-Prüfung).
+- Dieselbe lateinische Zeile hat auf jeder Seite dieselbe Übersetzung (Gesamtprüfung).
+- Übergänge der Geschichte am Seitenende müssen zur nächsten Seite passen (Plakat-Wechsel nur, wo er stattfindet).
+- Gleichlauf/Überkreuzstellung nur an Stellen, deren Satzglieder eindeutig sind (nicht 4,10,2–3, nicht 1,7,3–4).
+- Eine Stelle mit zwei möglichen Gegensatzpaaren gehört nicht in eine Antipp-Aufgabe (3,9,1).
+- Zeilenumbruch in YAML-Text nie vor „1.“ o. Ä.: Markdown macht daraus eine Liste („im 1. Jahrhundert“).

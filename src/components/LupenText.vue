@@ -20,6 +20,8 @@ const props = defineProps<{
   unterschrift: string;
   /** The title of the legend. */
   legende: string;
+  /** Whether each line shows its number, for tasks that name lines. */
+  zeilennummern?: boolean;
 }>();
 
 // marks that carry a group sign (a number or a letter) beside the word
@@ -39,6 +41,7 @@ const eintraege = computed(() => legendeVon(text.value, props.karten));
         :class="zeile.art ? `lupen-art-${zeile.art}` : undefined"
       >
         <p class="lupen-text-latein" lang="la">
+          <span v-if="zeilennummern" class="lupen-nummer">{{ z + 1 }}</span>
           <template v-for="(wort, i) in zeile.woerter" :key="i">
             <span v-if="wort.m" class="lupen-wort" :class="`lupen-marke-${wort.m}`">
               <span aria-hidden="true">
@@ -134,6 +137,14 @@ const eintraege = computed(() => legendeVon(text.value, props.karten));
   margin: 0;
   font-size: 1.15rem;
   line-height: 2;
+}
+
+.lupen-nummer {
+  display: inline-block;
+  min-width: 1.5rem;
+  color: var(--page-muted);
+  font-size: 0.85rem;
+  font-weight: bold;
 }
 
 .lupen-text-deutsch {

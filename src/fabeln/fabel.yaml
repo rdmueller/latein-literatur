@@ -44,12 +44,12 @@ blocks:
           - text: Wer stärker ist, findet gegen Schwächere immer einen Vorwand.
             correct: true
             info: Der Wolf erfindet einen Grund nach dem anderen; recht hat er nie.
-          - text: Man soll nicht aus einem Bach trinken, aus dem schon ein anderer trinkt.
+          - text: Wer im Recht ist, setzt sich am Ende durch.
             correct: false
-            info: Das bleibt bei der Handlung. Eine Lehre sagt etwas über Menschen, nicht über Bäche.
-          - text: Lämmer sind klüger als Wölfe.
+            info: Das Lamm ist im Recht und wird trotzdem gefressen.
+          - text: Schwache sollen Starken nicht widersprechen.
             correct: false
-            info: Die besseren Gründe retten das Lamm nicht. Und eine Lehre spricht über Menschen.
+            info: Phaedrus tadelt nicht das Lamm, sondern den Wolf.
         explanation: Die Tiere stehen für Menschen.
   - type: section
     id: erklaerung
@@ -57,9 +57,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          In einer **Fabel** handeln und sprechen Tiere; gemeint sind Menschen. Phaedrus war ein Freigelassener des Kaisers Augustus. Er schrieb im
-          1. Jahrhundert n. Chr. Fabeln nach dem Vorbild des Griechen Äsop, in Versen. Den letzten Satz von Wolf und Lamm
-          schreibt Phaedrus selbst, nicht der Wolf und nicht das Lamm:
+          In einer **Fabel** handeln und sprechen Tiere; gemeint sind Menschen. Phaedrus war ein Freigelassener des
+          Kaisers Augustus. Er schrieb im ersten Jahrhundert n. Chr. Fabeln nach dem Vorbild des Griechen Äsop, in
+          Versen. Die **Lehre** steht als eigener Satz außerhalb der Geschichte. Steht sie am Ende, heißt sie **Lehre am
+          Ende (Epimythion)**. Manche Fabeln beginnen mit ihr: **Lehre am Anfang (Promythion)**. Den letzten Satz von
+          Wolf und Lamm schreibt Phaedrus selbst, nicht der Wolf und nicht das Lamm:
       - type: vue-component
         component: LupenText
         props:
@@ -74,9 +76,7 @@ blocks:
           unterdrücken.“ Markiert als Lehre (Balken links neben beiden Zeilen).
       - type: text
         text: |
-          Die Lehre steht als eigener Satz außerhalb der Geschichte. Steht sie am Ende, heißt sie **Lehre am Ende
-          (Epimythion)**. Manche Fabeln beginnen mit ihr: **Lehre am Anfang (Promythion)**. Die Lupe hilft dir, eine
-          Fabel zu lesen:
+          Das ist hier also eine Lehre am Ende. Die Lupe hilft dir, eine Fabel zu lesen:
       - type: table
         caption: Wolf und Lamm unter der Wirkungs-Lupe
         header: [Frage der Lupe, Bei Wolf und Lamm]
@@ -126,6 +126,10 @@ blocks:
           - { target: cōnsilium, forms: [cōnsiliī], gender: n, source: der Rat }
           - { target: prāvus, source: schlecht }
           - { target: "dērīdēre, dērīdeō", source: auslachen }
+          - { target: "dēsīderāre, dēsīderō", source: verlangen }
+          - { target: cautus, source: vorsichtig }
+          - { target: "perdere operam", source: seine Mühe verlieren }
+          - { target: turpiter, source: schändlich }
   - type: section
     id: uebung
     title: Übung
@@ -156,13 +160,13 @@ blocks:
             right: Quī pretium meritī ab improbīs dēsīderat, bis peccat. (1,8)
           - left: Ein Krokodil rät einem Hund, in Ruhe aus dem Nil zu trinken; der Hund durchschaut es.
             right: Cōnsilia quī dant prāva cautīs hominibus, et perdunt operam et dērīdentur turpiter. (1,25)
-        explanation: "Zu Recht verliert sein Eigenes, wer Fremdes will. – Nie ist ein Bündnis mit einem Mächtigen treu. – Wer von Bösen Lohn verlangt, irrt zweimal. – Wer Vorsichtigen schlechten Rat gibt, wird ausgelacht."
+        explanation: "Zu Recht verliert sein Eigenes, wer Fremdes will. – Nie ist ein Bündnis mit einem Mächtigen treu. – Wer von Bösen Lohn verlangt, irrt zweimal. – Wer Vorsichtigen schlechten Rat gibt, verliert seine Mühe und wird ausgelacht."
       - type: true-false
         id: fabel-rede-keine-lehre
         text: "Phaedrus 4,3: Ein Fuchs springt vergeblich nach Trauben. Dann sagt er: Nōndum mātūra est; nōlō acerbam sūmere. („Sie ist noch nicht reif; ich will keine saure nehmen.“) Dieser Satz ist die Lehre der Fabel."
         answer: false
         hint: Wer spricht diesen Satz – Phaedrus oder ein Tier der Geschichte?
-        explanation: "Das sagt der Fuchs in der Handlung. Die Lehre folgt danach als eigener Satz: Quī facere quae nōn possunt verbīs ēlevant, / ascrībere hoc dēbēbunt exemplum sibi."
+        explanation: "Das sagt der Fuchs in der Handlung. Die Lehre folgt danach als eigener Satz: Quī facere quae nōn possunt verbīs ēlevant, / ascrībere hoc dēbēbunt exemplum sibi. – „Wer kleinredet, was er nicht schafft, soll dieses Beispiel auf sich beziehen.“"
       - type: multiple-choice
         id: fabel-eigene-worte
         text: "Die Lehre von Phaedrus 4,3 lautet übersetzt: „Wer kleinredet, was er nicht schafft, soll dieses Beispiel auf sich beziehen.“ Welche Sätze sagen sie richtig in eigenen Worten? Wähle alle passenden."
@@ -179,7 +183,7 @@ blocks:
           - text: Wer etwas nicht bekommt, behauptet oft, er habe es gar nicht gewollt.
             correct: true
             info: Auch das trifft die Ausrede des Fuchses.
-        explanation: Eine Lehre in eigenen Worten spricht über Menschen und trifft die Geschichte.
+        explanation: Eine Lehre spricht über Menschen und trifft die Geschichte.
       # reading-text
       - type: vue-component
         component: LupenText
@@ -235,5 +239,5 @@ blocks:
           (Trikolon).
       - type: text
         text: |
-          **Jonas:** Lehre gefunden. Aber warum klingt der Wolf so bedrohlich? Beim nächsten Plakat hören wir genau
-          hin, wie Phaedrus seine Wörter wählt.
+          **Jonas:** Lehre gefunden. Für unser Plakat schauen wir als Nächstes genauer hin: Wie hat Phaedrus seine
+          Wörter gewählt?

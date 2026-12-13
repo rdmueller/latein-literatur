@@ -4,11 +4,11 @@ description: "Die Wirkung von Stilmitteln an einer Textstelle erklären und ein 
 competencies: [stilmittel-deuten]
 scope: |
   Die Seite übt die dritte Frage der Wirkungs-Lupe: Was soll der Text bei den Lesern bewirken? Text ist die ganze
-  Fabel Die zwei Säcke (Phaedrus 4,10): Jupiter hat uns zwei Säcke auferlegt, den mit den eigenen Fehlern hinter den
+  Fabel „Die zwei Säcke“ (Phaedrus 4,10): Jupiter hat uns zwei Säcke auferlegt, den mit den eigenen Fehlern hinter den
   Rücken, den mit den fremden vor die Brust; darum sehen wir unsere Fehler nicht, über die Fehler anderer urteilen wir
   wie Sittenrichter (cēnsōrēs). Eine Deutung nennt das Stilmittel mit der Stelle (Zeile und Wörter), sagt, was es an
   genau dieser Stelle bewirkt, und stützt das mit einem Textbeleg. Die Wirkung ergibt sich aus dem Zusammenhang, nie aus
-  einer festen Regel („Alliteration bewirkt immer …“ ist falsch). In Die zwei Säcke stellen die Gegensätze propriīs –
+  einer festen Regel („Alliteration bewirkt immer …“ ist falsch). In „Die zwei Säcke“ stellen die Gegensätze propriīs –
   aliēnīs (eigene – fremde) und post tergum – ante pectus (hinter den Rücken – vor die Brust) das Bild klar vor Augen;
   die Metapher cēnsōrēs zeigt, wie streng wir andere beurteilen. Am Ende steht ein eigenes Urteil: Überzeugt die Fabel
   heute noch, und warum? Kapitel 2 setzt mit Caesar fort.
@@ -33,8 +33,9 @@ blocks:
           stelle: saecke-ganz
           stellen: { data: stellen }
           karten: { data: kartei }
-          unterschrift: "Phaedrus, Fabeln 4,10 (Die zwei Säcke); Übersetzung: eigene"
+          unterschrift: "Phaedrus, Fabeln 4,10 (Die zwei Säcke), mit Zeilennummern; Übersetzung: eigene. Markiert sind nur die Stilmittel, um die es auf dieser Seite geht; die Sperrung Propriīs … vitiīs steckt auch darin."
           legende: Legende
+          zeilennummern: true
         nojs: |
           Phaedrus, Fabeln 4,10, ganz: *Pērās imposuit Iuppiter nōbīs duās: / Propriīs replētam vitiīs post tergum dedit,
           / aliēnīs ante pectus suspendit gravem. / Hāc rē vidēre nostra mala nōn possumus; / aliī simul dēlinquunt,
@@ -121,7 +122,7 @@ blocks:
         explanation: Was ein Stilmittel bewirkt, ergibt sich aus der Stelle. Eine feste Regel gibt es nicht.
       - type: multiple-choice
         id: wirkung-belege
-        text: "Deutung: „Wir sehen die Fehler anderer leichter als unsere eigenen.“ Welche Stellen aus Die zwei Säcke stützen sie? Wähle alle passenden."
+        text: "Deutung: „Wir sehen die Fehler anderer leichter als unsere eigenen.“ Welche Stellen aus „Die zwei Säcke“ stützen sie? Wähle alle passenden."
         options:
           - text: "Zeile 1: Pērās imposuit Iuppiter nōbīs duās."
             correct: false
@@ -135,7 +136,7 @@ blocks:
         explanation: Zeile 2 bis 4 zeigen, wo die Säcke hängen und was daraus folgt.
       - type: matching
         id: wirkung-zuordnen
-        text: Ordne jeder Stelle die Wirkung zu, die sie in Die zwei Säcke hat.
+        text: Ordne jeder Stelle die Wirkung zu, die sie in „Die zwei Säcke“ hat.
         pairs:
           - left: "cēnsōrēs sumus (bildlicher Ausdruck, Zeile 5)"
             right: Wir erscheinen als strenge Richter über die Fehler anderer.
@@ -151,16 +152,16 @@ blocks:
           - text: Die Überkreuzstellung macht jeden Satz schöner.
             correct: false
             info: Das passt auf jeden Text und nennt nichts von dieser Stelle.
-          - text: Die Überkreuzstellung zeigt, dass der Hund gut schwimmen kann.
+          - text: Die Überkreuzstellung zeigt, dass das Fremde wertvoller ist als das Eigene.
             correct: false
-            info: Vom Schwimmen sagt die Lehre nichts.
-          - text: proprium und aliēnum stehen in der Mitte nebeneinander; so springt ins Auge, dass Eigenes gegen Fremdes getauscht wird.
+            info: Die Lehre sagt das Gegenteil, wer Fremdes will, verliert das Eigene.
+          - text: proprium und aliēnum stehen in der Mitte nah beieinander; so springt ins Auge, dass man das Eigene verliert, weil man das Fremde will.
             correct: true
             info: Die Deutung nennt die Wörter und sagt, was die Stellung hier zeigt.
         explanation: Eine passende Deutung nennt Wörter der Stelle und ihre Wirkung genau hier.
       - type: open-task
         id: wirkung-urteil
-        task: "Wähle ein Stilmittel aus Die zwei Säcke. Schreib zwei bis vier Sätze: Wo steht es (Zeile, Wörter)? Was soll es an dieser Stelle bewirken? Überzeugt dich die Fabel heute noch – warum oder warum nicht?"
+        task: "Wähle ein Stilmittel aus „Die zwei Säcke“. Schreib zwei bis vier Sätze: Wo steht es (Zeile, Wörter)? Was soll es an dieser Stelle bewirken? Überzeugt dich die Fabel heute noch – warum oder warum nicht?"
         points:
           - text: Ich habe das Stilmittel richtig benannt und Zeile und Wörter angegeben.
             source: /fabeln/wirkung/#erklaerung
@@ -197,7 +198,7 @@ blocks:
               chiasmus,
               trikolon,
             ]
-          stand: "{gesammelt} Karten gesammelt – Kapitel 1 ist voll."
+          stand: "{gesammelt} Karten gesammelt – alle Karten dieses Kapitels."
           labelNeu: neu
           labelGesammelt: gesammelt
           labelLeer: noch leer
@@ -213,4 +214,4 @@ blocks:
 
           **Ella:** Die Plakate hängen! Neben jedem steht jetzt nicht nur „Alliteration“, sondern warum.
 
-          **Jonas:** Im nächsten Kapitel erzählt einer von sich selbst: Caesar. Mal sehen, was die Lupe da findet.
+          **Jonas:** Die Lupe nehmen wir mit. Mal sehen, was sie bei anderen römischen Texten findet.

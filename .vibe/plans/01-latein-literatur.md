@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 4 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: latein-literatur, first version
@@ -73,6 +73,26 @@ eigenes Urteil über die Wirkung mit Textbelegen.
   allgemeines dazu; 99 zwei gültige Konventionen optisch getrennt, die der App zuerst.
 - Suchwörter: „Stilmittel Latein“, „Phaedrus Fabeln“, „Stilmittel erkennen Klasse 8“, „Latein Lektüre Fabel“,
   „Phaedrus Latein“, „Wolf und Lamm Latein“.
+
+### Gesamtprüfung (Lernende Kl. 8, Latein-Lehrkraft) – was geändert wurde
+
+- Geschichte: drei Plakate (Wolf und Lamm, Der Hund im Fluss, Die zwei Säcke) statt „zu jeder Fabel“; Übergänge
+  zwischen den Seiten passen jetzt; kein Versprechen auf ein Kapitel 2 am Ende.
+- Fakten: Phaedrus 1,30,2 statt 1,30,1; „zwei Wörter“ zwischen turbulentam und aquam; gleicher Anlaut in vēnī,
+  vīdī, vīcī genannt; Übersetzung 1,25 vollständig; Übersetzung der Lehre 4,3 ergänzt; gleiche Übersetzung derselben
+  Zeilen auf allen Seiten (1,1,9; 1,1,13; 4,23,11); Klimax-Satz mit magis sē īnflat.
+- Strittiges entfernt: 3,9,1 aus der Antipp-Aufgabe (auch nōmen/fidēs ist ein Gegensatz); aviditās … pudor
+  (zugleich Überkreuzstellung) aus der Zuordnung; Gleichlauf jetzt an 4,23,11 (Subjekt – Objekt) statt an 4,10,2–3;
+  1,7-Aufgabe gestrichen; Hund-Deutung neu formuliert.
+- Zu leichte Aufgaben ersetzt: Einstieg Seite 1 (Ablenker „Wer im Recht ist …“, „Schwache sollen …“), Klimax mit
+  derselben Reihe rückwärts, Ellipse an 3,9,1, Ablenker minōrem/rānam esse, Gleichlauf-Prüfung am selbst gebauten
+  Satz, Merke-Beispiel für Metapher/Vergleich neu.
+- Klarheit: Lehre-Begriffe vor dem markierten Text erklärt; Stilmittel auf der Startseite erklärt; Klimax-Karte
+  „mindestens drei Stufen, jede geht weiter“; cēnsor einheitlich „Sittenrichter“; Simonides erklärt; Wortblock um
+  dēsīderāre, cautus, perdere operam, turpiter ergänzt; recapTitles statt roher ids; Zeilennummern im LupenText von
+  „Die zwei Säcke“; Hinweis, welche Stilmittel dort nicht markiert sind; selbst gebaute Sätze gekennzeichnet.
+- Nicht änderbar (Runtime): Auswahllisten bei Zuordnungen schneiden lange Texte bei 360 px ab; der Hinweis beim
+  unveränderten Ordnen klingt wie „falsch“; nach „Lösung“ bleiben falsche Häkchen im Markieren stehen.
 
 ### Fach, Bausteine, Kapitel
 
@@ -363,7 +383,7 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit

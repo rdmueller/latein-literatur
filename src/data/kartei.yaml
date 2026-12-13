@@ -26,7 +26,7 @@
   aussehen: violett, doppelt unterstrichen, gleiche Zahl je Paar
 - id: klimax
   name: Steigerung (Klimax)
-  merkmal: Eine Steigerung über mindestens drei Glieder.
+  merkmal: Mindestens drei Stufen (Glieder), und jede geht weiter als die davor.
   kapitel: 1
   zeichen: "↗"
   aussehen: grün, dick unterstrichen, Stufe als Zahl

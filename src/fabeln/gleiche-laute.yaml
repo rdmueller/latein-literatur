@@ -246,7 +246,7 @@ blocks:
             examples:
               accepted: [quidam, quīdam]
               rejected: [alii, aliī, contra]
-        hint: Suche das Wort, das nach den zwei aliī-Gliedern eine neue Gruppe nennt.
+        hint: Lies Glied für Glied. Wo beginnt ein Glied nicht mehr mit aliī?
       - type: generated
         id: alliteration-paar
         given:

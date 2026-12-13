@@ -5,8 +5,8 @@ competencies: [stilmittel-satzbau]
 scope: |
   Die Seite führt drei Stilmittel des Satzbaus ein; verglichen werden immer die Satzglieder (Subjekt, Prädikat,
   Objekt, Adverbiale). Gleichlauf (Parallelismus): aufeinanderfolgende Glieder haben dieselbe Reihenfolge der
-  Satzglieder (a b – a b), z. B. Propriīs … vitiīs post tergum dedit, / aliēnīs ante pectus suspendit (Phaedrus
-  4,10,2–3). Überkreuzstellung (Chiasmus): die Reihenfolge ist umgekehrt (a b – b a), z. B. Āmittit meritō proprium
+  Satzglieder (a b – a b), z. B. Hī zōnās, illī rēs pretiōsās colligunt (Phaedrus 4,23,11: Subjekt – Objekt,
+  Subjekt – Objekt). Überkreuzstellung (Chiasmus): die Reihenfolge ist umgekehrt (a b – b a), z. B. Āmittit meritō proprium
   quī aliēnum appetit (Phaedrus 1,4,1: Prädikat – Objekt, Objekt – Prädikat). Dreierfigur (Trikolon): drei
   gleichartige Glieder, z. B. Praedōnēs adsunt, rapiunt quod quisque extulit, nūdōs relinquunt (Phaedrus 4,23,16–17).
   Eine Stelle kann mehrere Stilmittel tragen: Vēnī, vīdī, vīcī ist Steigerung und Dreierfigur. Gleiche Wörter sind für
@@ -58,34 +58,33 @@ blocks:
         text: |
           Wir vergleichen immer die **Satzglieder**: Subjekt, Prädikat, Objekt, Adverbiale. Hier steht a b, dann b a –
           über Kreuz wie der Buchstabe X. Das heißt **Überkreuzstellung (Chiasmus)**. Stehen die Satzglieder in
-          derselben Reihenfolge, ist es ein **Gleichlauf (Parallelismus)**. Phaedrus erzählt, wo Jupiter unsere Fehler
-          hingehängt hat:
+          derselben Reihenfolge, ist es ein **Gleichlauf (Parallelismus)**. Nebenbei bilden *proprium* und *aliēnum*
+          einen Gegensatz. Bei Phaedrus 4,23 erleidet der Dichter Simonides mit anderen Schiffbruch. Sie retten, was sie
+          können:
       - type: vue-component
         component: LupenText
         props:
-          stelle: saecke-gleichlauf
+          stelle: simonides-gleichlauf
           stellen: { data: stellen }
           karten: { data: kartei }
-          unterschrift: "Phaedrus, Fabeln 4,10,2–3 (Die zwei Säcke); Übersetzung: eigene"
+          unterschrift: "Phaedrus, Fabeln 4,23,11 (über den Dichter Simonides); Übersetzung: eigene"
           legende: Legende
         nojs: |
-          Phaedrus, Fabeln 4,10,2–3: *Propriīs replētam vitiīs post tergum dedit, / aliēnīs ante pectus suspendit
-          gravem.* – „Den [Sack], gefüllt mit den eigenen Fehlern, hat er uns hinter den Rücken gegeben, den [Sack],
-          schwer von fremden [Fehlern], hat er uns vor die Brust gehängt.“ Markiert als Gleichlauf (Parallelismus), pink,
-          gestrichelt unterstrichen: a = propriīs … vitiīs / aliēnīs (womit), b = post tergum / ante pectus (wohin),
-          c = dedit / suspendit (Prädikat).
+          Phaedrus, Fabeln 4,23,11: *Hī zōnās, illī rēs pretiōsās colligunt.* – „Diese sammeln ihre Gürtel [mit Geld],
+          jene wertvolle Dinge ein.“ Markiert als Gleichlauf (Parallelismus), pink, gestrichelt unterstrichen: a = hī /
+          illī (Subjekt), b = zōnās / rēs pretiōsās (Objekt).
       - type: text
         text: |
-          Beide Zeilen haben a b c: womit – wohin – Prädikat. Die Wörter sind verschieden; gleich ist nur der Bau.
-          Drei gleichartige Glieder hintereinander heißen **Dreierfigur (Trikolon)**. Bei Phaedrus erleiden
-          Schiffbrüchige das:
+          Beide Glieder haben a b: Subjekt – Objekt. Die Wörter sind verschieden; gleich ist nur der Bau. Drei
+          gleichartige Glieder hintereinander heißen **Dreierfigur (Trikolon)**. Dieselbe Fabel erzählt, was die
+          Schiffbrüchigen danach erleiden:
       - type: vue-component
         component: LupenText
         props:
           stelle: simonides-dreierfigur
           stellen: { data: stellen }
           karten: { data: kartei }
-          unterschrift: "Phaedrus, Fabeln 4,23,16–17 (Simonides); Übersetzung: eigene"
+          unterschrift: "Phaedrus, Fabeln 4,23,16–17 (über den Dichter Simonides); Übersetzung: eigene"
           legende: Legende
         nojs: |
           Phaedrus, Fabeln 4,23,16–17: *Praedōnēs adsunt, rapiunt quod quisque extulit, / nūdōs relinquunt.* – „Räuber
@@ -107,7 +106,7 @@ blocks:
             text: |
               Schreib die Glieder untereinander und gib jedem Satzglied einen Buchstaben. a b – a b ist Gleichlauf,
               a b – b a ist Überkreuzstellung. Eine Stelle kann mehrere Stilmittel tragen: Caesars *Vēnī, vīdī, vīcī*
-              ist eine Steigerung und zugleich eine Dreierfigur.
+              ist eine Steigerung, eine Dreierfigur und ein gleicher Anlaut.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -134,28 +133,14 @@ blocks:
     title: Übung
     blocks:
       - type: true-false
-        id: gleichlauf-gleiche-woerter
-        text: Für einen Gleichlauf (Parallelismus) müssen in beiden Gliedern dieselben Wörter stehen.
+        id: ueberkreuz-pruefen
+        text: "Vulpēs ūvās petit, rāna bovem imitātur (selbst gebaut, „Der Fuchs will Trauben, der Frosch ahmt das Rind nach“) ist eine Überkreuzstellung (Chiasmus)."
         answer: false
-        hint: Vergleiche die zwei Zeilen von den zwei Säcken. Welche Wörter sind dort gleich?
-        explanation: Gleich ist die Reihenfolge der Satzglieder, nicht die Wörter.
-      - type: single-choice
-        id: gleichlauf-erkennen
-        text: "Phaedrus 1,7,3–4: quibus honōrem et glōriam Fortūna tribuit, / sēnsum commūnem abstulit – „denen das Glück Ehre und Ruhm gegeben, den gesunden Verstand aber genommen hat“. Welches Stilmittel des Satzbaus steckt in der Reihenfolge?"
-        options:
-          - text: Überkreuzstellung (Chiasmus)
-            correct: false
-            info: Dafür müsste die zweite Hälfte mit dem Prädikat beginnen.
-          - text: Dreierfigur (Trikolon)
-            correct: false
-            info: Es gibt zwei Glieder, nicht drei.
-          - text: Gleichlauf (Parallelismus)
-            correct: true
-            info: Zweimal erst das Objekt, dann das Prädikat.
-        explanation: "Objekt – Prädikat, dann wieder Objekt – Prädikat: a b – a b."
+        hint: Gib jedem Satzglied einen Buchstaben. Steht im zweiten Glied dieselbe oder die umgekehrte Reihenfolge?
+        explanation: "Zweimal Subjekt – Objekt – Prädikat: a b c – a b c. Das ist ein Gleichlauf."
       - type: ordering
         id: ueberkreuz-bauen
-        text: "Erstes Glied: Vulpēs ūvās petit (Subjekt – Objekt – Prädikat), „Der Fuchs will Trauben“. Bring die Wörter des zweiten Glieds in eine Reihenfolge, die eine Überkreuzstellung (Chiasmus) bildet: „der Frosch ahmt das Rind nach“."
+        text: "Selbst gebaut. Erstes Glied: Vulpēs ūvās petit (Subjekt – Objekt – Prädikat), „Der Fuchs will Trauben“. Bring die Wörter des zweiten Glieds in eine Reihenfolge, die eine Überkreuzstellung (Chiasmus) bildet: „der Frosch ahmt das Rind nach“."
         items: [imitātur (Prädikat), bovem (Objekt), rāna (Subjekt)]
         explanation: "a b c – c b a: Vulpēs ūvās petit, imitātur bovem rāna."
       - type: matching
@@ -179,9 +164,9 @@ blocks:
           - text: "Vacca et capella et patiēns ovis iniūriae (Phaedrus 1,5,3) – „Die Kuh und die Ziege und das Schaf, das Unrecht erduldet“"
             correct: true
             info: Drei gleichartige Glieder, drei Tiere als Subjekt.
-          - text: "Hī zōnās, illī rēs pretiōsās colligunt. (Phaedrus 4,23,11) – „Diese sammeln Gürtel, jene wertvolle Dinge ein.“"
+          - text: "Canēs currentēs bibere in Nīlō flūmine (Phaedrus 1,25,3) – „dass Hunde im Laufen aus dem Fluss Nil trinken“"
             correct: false
-            info: Zwei Glieder, hī und illī.
+            info: Hier folgen keine drei gleichartigen Glieder aufeinander.
         explanation: Nur bei Kuh, Ziege und Schaf folgen drei gleichartige Glieder aufeinander.
   - type: section
     id: kartei
