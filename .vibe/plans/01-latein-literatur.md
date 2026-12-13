@@ -20,15 +20,117 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende der Klasse 8 (Latein als 2. Fremdsprache) lesen Fabeln des Phaedrus mit der **Wirkungs-Lupe** (Was sagt der
+Text? Wie ist er gemacht? Was soll er bei den Lesern bewirken?). Sie finden die Lehre einer Fabel, erkennen zehn
+Stilmittel im lateinischen Text, sammeln sie in einer wachsenden **Stilmittel-Kartei** und begründen am Ende ein
+eigenes Urteil über die Wirkung mit Textbelegen.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: Lernende brauchen erst eine Erklärung mit markiertem Text (Stilmittel, Lehre), dann Übungen;
+  kein Spiel, kein Trainer. Vom Orchestrator vor dem Start gesetzt; passt zum Bauauftrag.
+- Einheiten-App `subject: latein` (Karte: `explainerFocus: competency`), kein `strand`; Kapitel 1 nur Strang
+  `texte`.
+- Erste Version = Kapitel 1 „Fabeln und Stilmittel“ (7-8); Kapitel 2 und 3 als `increment/9-10` nach Go.
+- Die zwei Stilmittel-Bausteine der Karte bekommen je **zwei Seiten**: je fünf Stilmittel auf einer Seite sind für
+  Klasse 8 zu viel (Regel `explainer-one-step`); mehrere Seiten pro Baustein erlaubt die Regel
+  `one-competency-per-page`. (guess)
+- Stilmittel werden nur an **Originalversen** des Phaedrus gezeigt und geübt (Text nach The Latin Library). Zum
+  Verstehen der Handlung gibt es eine bearbeitete Fassung, gekennzeichnet „frei nach Phaedrus“; dort wird kein
+  Stilmittel behauptet. (guess)
+- Drei eigene Bausteine (Vue), weil kein eingebauter Block Wörter farbig **und** mit Linienform markieren oder
+  Wörter antippen lässt: `LupenText` (zeigt markierten Text mit Legende), `Markieren` (Übung: Wörter eines
+  Stilmittels antippen), `Kartei` (zeigt die gesammelten und die noch leeren Karteikarten). Kapitel 2–3 bauen
+  darauf an (Erzähler-Marken, Längen und Kürzen). (guess)
+- Geschichte (guess): zwei erfundene Jugendliche der 8. Klasse, Ella (14) und Jonas (14), bereiten für den Tag der
+  offenen Tür ihrer Schule eine kleine Ausstellung „Tiere, die uns etwas sagen“ vor: pro Seite ein Plakat zu einer
+  Fabel; kurze Chat-Nachrichten, kein Bild der Figuren.
+- Sprache: nur Deutsch (Reflexionssprache), lateinische Texte mit Makrons; keine Audio-Dateien (keine Stimme für
+  Latein), Klang und Betonung nur über Markierungen.
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Fach, Bausteine, Kapitel
+
+- Fach `latein`, Einheiten-App (`subject: latein`). Karte: `https://lernapps.net/apps/map/latein.json`
+  (gelesen in `lernapps/apps`, `map/latein.yaml`, Stand 2026-12-13).
+- Kapitel 1 „Fabeln und Stilmittel“ (7-8), Strang `texte`:
+  - `fabel` – „Ich kann eine lateinische Fabel, zum Beispiel von Phaedrus, verstehen und ihre Lehre in eigenen
+    Worten formulieren.“ requires `textsorten-erkennen`, `text-deuten`.
+  - `stilmittel-wort-und-klang` – „Ich kann die Stilmittel Alliteration, Anapher, Antithese, Klimax und Metapher
+    erkennen und benennen.“ requires `text-gliedern`.
+  - `stilmittel-satzbau` – „Ich kann die Stilmittel Parallelismus, Chiasmus, Ellipse, Trikolon und Hyperbaton
+    erkennen und benennen.“ requires `stilmittel-wort-und-klang`, `kng-kongruenz`.
+  - `stilmittel-deuten` – „Ich kann erklären, welche Wirkung ein Stilmittel an einer Textstelle hat und wie es die
+    Aussage unterstützt.“ requires `stilmittel-satzbau`, `text-deuten`.
+- Kapitel 2 „Caesar erzählt“ (9-10, später): `erzaehlperspektive-und-leserlenkung`, `rede-und-argumentation`,
+  `caesar-und-gallien`, `umgang-mit-fremden`.
+- Kapitel 3 „Verse hören: Epigramm und Metamorphosen“ (9-10, später): `metrik-grundbegriffe`, `hexameter`,
+  `elegisches-distichon`, `epigramm`, `ovid-und-der-mythos`.
+
+### Seiten von Kapitel 1 (Ordner `fabeln`)
+
+| # | Seite | Baustein | Text (Phaedrus, Original) |
+|---|---|---|---|
+| 0 | `das-brauchst-du` – Das brauchst du hier | recap: `textsorten-erkennen`, `text-gliedern`, `text-deuten`, `kng-kongruenz` | keiner |
+| 1 | `fabel` – Tiere mit einer Lehre | `fabel` | 1,1 Wolf und Lamm (frei nach Phaedrus + Original-Epimythion); 1,24 Frosch und Rind (Promythion); 4,3 Fuchs und Trauben (Epimythion) |
+| 2 | `gleiche-laute` – Gleiche Laute, gleiche Wörter | `stilmittel-wort-und-klang` (Alliteration, Anapher) | 1,1 *veritātis vīribus*; 1,3 *nec illam … nec hanc*; 1,13 *vōcem vult* |
+| 3 | `gegensatz-und-bild` – Gegensatz, Steigerung, Bild | `stilmittel-wort-und-klang` (Antithese, Klimax, Metapher) | 1,1 *superior … inferior*, *latrō*; 1,4 *lymphārum in speculō*; 1,5 die Ansprüche des Löwen |
+| 4 | `getrennt-und-doch-zusammen` – Weit getrennt und doch zusammen | `stilmittel-satzbau` (Hyperbaton, Ellipse) | 1,1 *turbulentam … aquam*; 1,13 *celsā … arbore*; 1,24 *rūgōsam … pellem*, *Illī dīxērunt „bovem“* |
+| 5 | `gleich-gebaut` – Gleich gebaut, über Kreuz, zu dritt | `stilmittel-satzbau` (Parallelismus, Chiasmus, Trikolon) | 1,4 *Āmittit … proprium quī aliēnum adpetit*; 4,10 Die zwei Säcke |
+| 6 | `wirkung` – Was soll das bewirken? | `stilmittel-deuten` | 4,10 Die zwei Säcke (ganz) oder 1,4 Der Hund im Fluss; eigenes Urteil |
+
+- Wiederholungsseite 0 (`recap`, Sammel-Wiederholung, kein Setting): Textsorten (#537), Text gliedern (#537), Text
+  deuten (#537), KNG-Kongruenz (#532/#529). Link auf die Seiten von #537
+  (https://rdmueller.github.io/latein-uebersetzen/).
+- Seiten-Voraussetzungen, die die App nicht übt: Seite 1 braucht `textsorten-erkennen`, `text-deuten` (recap);
+  Seite 2–3 `text-gliedern` (recap); Seite 4–5 `kng-kongruenz` (recap); Seite 6 `text-deuten` (recap). Dazu
+  ungeplant: Formen der a-/o-Deklination und der 3. Deklination, Präsens/Perfekt – Glossen und Wortblock statt
+  Wiederholung.
+
+### Wie Lernende hinkommen (herleiten, nicht ablesen) und welcher Fehler abgefangen wird
+
+- `fabel`: Lernende lesen zuerst eine Fabel ohne Lehre und wählen, welche Lehre passt; dann sehen sie, wo Phaedrus
+  sie hinschreibt (Promythion vorn, Epimythion hinten). Fehlvorstellung: „Die Lehre ist der letzte Satz der
+  Handlung“ / „Die Lehre ist eine Nacherzählung“; Rückmeldung: Lehre gilt für Menschen, nicht für die Tiere.
+- `stilmittel-wort-und-klang`: Lernende hören/lesen die Stelle laut (Anlaute markiert), finden das Muster selbst
+  und benennen es erst dann. Fehlvorstellungen: Alliteration = gleiche Buchstaben irgendwo im Satz (nicht am
+  Wortanfang, nicht aufeinanderfolgend); Anapher = Wiederholung irgendwo (nicht am Anfang der Glieder); Antithese =
+  jedes Paar zweier Wörter; Metapher mit Vergleich („wie“) verwechselt.
+- `stilmittel-satzbau`: Lernende verbinden über KNG die getrennten Wörter (Hyperbaton) und schreiben Glieder
+  untereinander, um a b – b a (Chiasmus) oder a b – a b (Parallelismus) zu sehen. Fehlvorstellungen: Chiasmus =
+  zwei beliebige Wörter vertauscht; Hyperbaton = jedes Wort zwischen Adjektiv und Substantiv ohne KNG-Prüfung;
+  Ellipse = jedes fehlende Subjekt (Latein lässt das Subjekt im Verb oft weg – das ist keine Ellipse).
+- `stilmittel-deuten`: Lernende wählen zu einer Deutung die Belege, die sie stützen, und vergleichen ihr Urteil mit
+  einer Musterantwort. Fehlvorstellung: feste Gleichungen („Alliteration bewirkt immer Eindringlichkeit“);
+  Rückmeldung: die Wirkung ergibt sich aus dem Zusammenhang der Stelle.
+
+### Umfang
+
+- Drin: Fabel (Promythion, Epimythion, Lehre), zehn Stilmittel der Karte, Wirkung im Zusammenhang, eigenes Urteil.
+- Draußen (verlinken statt erklären): Übersetzungsmethoden und erstes Deuten (#537), Mythen (#541), Roms Geschichte
+  (#542); Metrik der Senare (Phaedrus schreibt in jambischen Senaren – nur genannt, nicht geübt); weitere Stilmittel
+  (Personifikation, Periphrase, Asyndeton …) nicht.
+- Datenumfang: zehn Stilmittel, sechs bis acht Phaedrus-Fabeln (Ausschnitte), alle Belege in einer Datendatei.
+- Sprachen: Deutsch; lateinische Texte mit Makrons; keine Audio-Dateien.
+
+### Quellen
+
+- Lernlandkarte Latein, `lernapps/apps`, `map/latein.yaml` (gelesen).
+- Phaedrus, *Fabulae Aesopiae*, Text nach The Latin Library, https://www.thelatinlibrary.com/phaedr1.html (bis
+  `phaedr5.html`), gelesen; gemeinfrei. Welche Ausgabe The Latin Library zugrunde legt, steht dort nicht – **nicht
+  geprüft**; Abweichungen zu Schulausgaben möglich (z. B. 1,13 *Quae se laudari gaudent … serae dant poenas*).
+- Phaedrus selbst nennt im Prolog zu Buch 1 *versibus senariis* (jambische Senare) und Aesop als Quelle (gelesen,
+  Primärquelle). Titel *Phaedri Augusti liberti* = Freigelassener des Augustus (Primärquelle).
+- Schwester-App #537 „Der Übersetzungsweg“, Seite „Den Text deuten“ (gelesen): Begriff **Textbeleg**,
+  Deuten = begründet Stellung nehmen; Musterantworten A/B.
+- Stilmitteldefinitionen: aus dem Bauauftrag; Wikipedia (de) „Chiasmus“, „Trikolon“ gelesen; die übrigen Artikel
+  (Alliteration, Anapher, Antithese, Klimax, Metapher, Parallelismus, Ellipse, Hyperbaton, Promythion,
+  Epimythion) **nicht geprüft** (Wikipedia-API antwortete „too many requests“); Prüfung in Code vor dem Schreiben.
+- Makrons: jedes Lemma wird in Code in Wiktionary geprüft und im Content-Guide gelistet (noch **nicht geprüft**).
+- Offen: weitere Original-Belege für Trikolon, Chiasmus und Anapher bei Phaedrus (für Übungen, die nicht das
+  Erklärungsbeispiel wiederholen). Findet sich zu wenig, nehme ich gekennzeichnete Bearbeitungen „frei nach
+  Phaedrus“ für Übungen. (guess)
 
 ## Explore
 
@@ -39,30 +141,30 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] (skipped: Archetyp vom Orchestrator vor dem Start gesetzt) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -70,19 +172,29 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
+Aus dem Bauauftrag des Creators (#538), in seinen Worten:
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich weiß, dass ein lateinischer Text nicht nur etwas sagt, sondern mit Sprache, Erzähler und Vers auf seine
+  Leser wirken will. Ich kann diese Mittel an Fabel, Caesar und Ovid zeigen und deuten.“
+- Learners: „Klasse 8 (erste Version).“ „Latein ist die 2. Fremdsprache. Reflexionssprache Deutsch.“ Stufen 7-8,
+  9-10.
+- Model and focus: „Die Wirkungs-Lupe trägt die App“; Stilmittel „im lateinischen Text markiert (Farbe und
+  Linie/Form, Legende)“ und in einer „Stilmittel-Kartei“ gesammelt, „die Kapitel für Kapitel wächst“. Begriffe der
+  Schwester-Apps übernehmen (#532 Satzbild, #537 Übersetzungsweg).
+- Hurdles: „Ein Stilmittel nur benennen, wenn es im Text wirklich vorliegt; keine festen Gleichungen ‚Alliteration
+  bewirkt X‘ – die Wirkung ergibt sich aus dem Zusammenhang, Deutungen als Auswahl von Belegen oder Vergleich mit
+  einer Musterantwort (wie #537).“
+- Content: Ich schreibe ihn aus Quellen. „Antike Originale (Phaedrus, Caesar, Martial, Ovid) sind gemeinfrei;
+  Textausgabe nennen; Übersetzungen eigene.“ „Bearbeitete Fassungen als ‚frei nach Phaedrus‘ kennzeichnen.“
+- Amount: „Erste Version = Kapitel 1 (7-8). Kapitel 2–3 als `increment/9-10`, erst nach meinem Go.“
+- Languages: Deutsch (Reflexionssprache), lateinische Texte; „Keine Stimme für Latein: Rhythmus und Betonung mit
+  Markierungen zeigen“.
+- Look and feel: fixed by the archetype (Explainer-Runtime, ruhig wie ein Arbeitsblatt, Dunkelmodus folgt dem
+  Gerät).
+- Terms: Wirkungs-Lupe (drei Fragen: „Was sagt der Text? Wie ist er gemacht? Was soll er bei den Lesern
+  bewirken?“), Stilmittel-Kartei, Karteikarte, Textbeleg (#537), Lehre, KNG. (Promythion/Epimythion aus dem Auftrag.)
+- Finding the app: noch nicht beantwortet; Vorschlag (guess): „Stilmittel Latein“, „Phaedrus Fabeln“, „Stilmittel
+  erkennen Klasse 8“, „Latein Lektüre Fabel“.
 
 ## Plan
 
@@ -110,11 +222,82 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Entwurf, zusammen mit der Recherche zum Creator geschickt (Checkpoint a).
+
+**Aufbau jeder Lernseite:** Einstiegsaufgabe (nicht per Augenschein lösbar; die Seite gibt die Antwort) →
+Erklärung mit dem markierten Originaltext (`LupenText`) → Karteikarte(n) als `definition` (füllt das Glossar) →
+`vocabulary` „Wörter für die Übungen“ → mindestens vier Übungen leicht → schwer, wechselnde Mischung → `Kartei`
+zeigt, was dazukam, und der Chat sagt, wie es weitergeht. Abschnitts-ids überall gleich: `einstieg`, `erklaerung`,
+`woerter`, `uebung`, `kartei`.
+
+**Muster (Übungsformen):**
+
+- Stilmittel finden: `Markieren` (eigener Baustein) – die Wörter eines Stilmittels antippen; geprüft wird die
+  genaue Wortmenge. Beispiel: *summīs saliēns vīribus* → Alliteration: alle drei Wörter.
+- Stilmittel benennen: `single-choice` oder `generated` aus `src/data/belege.yaml` (`compare: choice`) – eine
+  Stelle, welches Stilmittel? Nur Stilmittel, die die Seite schon hatte.
+- Zusammengehöriges über KNG verbinden: `language-task` `mode: choice` – Lücke am Ende eines Hyperbatons, Ablenker
+  in falschem Kasus/Numerus (*rūgōsam īnflāvit [pellem]*, Ablenker *pelle*, *pellēs*).
+- Begriff und Merkmal: `matching` (Stilmittel ↔ Erkennungsmerkmal; Fabel ↔ Lehre).
+- Fehlvorstellung prüfen: `true-false` mit `hint` (z. B. „Das weggelassene Subjekt in *vīdit* ist eine Ellipse“ –
+  falsch).
+- Belege wählen: `multiple-choice` „Welche Stellen stützen diese Deutung?“ (wie #537).
+- Eigenes Urteil: `open-task` mit Selbstprüfpunkten und Musterantwort (nur Seite 6; dafür `scope` in der App).
+- Ordnen: `ordering` für die Glieder eines Chiasmus/Parallelismus (a b – b a).
+
+**Datendatei:** `src/data/belege.yaml` – je Beleg `stelle` (z. B. „Phaedrus 1,13,7“), `latein` (mit Makrons),
+`deutsch` (eigene Übersetzung), `stilmittel` (id), `seite` (wo er erklärt wird, damit Übungen ihn nicht
+wiederholen). Nur Belege, die im Original wirklich vorliegen.
+
+**Eigene Bausteine (Vue), Lernhandlung:**
+
+- `LupenText` (zeigt nur): lateinischer Text Zeile für Zeile, darunter die deutsche Übersetzung; markierte Wörter
+  haben Farbe **und** eigene Linie/Form (Alliteration: Anlaut fett + gepunktete Linie; Anapher: Rahmen; Antithese:
+  ⇄ und doppelte Linie; Hyperbaton: gleiche Zahl und Bogenlinie über beiden Wörtern; Chiasmus: Kreuz a/b-Zeichen …),
+  Legende darunter. Lernende sehen, *wie* eine Stelle gemacht ist, bevor sie es selbst markieren. Ohne JavaScript:
+  der Text mit den Marken in Worten.
+- `Markieren` (Übung): Wörter einer Stelle als Schaltflächen (≥ 44 px, Tastatur, `aria-pressed`); Lernende tippen die
+  Wörter des Stilmittels an; „Prüfen“ der Seite vergleicht die Menge. Rückmeldungen nach typischem Fehler (ein Wort
+  zu wenig; ein Wort mit gleichem Buchstaben, aber nicht am Anfang; Wörter ohne KNG). Kann nicht: Stilmittel
+  benennen lassen oder Wirkung prüfen. Zeigt vor „Prüfen“ nichts, was die Lösung verrät.
+- `Kartei` (zeigt nur): alle Karteikarten der App als kleine Karten – auf dieser Seite neu (hervorgehoben),
+  schon gesammelt, noch leer („kommt in Kapitel 2/3“). Belohnung und Überblick; die Karten in Kapitel 2–3
+  (Erzählperspektive, Rede, Metrik) werden nur ergänzt.
+
+**Seiten (Einstieg · Wechsel · Belohnung · Geschichte):**
+
+0. `das-brauchst-du` (recap): Selbsttest zu Textsorte, Gliedern, Deuten, KNG; kein Setting, kein Bild; höchstens
+   zwei Übungen.
+1. `fabel`: Einstieg – Fabel „Wolf und Lamm“ (frei nach Phaedrus) lesen, Lehre wählen · Lupe kennenlernen
+   (Tabelle: drei Fragen), Promythion/Epimythion am Original · Belohnung: erste Karteikarte „Fabel“ · Ella und Jonas
+   planen ihr erstes Plakat.
+2. `gleiche-laute` (**Musterseite**): Einstieg – *veritātis vīribus* laut lesen: was klingt gleich? · Alliteration,
+   Anapher im `LupenText` · Markieren, Auswahl, Wahr/Falsch, Generiert · zwei Karten · Plakat bekommt eine
+   „Klang-Ecke“.
+3. `gegensatz-und-bild`: Einstieg – *superior … inferior* (wer steht wo?) · Antithese, Klimax, Metapher · drei
+   Karten · Jonas findet im Wolf einen „Räuber“ (*latrō*).
+4. `getrennt-und-doch-zusammen`: Einstieg – *turbulentam fēcistī mihi aquam*: Was ist trüb? · Hyperbaton über KNG,
+   Ellipse · KNG-Lückenaufgabe, Markieren · zwei Karten.
+5. `gleich-gebaut`: Einstieg – Promythion von 1,4 in zwei Zeilen untereinander · Parallelismus, Chiasmus, Trikolon ·
+   Ordnen, Zuordnen · drei Karten.
+6. `wirkung`: Einstieg – Deutung „Phaedrus will, dass wir uns selbst prüfen“: stützt die Stelle das? · ganze Fabel
+   4,10 mit allen Marken, die drei Lupen-Fragen · Belege wählen, zwei Musterantworten vergleichen, eigenes Urteil
+   (`open-task`) · volle Kartei mit zehn Stilmitteln, Rückblick · Plakate hängen; Ausblick Kapitel 2 (Caesar).
+
+**Wiederholung und Links:** eine Sammel-Wiederholung am Kapitelanfang (vier Bausteine); #537 für Übersetzen und
+Deuten, #541 für Mythen, #542 für Roms Geschichte als Links. Kein Audio.
+
+**Kapitel 2–3 anbauen:** neue Kapitelordner, neue Marken-Arten in `LupenText` (z. B. Erzähler, lang/kurz), neue
+Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Content-Guide beschreibt das.
+
+**Code-Aufgaben (Entwurf, werden nach dem Ja mit `plan add` angelegt):**
+
+- Muster: (1) `LupenText` und `Kartei` mit Tests; (2) `Markieren` mit Logik-Modul und Tests; (3) Musterseite 2
+  `gleiche-laute` komplett, mit `belege.yaml`.
+- Seiten: (4) Wiederholungsseite 0; (5) Seite 1 `fabel`; (6) Seite 3; (7) Seite 4; (8) Seite 5; (9) Seite 6 mit
+  `scope` und `open-task`.
+
+**Skizzen:** `.vibe/sketches/lupentext-kartei.svg`, `.vibe/sketches/markieren.md`.
 
 ## Code
 
