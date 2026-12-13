@@ -5,59 +5,159 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+„Die Wirkungs-Lupe: Literatur lesen und deuten“ (lernapps/apps#538). Einheiten-App Latein (`subject: latein`),
+Explainer, nur Deutsch. Erste Version: Kapitel 1 „Fabeln und Stilmittel“ (7-8). Kapitel 2 „Caesar erzählt“ und
+Kapitel 3 „Verse hören: Epigramm und Metamorphosen“ (9-10) folgen als `increment/9-10`.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Latein als 2. Fremdsprache, Gymnasium; Klasse 8 für Kapitel 1 (Richtstufe 7-8), Klasse 9-10 für Kapitel 2–3.
+- Keine Lehrplanbindung: Reihenfolge und Bausteine kommen aus der Lernlandkarte Latein
+  (`https://lernapps.net/apps/map/latein.json`, Quelle `lernapps/apps` `map/latein.yaml`). Die Karte selbst stützt
+  sich auf HE, BY, NW (siehe Kommentare dort).
+- Kein Material des Creators; Inhalt aus antiken Originalen (gemeinfrei) und eigenen Übersetzungen.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1 `fabeln` (Strang `texte`):
+
+| Seite (Datei) | Baustein | „Ich kann …“ (Karte) |
+|---|---|---|
+| `fabeln/das-brauchst-du.yaml` | recap: `latein/textsorten-erkennen`, `latein/text-gliedern`, `latein/text-deuten`, `latein/kng-kongruenz` | Textsorten unterscheiden; Text gliedern und wiedergeben; begründet Stellung nehmen; mit KNG zusammengehörige Wörter erkennen |
+| `fabeln/fabel.yaml` | `fabel` | eine lateinische Fabel verstehen und ihre Lehre in eigenen Worten formulieren |
+| `fabeln/gleiche-laute.yaml` | `stilmittel-wort-und-klang` (Teil 1: Alliteration, Anapher) | Stilmittel Alliteration, Anapher, Antithese, Klimax, Metapher erkennen und benennen |
+| `fabeln/gegensatz-und-bild.yaml` | `stilmittel-wort-und-klang` (Teil 2: Antithese, Klimax, Metapher) | wie oben |
+| `fabeln/getrennt-und-doch-zusammen.yaml` | `stilmittel-satzbau` (Teil 1: Hyperbaton, Ellipse) | Parallelismus, Chiasmus, Ellipse, Trikolon, Hyperbaton erkennen und benennen |
+| `fabeln/gleich-gebaut.yaml` | `stilmittel-satzbau` (Teil 2: Parallelismus, Chiasmus, Trikolon) | wie oben |
+| `fabeln/wirkung.yaml` | `stilmittel-deuten` | erklären, welche Wirkung ein Stilmittel an einer Textstelle hat und wie es die Aussage unterstützt |
+
+Kapitel 2 (später): `erzaehlperspektive-und-leserlenkung`, `rede-und-argumentation`, `caesar-und-gallien`,
+`umgang-mit-fremden`; recap `ende-der-republik`, `provinzen-und-imperium` (#542), `originaltext-mit-hilfen` (#537).
+Kapitel 3 (später): `metrik-grundbegriffe`, `hexameter`, `elegisches-distichon`, `epigramm`, `ovid-und-der-mythos`;
+recap `aussprache-und-betonung` (#528), `griechische-sagen` (#541).
+
+Die Übungs-ids jeder Seite stehen in ihrer Datei; sie beginnen mit dem Kürzel des Stilmittels oder der Seite
+(`alliteration-…`, `anapher-…`, `fabel-…`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- **Die Wirkungs-Lupe** trägt die App. Sie stellt immer dieselben drei Fragen, in dieser Reihenfolge und mit diesen
+  Worten: 1. „Was sagt der Text?“ 2. „Wie ist er gemacht?“ 3. „Was soll er bei den Lesern bewirken?“
+- **Die Stilmittel-Kartei** wächst: jede Lernseite fügt Karten hinzu (Daten `src/data/kartei.yaml`, gezeigt vom
+  Baustein `Kartei` am Seitenende). Jede Karte steht zusätzlich als `definition` im Abschnitt `erklaerung`
+  (Glossar).
+- **Abschnitte einer Lernseite** (ids überall gleich, Titel passend zur Seite): `einstieg` (Chatnachricht der
+  Geschichte + Einstiegsaufgabe, nicht per Augenschein lösbar) → `erklaerung` (Originalverse im `LupenText`, Text,
+  `definition`, Merke-Box) → `woerter` (`vocabulary` „Wörter für die Übungen“) → `uebung` (mindestens vier Übungen
+  leicht → schwer, wechselnde Formen) → `kartei` (`Kartei`-Baustein, ein Satz Rückblick, ein Satz, was als Nächstes
+  kommt).
+- **Wiederholungsseite** `das-brauchst-du`: kein Setting, keine Figuren, kein Bild; Selbsttest (`self-test`),
+  höchstens zwei Übungen; nennt jeden recap-Baustein mit Namen.
+- **Geschichte** (erfunden, im Text einmal so eingeführt): Ella (14) und Jonas (14), 8. Klasse, bauen für den Tag der
+  offenen Tür ihrer Schule eine kleine Ausstellung „Tiere, die uns etwas sagen“: pro Seite ein Plakat. Sie schreiben
+  sich kurze Chatnachrichten (als `text` mit **Ella:** / **Jonas:**). Kein Bild der Figuren, keine weiteren Figuren.
+  Schauplatz bleibt allgemein („ihre Schule“).
+- Länge: höchstens 350 Wörter Lesetext und 350 Wörter in Aufgaben je Seite; nie mehr als vier Textblöcke in Folge.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Anrede: „du“.
+- Begriffe (überall gleich): Wirkungs-Lupe, die drei Lupen-Fragen, Stilmittel-Kartei, Karteikarte, Textbeleg (wie
+  #537), Lehre, Promythion (Lehre vor der Geschichte), Epimythion (Lehre nach der Geschichte), Glied (ein Satz oder
+  Satzteil, der mit anderen gleich gebaut ist), KNG (Kasus, Numerus, Genus).
+- Begriffe der Schwester-Apps: Satzbild (#532: Kern, Baustein, andocken), Übersetzungsweg (#537: Stationen,
+  Werkzeugkasten, Gliederungsband). Hier nur verlinken, nicht neu erklären.
+- **Definitionen (so und nicht anders):**
+  - Alliteration: gleicher Anlaut von mindestens zwei Inhaltswörtern in enger Folge; kleine Wörter (*in*, *et*,
+    *nōn* …) dürfen dazwischen stehen. Es zählt der Laut nach der Schulaussprache (c = k, v = w, qu = kw).
+  - Anapher: dasselbe Wort am Anfang aufeinanderfolgender Sätze, Verse oder Glieder.
+  - Antithese: Gegenüberstellung gegensätzlicher Begriffe.
+  - Klimax: Steigerung über mindestens drei Glieder.
+  - Metapher: übertragener Ausdruck ohne „wie“; mit „wie“ ist es ein Vergleich.
+  - Hyperbaton (Sperrung): Wörter, die nach KNG zusammengehören, stehen durch andere Wörter getrennt.
+  - Ellipse: Auslassung eines leicht ergänzbaren Wortes, oft *est/sunt*. Ein Subjekt, das nur in der Verbendung
+    steckt, ist **keine** Ellipse.
+  - Parallelismus: aufeinanderfolgende Glieder haben dieselbe Reihenfolge der **Satzglieder** (a b – a b).
+  - Chiasmus: aufeinanderfolgende Glieder haben die umgekehrte Reihenfolge der **Satzglieder** (a b – b a).
+    Ebene ist immer das Satzglied (Subjekt, Prädikat, Objekt, Adverbiale), nie die Wortart.
+  - Trikolon: drei gleichartige Glieder.
+- Wirkung nie als feste Gleichung („Alliteration bewirkt …“); immer „an dieser Stelle …“.
+- Ein Stilmittel nur benennen, wenn es im Originaltext wirklich vorliegt. Eine Stelle kann mehrere tragen; die
+  Lösung nennt die weiteren.
+- Namen im deutschen Text deutsch und ohne Makron (Phaedrus, Äsop, Augustus). Lateinische Wörter immer mit Makrons.
+
+### Lemmata mit Längen (geprüft in Wiktionary, en, 2026-12-13)
+
+repellō (repulsus), ille, vēritās, vīs (Pl. vīrēs), nec, hic, experior (expertus), sum, contumēlia, repulsa, tuus,
+sentiō, calamitās, male, mulcō, grāculus, famēs (Abl. famē), cōgō (coāctus), vulpēs, altus, vīnea, ūva, appetō,
+summus, saliō, lāniger, contrā, timeō, alius, fūstis, congerō, onerō, saxum, tū, fōrma, nē, corrumpō, nēquitia,
+malus (schlecht; *mālus* = Apfelbaum), faciēs, iste, mōs, vincō, bonus, quīdam, affirmō, mortuus, cōnspectus,
+prōdeō, sine, mora, teneō, ōs (ōris, Mund), dīmittō, cibus, petō, possum, adeō, attingō, canis, currō, bibō, Nīlus,
+flūmen, penna, pāvō, dēcidō, tollō (sustulī), calvus, mordeō (momordī), musca, clārus, collum, iactō,
+tintinnābulum, pretium, prex (precis), addūcō, agnus, respondeō, equidem, nāscor (nātus).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+| Muster | Form | Was variiert | Beispiel |
+|---|---|---|---|
+| Stilmittel finden | `vue-component` `Markieren` (Wörter antippen; geprüft wird die genaue Wortmenge; Rückmeldung je typischem Fehler) | Stelle, Stilmittel | `fabeln/gleiche-laute`, `alliteration-markieren` |
+| Stilmittel erkennen | `single-choice` / `multiple-choice`: Welche Stelle hat …? Ablenker = echte Fehlvorstellungen (gleicher Buchstabe, aber nicht in enger Folge; Wort wiederholt, aber nicht am Anfang) | Stellen | `alliteration-erkennen`, `anapher-erkennen` |
+| Fehlvorstellung prüfen | `true-false` mit `hint` | Aussage | `alliteration-abstand` |
+| Lücke im Muster | `language-task` `mode: gap` (`accents: ok`, im Aufgabentext gesagt; `mistakes` ohne Makron) oder `mode: choice` (KNG) | Stelle | `anapher-ergaenzen` |
+| Benennen aus der Datei | `generated` aus `src/data/belege.yaml` (`pick: 1`, `where` auf `seite` und `rolle`) | Beleg | `belege-benennen` |
+| Belege wählen / Musterantwort | `multiple-choice` „Welche Stellen stützen …?“, `open-task` mit Selbstprüfpunkten | Deutung | Seite `wirkung` |
+
+- Kein Markdown in Übungsfeldern. Beispiele aus Erklärung, Merke oder Kartei nie in einer Übung derselben Seite.
+- Position der richtigen Option über die App wechseln (Optionen werden nicht gemischt).
+- Jede Meldung: ein Satz zur Regel + eine Frage; nennt nicht die Lösung.
+- Jeder lateinische Satz in einer Übung hat seine deutsche Übersetzung in `material`, Text oder Meldung.
+- `true-false` immer mit `hint`. Selbsteinschätzung später: nur Aufgaben ohne Wortblock lösbar.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Keine Bilder. Markierte Texte zeigt der eigene Baustein `LupenText`:
+  - Daten: `src/data/stellen.yaml`, je Stelle `id`, `stelle` (z. B. „Phaedrus 1,1,9“), `zeilen` (je Zeile `woerter`:
+    Liste von `{ w, m?, g? }` – Wort, Marke, Gruppenzeichen – und `deutsch`), optional `quelle`.
+  - Marken (`m`) und ihr Aussehen: `alliteration` (blau, Anlaut fett, gepunktete Linie), `anapher` (orange, Rahmen),
+    `antithese` (violett, doppelte Linie, ⇄), `klimax` (grün, ↗ + Stufenzahl), `metapher` (petrol, Wellenlinie),
+    `hyperbaton` (braun, Bogen + gleiche Zahl), `ellipse` (grau, ergänztes Wort in [ ] gestrichelt),
+    `parallelismus` / `chiasmus` (Glied-Buchstaben a, b hochgestellt), `trikolon` (①②③), `lehre` (Balken links).
+    Farbe und Linie/Form immer zusammen; die Legende unter dem Text nennt jede gezeigte Marke mit dem Namen aus
+    `kartei.yaml`.
+  - Ohne JavaScript: `nojs` gibt den Text mit den Marken in Worten.
+- `Kartei` zeigt alle Karten aus `src/data/kartei.yaml` (`id`, `name`, `merkmal`, `kapitel`, `zeichen`); Props
+  `neu` und `bisher` (ids) sagen, welche auf dieser Seite dazukommen und welche schon gesammelt sind.
+- Tabellen bei 360 px höchstens zwei Spalten. Unten ≥ 50 px frei.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- **Phaedrus, Fabulae Aesopiae.** Textgrundlage: The Latin Library (https://www.thelatinlibrary.com/phaedr1.html …
+  `phaedr5.html`), abgeglichen mit la.wikisource („Fabulae (Phaedrus)/Liber I–V“). Beide nennen keine Ausgabe;
+  verwendet werden nur Stellen, die in beiden gleich lauten, oder die gewählte Lesart steht hier:
+  - 1,13,2: *fere* (Wikisource) / *serae* (The Latin Library) – Zeile wird nicht verwendet.
+  - 1,13,9: *dum vult vōcem* (Wikisource) / *dum etiam vōcem vult* (The Latin Library) – nicht verwendet.
+  - 1,5,7: Löwenrede unterscheidet sich (*nominor quoniam leo* / *nomine hoc quia rex cluo*) – nicht verwendet.
+  - 4,3,2: *appetēbat* (Wikisource) statt *adpetēbat*.
+  - 1,3,5: *Pennās* (Wikisource) statt *pinnās*.
+  Zeilenzählung nach Wikisource.
+- Phaedrus' Angaben: Prolog Buch 1 (*versibus senariis*, Aesop als Quelle), Titel *Phaedri Augusti liberti*.
+- Wikipedia (de): Fabel (Aufbau: Promythion/Epimythion), Phaedrus, Alliteration, Anapher, Hyperbaton, Chiasmus,
+  Trikolon (gelesen 2026-12-13).
+- Schwester-App #537 „Den Text deuten“: Textbeleg, Musterantworten.
+- Übersetzungen: eigene. Keine Texte aus Schulbüchern. Bearbeitete Fassungen heißen „frei nach Phaedrus“; selbst
+  gebaute Übungssätze heißen „selbst gebaut, frei nach Phaedrus“.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Bausteine und `requires` aus der Karte lesen; Kapitelordner `src/<kapitel>/` mit `chapter.yaml`, in
+   `src/app.yaml` unter `chapters` anhängen.
+2. Fehlende Voraussetzungen als eine Sammel-Wiederholung `das-brauchst-du` am Kapitelanfang.
+3. Neue Karten in `src/data/kartei.yaml` anhängen (mit `kapitel`), neue Stellen in `stellen.yaml`, neue Belege in
+   `belege.yaml`; neue Marken-Arten in `LupenText.vue` (Stil) und in dieser Datei (Figures) ergänzen.
+4. Seiten nach „Content structure“, Übungen nach „Exercise patterns“; jede Stelle zweifach abgleichen, Lemmata in
+   Wiktionary prüfen und oben eintragen.
+5. `npx vp build`, `npx --no -- lernapps check`, Lernenden- und Fachprüfung, Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
