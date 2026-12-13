@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "subject": "latein",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "fabeln/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/textsorten-erkennen",
+        "latein/text-gliedern",
+        "latein/text-deuten",
+        "latein/kng-kongruenz"
+      ]
+    },
+    {
+      "path": "fabeln/fabel/",
+      "title": "Tiere mit einer Lehre",
+      "competencies": [
+        "fabel"
+      ]
+    },
+    {
+      "path": "fabeln/gleiche-laute/",
+      "title": "Gleiche Laute, gleiche Wörter",
+      "competencies": [
+        "stilmittel-wort-und-klang"
+      ]
+    },
+    {
+      "path": "fabeln/gegensatz-und-bild/",
+      "title": "Gegensatz, Steigerung, Bild",
+      "competencies": [
+        "stilmittel-wort-und-klang"
+      ]
+    },
+    {
+      "path": "fabeln/getrennt-und-doch-zusammen/",
+      "title": "Weit getrennt und doch zusammen",
+      "competencies": [
+        "stilmittel-satzbau"
+      ]
+    },
+    {
+      "path": "fabeln/gleich-gebaut/",
+      "title": "Gleich gebaut, über Kreuz, zu dritt",
+      "competencies": [
+        "stilmittel-satzbau"
+      ]
+    },
+    {
+      "path": "fabeln/wirkung/",
+      "title": "Was soll das bewirken?",
+      "competencies": [
+        "stilmittel-deuten"
+      ]
+    }
+  ]
+}
