@@ -208,7 +208,9 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
    `belege.yaml`; neue Marken-Arten in `LupenText.vue` (Stil) und in dieser Datei (Figures) ergänzen.
 4. Seiten nach „Content structure“, Übungen nach „Exercise patterns“; jede Stelle zweifach abgleichen, Lemmata in
    Wiktionary prüfen und oben eintragen.
-5. `npx vp build`, `npx --no -- lernapps check`, Lernenden- und Fachprüfung, Commit.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt; nur
+   Übungen, die ohne Wortblock, Glossen und Übersetzung der Seite lösbar sind (Übersetzung steht in der Aufgabe).
+6. `npx vp build`, `npx --no -- lernapps check`, Lernenden- und Fachprüfung, Commit.
 
 ## Rules learned from mistakes
 
