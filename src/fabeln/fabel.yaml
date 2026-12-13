@@ -41,7 +41,7 @@ blocks:
         id: fabel-einstieg
         text: Was will Phaedrus mit dieser Geschichte sagen?
         options:
-          - text: Wer stärker ist, findet gegen Schwächere immer einen Vorwand.
+          - text: Mächtige erfinden Vorwände, um Unschuldige zu unterdrücken.
             correct: true
             info: Der Wolf erfindet einen Grund nach dem anderen; recht hat er nie.
           - text: Wer im Recht ist, setzt sich am Ende durch.
