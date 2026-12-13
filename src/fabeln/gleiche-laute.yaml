@@ -1,0 +1,293 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gleiche Laute, gleiche Wörter
+description: "Gleicher Anlaut (Alliteration) und gleicher Anfang (Anapher) in Fabeln des Phaedrus erkennen und benennen."
+competencies: [stilmittel-wort-und-klang]
+scope: |
+  Die Seite erklärt, was ein Stilmittel ist, und führt zwei Stilmittel ein, die mit Wiederholung arbeiten. Gleicher
+  Anlaut (Alliteration): Mindestens zwei Inhaltswörter (Substantive, Verben, Adjektive, Adverbien) in enger Folge
+  beginnen mit demselben Laut; kleine Wörter wie Präpositionen (in, ad), Bindewörter (et) oder nōn dürfen dazwischen
+  stehen. Es zählt der erste Laut in der Aussprache dieser Apps (c wie k, v wie w, qu wie kw), nicht ein Buchstabe in der
+  Mitte und nicht die Endung. Beispiel: vēritātis vīribus (Phaedrus 1,1,9, die Kraft der Wahrheit). Gleicher Anfang
+  (Anapher): Dasselbe Wort steht am Anfang aufeinanderfolgender Sätze, Verse oder Glieder; ein Glied ist ein Satz oder
+  Satzteil, der mit einem anderen gleich gebaut ist. Beispiele: Tū … tū … (Phaedrus 3,8,15–16, ein Vater zu Sohn und
+  Tochter) und nec … nec … (Phaedrus 1,3,15–16, die zwei Vorwürfe an die eitle Dohle); auch paarige Wörter wie nec …
+  nec oder aliī … aliī bilden eine Anapher, wenn sie am Anfang der Glieder stehen. Ein Stilmittel wird nur benannt,
+  wenn es im Text wirklich steht. Was es bewirkt, hängt von der Stelle ab; die Wirkung wird auf der letzten Seite des
+  Kapitels geübt. Gegensatz (Antithese), Steigerung (Klimax) und bildlicher Ausdruck (Metapher) kommen auf der
+  nächsten Seite.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Satz zum Vorlesen
+    blocks:
+      - type: text
+        text: |
+          **Jonas:** Für unser Plakat zu Wolf und Lamm übe ich die Stelle, an der das Lamm recht behält: *Repulsus ille vēritātis vīribus* – „Jener [der Wolf], zurückgeschlagen von
+          der Kraft der Wahrheit, [sagt]:“. Die zwei letzten Wörter haben etwas gemeinsam.
+
+          Ein **Stilmittel** ist eine besondere Art, Wörter zu wählen oder anzuordnen, damit ein Text wirkt. Nach
+          dieser Seite erkennst du zwei davon. Die Lehre einer Fabel kennst du schon; jetzt fragt die Lupe: Wie ist der
+          Text gemacht?
+      - type: single-choice
+        id: alliteration-einstieg
+        text: Was haben vēritātis und vīribus gemeinsam?
+        options:
+          - text: Sie stehen im selben Kasus und gehören nach KNG zusammen.
+            correct: false
+            info: vēritātis ist Genitiv Singular, vīribus Ablativ Plural. Nach KNG gehören sie nicht zusammen.
+          - text: Sie haben dieselbe Endung.
+            correct: false
+            info: vēritātis endet auf -tis, vīribus auf -bus.
+          - text: Sie beginnen mit demselben Laut.
+            correct: true
+            info: Beide beginnen mit v, gesprochen wie ein deutsches w.
+        explanation: Zwei Nachbarwörter beginnen mit demselben Laut, einem w.
+  - type: section
+    id: erklaerung
+    title: Wiederholte Laute und Wörter
+    blocks:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-wahrheit
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,9 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,9: *Repulsus ille vēritātis vīribus* – „Jener [der Wolf], zurückgeschlagen von der Kraft
+          der Wahrheit, [sagt]:“. Markiert als gleicher Anlaut (Alliteration), blau, gepunktet unterstrichen, erster
+          Buchstabe fett: **v**ēritātis, **v**īribus.
+      - type: text
+        text: |
+          Der erste Laut eines Wortes heißt **Anlaut** (in der Markierung fett). Es zählt die Aussprache, die du in
+          diesen Apps lernst: c = k, v = w, qu = kw ([Aussprache](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/aussprache/)).
+          Der **gleiche Anlaut (Alliteration)** braucht **Inhaltswörter**: Substantive, Verben,
+          Adjektive, Adverbien. Kleine Wörter (*in*, *ad*, *et*, *nōn*) dürfen dazwischen stehen, ein anderes
+          Inhaltswort nicht.
+      - type: definition
+        term: Gleicher Anlaut (Alliteration)
+        explanation: Mindestens zwei Inhaltswörter in enger Folge beginnen mit demselben Laut.
+      - type: text
+        text: |
+          Auch ganze Wörter kann ein Dichter wiederholen. In Phaedrus 3,8 streiten zwei Geschwister. Der Vater sagt:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: geschwister-anapher
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 3,8,15–16 (Bruder und Schwester); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 3,8,15–16: *Tū fōrmam nē corrumpās nēquitiae malīs, / tū faciem ut istam mōribus vincās
+          bonīs.* – „Du [Sohn] sollst deine Schönheit nicht durch schlechtes Verhalten verderben, du [Tochter] sollst
+          dein Aussehen durch gute Sitten übertreffen.“ Markiert als gleicher Anfang (Anapher), orange, mit Rahmen:
+          **Tū** am Anfang der ersten und **tū** am Anfang der zweiten Zeile.
+      - type: text
+        text: |
+          Gleich gebaute Sätze oder Satzteile heißen **Glieder**. Beginnen sie mit demselben Wort, ist das ein
+          **gleicher Anfang (Anapher)**. Auch paarige Wörter zählen: In Phaedrus 1,3 wirft eine Dohle der eitlen Dohle
+          zwei Dinge vor, beide mit *nec* (weder … noch):
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: dohle-anapher
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,3,13–16 (Die eitle Dohle); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,3,13–16: „*Contentus nostrīs sī fuissēs sēdibus / et quod nātūra dederat voluissēs patī, /
+          nec illam expertus essēs contumēliam / nec hanc repulsam tua sentīret calamitās.*“ – „Wenn du mit unseren
+          Wohnsitzen zufrieden gewesen wärst und hättest ertragen wollen, was die Natur dir gegeben hatte, dann hättest
+          du weder jene Schmach erfahren, noch müsste dein Unglück diese Zurückweisung spüren.“ Markiert als gleicher
+          Anfang (Anapher), orange, mit Rahmen: **nec** am Anfang der dritten und der vierten Zeile.
+      - type: definition
+        term: Gleicher Anfang (Anapher)
+        explanation: Dasselbe Wort steht am Anfang von zwei oder mehr aufeinanderfolgenden Sätzen, Versen oder Gliedern.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nenne ein Stilmittel nur, wenn du die Wörter zeigen kannst. Beim gleichen Anlaut zählt der **erste Laut**,
+              nicht die Endung: *fuissēs* und *voluissēs* enden nur gleich. Beim gleichen Anfang steht das Wort **am
+              Anfang** jedes Glieds. Was ein Stilmittel bewirkt, übst du auf der letzten Seite des Kapitels.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: vulpēs, forms: [vulpis], gender: f, source: der Fuchs }
+          - { target: ūva, forms: [ūvae], gender: f, source: die Traube }
+          - { target: "saliēns", source: springend }
+          - { target: "summīs vīribus", source: mit allen Kräften }
+          - { target: persōna, forms: [persōnae], gender: f, source: die Maske (eines Schauspielers) }
+          - { target: "vīderat", source: er/sie hatte gesehen }
+          - { target: lāniger, source: der Wollträger (gemeint ist das Lamm) }
+          - { target: fūstis, forms: [fūstis], gender: m, source: der Knüppel }
+          - { target: saxum, forms: [saxī], gender: n, source: der Stein }
+          - { target: "quīdam (Plural)", source: einige }
+          - { target: "affirmāre, affirmō", source: behaupten }
+          - { target: grāculus, forms: [grāculī], gender: m, source: die Dohle }
+          - { target: "zōna", forms: [zōnae], gender: f, source: der Gürtel (darin trug man Geld) }
+          - { target: subdolus, source: hinterlistig }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: alliteration-erkennen
+        text: In welcher Stelle steht ein gleicher Anlaut (Alliteration)?
+        options:
+          - text: "Lāniger contrā timēns (Phaedrus 1,1,6) – „Der Wollträger [das Lamm] dagegen, ängstlich“"
+            correct: false
+            info: "Die drei Wörter beginnen mit l, k und t: Kein Anlaut kommt zweimal vor."
+          - text: "Ad rīvum eundem lupus et agnus vēnerant (Phaedrus 1,1,1) – „An denselben Bach waren ein Wolf und ein Lamm gekommen“"
+            correct: false
+            info: "ad ist ein kleines Wort und zählt nicht mit. Kein Inhaltswort beginnt wie sein Nachbar."
+          - text: "Persōnam tragicam forte vulpēs vīderat (Phaedrus 1,7,1) – „Zufällig hatte ein Fuchs eine Theatermaske gesehen“"
+            correct: true
+            info: "vulpēs und vīderat stehen direkt nebeneinander und beginnen beide mit v, gesprochen w."
+        explanation: Richtig ist vulpēs vīderat – zwei Inhaltswörter in enger Folge mit demselben ersten Laut.
+      - type: true-false
+        id: alliteration-endung
+        text: "In verbīs subdolīs („mit hinterlistigen Worten“, Phaedrus 1,13,1) steht ein gleicher Anlaut (Alliteration), denn beide Wörter enden auf -īs."
+        answer: false
+        hint: Schau auf den ersten Laut von verbīs und von subdolīs. Ist er gleich?
+        explanation: "verbīs beginnt mit v, subdolīs mit s. Eine gleiche Endung ist kein gleicher Anlaut."
+      - type: vue-component
+        id: alliteration-markieren
+        component: Markieren
+        props:
+          aufgaben:
+            - aufgabe: Tippe die Wörter an, die den gleichen Anlaut (Alliteration) bilden.
+              stelle: Phaedrus 4,3,2
+              woerter: [Ūvam, appetēbat, summīs, saliēns, vīribus.]
+              deutsch: "Er wollte die Traube erreichen und sprang mit allen Kräften."
+              loesung: [2, 3]
+              fehler:
+                - woerter: [2, 3, 4]
+                  meldung: Beim gleichen Anlaut beginnen alle Wörter mit demselben Laut. Mit welchem Laut beginnt vīribus?
+                - woerter: [0, 1]
+                  meldung: Ūvam und appetēbat beginnen mit verschiedenen Lauten. Wo beginnen zwei Nachbarn gleich?
+              weitere: "In dieser Zeile steckt noch ein zweites Stilmittel. Du lernst es auf der Seite „Weit getrennt und doch zusammen“ kennen."
+            - aufgabe: Tippe die Wörter an, die den gleichen Anlaut (Alliteration) bilden.
+              stelle: Phaedrus 1,3,5
+              woerter: ["Pennās,", pāvōnī, quae, "dēciderant,", sustulit]
+              deutsch: "Sie [die Dohle] hob Federn auf, die einem Pfau ausgefallen waren."
+              loesung: [0, 1]
+              fehler:
+                - woerter: [0, 4]
+                  meldung: Beim gleichen Anlaut beginnen die Wörter mit demselben Laut. Mit welchem Laut beginnt sustulit?
+            - aufgabe: Tippe die Wörter an, die den gleichen Anlaut (Alliteration) bilden.
+              stelle: Phaedrus 5,3,1
+              woerter: [Calvī, momordit, musca, nūdātum, caput]
+              deutsch: "Eine Fliege biss einem Glatzkopf in den kahlen Kopf."
+              loesung: [1, 2]
+              fehler:
+                - woerter: [0, 4]
+                  meldung: Calvī und caput beginnen beide mit k, aber drei Inhaltswörter stehen dazwischen. Welche Nachbarn beginnen gleich?
+          zuWenig: Zum gleichen Anlaut gehören alle Inhaltswörter in enger Folge mit demselben ersten Laut. Fehlt eins?
+          zuViel: Ein angetipptes Wort gehört nicht dazu. Anderer Laut oder zu weit weg?
+          nichts: Tippe zuerst die Wörter an, die du für den gleichen Anlaut hältst.
+          auswahl: "Gewählt: {woerter}"
+          keine: Noch kein Wort gewählt.
+        examples:
+          accepted:
+            - { answer: [2, 3], seed: 1 }
+            - { answer: [3, 2], seed: 1 }
+            - { answer: [0, 1], seed: 2 }
+            - { answer: [2, 1], seed: 3 }
+          rejected:
+            - { answer: [2, 3, 4], seed: 1 }
+            - { answer: [2], seed: 1 }
+            - { answer: [0, 1], seed: 1 }
+            - { answer: [0, 4], seed: 3 }
+            - { answer: [0, 1, 2, 4], seed: 3 }
+      - type: multiple-choice
+        id: anapher-erkennen
+        text: In welchen Stellen steht ein gleicher Anfang (Anapher)? Wähle alle passenden.
+        options:
+          - text: "Hī zōnās, illī rēs pretiōsās colligunt (Phaedrus 4,23,11) – Bei einem Schiffbruch: „Diese sammeln ihre Gürtel [mit Geld], jene wertvolle Dinge ein.“"
+            correct: false
+            info: "Die Glieder sind gleich gebaut, beginnen aber mit zwei verschiedenen Wörtern: hī und illī."
+          - text: "Quīdam affirmant mortuum, / quīdam in cōnspectum prōditūrum sine morā. (Phaedrus 5,7,21–22) – Über einen Flötenspieler: „Einige behaupten, er sei tot, einige, er werde gleich vor das Publikum treten.“"
+            correct: true
+            info: "Beide Glieder beginnen mit quīdam."
+          - text: "Canēs currentēs bibere in Nīlō flūmine (Phaedrus 1,25,3) – „dass Hunde im Laufen aus dem Fluss Nil trinken“"
+            correct: false
+            info: "Hier wiederholt sich nur ein Laut, kein Wort: ein gleicher Anlaut."
+        explanation: Nur bei quīdam … quīdam steht dasselbe Wort am Anfang zweier Glieder.
+      - type: language-task
+        id: anapher-ende
+        task: "Phaedrus 3,2: Ein Panther ist in eine Grube gefallen. Lies die Stelle. Wo hört der gleiche Anfang (Anapher) auf? Schreib das Wort, mit dem die Gruppe beginnt, die anders handelt. Längenstriche brauchst du nicht zu schreiben."
+        material:
+          - type: text
+            text: |
+              *Vīdēre agrestēs: aliī fūstēs congerunt, / aliī onerant saxīs; quīdam contrā miseritī … pānem mīsēre.*
+              (Phaedrus 3,2,3–6, gekürzt) – „Die Bauern sahen es: Die einen tragen Knüppel zusammen, die anderen
+              bewerfen ihn mit Steinen; manche dagegen hatten Mitleid … und warfen ihm Brot hin.“
+        languages: { source: de, target: la }
+        mode: gap
+        form: { accents: ok, case: ok }
+        items:
+          - source: "manche dagegen hatten Mitleid"
+            target: "[quīdam] contrā miseritī"
+            mistakes:
+              - answer: alii
+                message: aliī steht am Anfang der beiden gleich gebauten Glieder; dort läuft die Wiederholung noch. Mit welchem Wort beginnt die Gruppe, die Brot hinwirft?
+              - answer: agrestes
+                message: agrestēs sind alle Bauern zusammen. Welche Gruppe handelt anders als die einen und die anderen?
+            examples:
+              accepted: [quidam, quīdam]
+              rejected: [alii, aliī, contra]
+        hint: Lies Glied für Glied. Wo beginnt ein Glied nicht mehr mit aliī?
+      - type: generated
+        id: alliteration-paar
+        given:
+          b: { pick: 1, from: { data: belege } }
+        where: ['b.seite == "gleiche-laute"']
+        task:
+          text: "{{b.latein}} ({{b.stelle}}) – „{{b.deutsch}}“. Welche zwei Wörter bilden hier den gleichen Anlaut (Alliteration)?"
+        answer: { value: b.richtig, compare: { choice: b.optionen } }
+        mistakes:
+          - value: b.falsch
+            message: "{{b.falschGrund}} Welche zwei Inhaltswörter beginnen mit demselben Laut?"
+          - value: b.falsch2
+            message: "{{b.falschGrund2}} Welche zwei Inhaltswörter beginnen mit demselben Laut?"
+        hint: Sprich die Wörter halblaut und achte auf den ersten Laut.
+        steps:
+          - "{{b.richtig}}: Die beiden Inhaltswörter stehen nah beieinander und beginnen mit demselben Laut."
+  - type: section
+    id: kartei
+    title: Deine Kartei
+    blocks:
+      - type: text
+        text: "★ neu auf dieser Seite, ✓ schon gesammelt, gestrichelt: kommt auf den nächsten Seiten."
+      - type: vue-component
+        component: Kartei
+        props:
+          karten: { data: kartei }
+          neu: [alliteration, anapher]
+          bisher: [lehre]
+          stand: "{neu} Karten neu, {gesammelt} schon gesammelt, {leer} noch leer"
+          labelNeu: neu
+          labelGesammelt: gesammelt
+          labelLeer: noch leer
+        nojs: |
+          Deine Stilmittel-Kartei: neu auf dieser Seite sind **gleicher Anlaut (Alliteration)** (Mindestens zwei
+          Inhaltswörter in enger Folge beginnen mit demselben Laut) und **gleicher Anfang (Anapher)** (Dasselbe Wort
+          steht am Anfang aufeinanderfolgender Sätze, Verse oder Glieder). Schon gesammelt: Lehre vorn oder hinten
+          (Promythion, Epimythion). Noch leer: Gegensatz (Antithese), Steigerung (Klimax), bildlicher Ausdruck
+          (Metapher), Sperrung (Hyperbaton), Auslassung (Ellipse), Gleichlauf (Parallelismus), Überkreuzstellung
+          (Chiasmus), Dreierfigur (Trikolon).
+      - type: text
+        text: |
+          **Ella:** Zwei Karten mehr! Auf unser Plakat schreiben wir: „Hör mal hin – *vēritātis vīribus*.“
+
+          **Jonas:** Und als Nächstes suchen wir Gegensätze. Beim Wolf steht einer oben und einer unten …

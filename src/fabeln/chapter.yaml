@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fabeln und Stilmittel
+summary: Fabeln des Phaedrus unter der Wirkungs-Lupe – die Lehre finden, zehn Stilmittel erkennen und ihre Wirkung deuten.
+pages: [das-brauchst-du, fabel, gleiche-laute, gegensatz-und-bild, getrennt-und-doch-zusammen, gleich-gebaut, wirkung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /fabeln/fabel/#fabel-promythion
+        - /fabeln/fabel/#fabel-rede-keine-lehre
+        - /fabeln/gleiche-laute/#alliteration-markieren
+    - exercises:
+        - /fabeln/gleiche-laute/#anapher-erkennen
+        - /fabeln/gegensatz-und-bild/#antithese-markieren
+        - /fabeln/gegensatz-und-bild/#klimax-erkennen
+    - exercises:
+        - /fabeln/getrennt-und-doch-zusammen/#hyperbaton-markieren
+        - /fabeln/getrennt-und-doch-zusammen/#ellipse-vulgare
+        - /fabeln/gleich-gebaut/#ueberkreuz-bauen
+    - exercises:
+        - /fabeln/gleich-gebaut/#dreierfigur-erkennen
+        - /fabeln/wirkung/#wirkung-feste-regel
+        - /fabeln/wirkung/#wirkung-hund

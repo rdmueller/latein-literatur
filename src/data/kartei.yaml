@@ -1,0 +1,68 @@
+# The Stilmittel-Kartei: one card per mark of the Wirkungs-Lupe, in the order of the pages; later chapters append
+# theirs. The id is also the mark in src/data/stellen.yaml; aussehen says how LupenText draws the mark.
+- id: lehre
+  name: Lehre vorn oder hinten (Promythion, Epimythion)
+  merkmal: Der Satz, der sagt, was Menschen aus der Fabel lernen sollen. Steht er vorn, heißt er Promythion, steht er hinten, Epimythion.
+  kapitel: 1
+  zeichen: "▌"
+  aussehen: Balken links neben der Zeile
+- id: alliteration
+  name: Gleicher Anlaut (Alliteration)
+  merkmal: Mindestens zwei Inhaltswörter in enger Folge beginnen mit demselben Laut.
+  kapitel: 1
+  zeichen: "≈"
+  aussehen: blau, gepunktet unterstrichen, erster Buchstabe fett
+- id: anapher
+  name: Gleicher Anfang (Anapher)
+  merkmal: Dasselbe Wort steht am Anfang von zwei oder mehr aufeinanderfolgenden Sätzen, Versen oder Gliedern.
+  kapitel: 1
+  zeichen: "▭"
+  aussehen: orange, mit Rahmen
+- id: antithese
+  name: Gegensatz (Antithese)
+  merkmal: Gegensätzliche Begriffe werden einander gegenübergestellt.
+  kapitel: 1
+  zeichen: "⇄"
+  aussehen: violett, doppelt unterstrichen, gleiche Zahl je Paar
+- id: klimax
+  name: Steigerung (Klimax)
+  merkmal: Mindestens drei Stufen (Glieder), und jede geht weiter als die davor.
+  kapitel: 1
+  zeichen: "↗"
+  aussehen: grün, dick unterstrichen, Stufe als Zahl
+- id: metapher
+  name: Bildlicher Ausdruck (Metapher)
+  merkmal: Ein Ausdruck wird in einen anderen Bereich übertragen, ohne „wie“.
+  kapitel: 1
+  zeichen: "∿"
+  aussehen: petrol, wellig unterstrichen
+- id: hyperbaton
+  name: Sperrung (Hyperbaton)
+  merkmal: Wörter, die nach KNG zusammengehören, stehen durch andere Wörter getrennt.
+  kapitel: 1
+  zeichen: "⌒"
+  aussehen: braun, Bogen darüber, gleiche Zahl
+- id: ellipse
+  name: Auslassung (Ellipse)
+  merkmal: Ein leicht ergänzbares Wort fehlt, oft est oder sunt.
+  kapitel: 1
+  zeichen: "[ ]"
+  aussehen: grau, ergänztes Wort in [ ] und gestrichelt
+- id: parallelismus
+  name: Gleichlauf (Parallelismus)
+  merkmal: Aufeinanderfolgende Glieder haben dieselbe Reihenfolge der Satzglieder (a b – a b).
+  kapitel: 1
+  zeichen: "∥"
+  aussehen: pink, gestrichelt unterstrichen, Buchstaben a, b, c
+- id: chiasmus
+  name: Überkreuzstellung (Chiasmus)
+  merkmal: Aufeinanderfolgende Glieder haben die umgekehrte Reihenfolge der Satzglieder (a b – b a).
+  kapitel: 1
+  zeichen: "✕"
+  aussehen: indigo, unterstrichen, Buchstaben a und b
+- id: trikolon
+  name: Dreierfigur (Trikolon)
+  merkmal: Drei gleichartige Glieder folgen aufeinander.
+  kapitel: 1
+  zeichen: "③"
+  aussehen: gold, fett, gepunktet unterstrichen, Zahl 1 bis 3

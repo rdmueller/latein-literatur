@@ -1,0 +1,243 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Tiere mit einer Lehre
+description: "Eine Fabel des Phaedrus verstehen und ihre Lehre finden: Lehre am Anfang (Promythion), Lehre am Ende (Epimythion)."
+competencies: [fabel]
+scope: |
+  Die Seite führt die Fabel ein: eine kurze Erzählung, in der Tiere wie Menschen handeln und sprechen; sie hat eine
+  Lehre, die für Menschen gilt. Phaedrus war ein Freigelassener des Kaisers Augustus und schrieb im 1. Jahrhundert n.
+  Chr. Fabeln nach dem Vorbild des Griechen Äsop, in Versen. Die Lehre steht als eigener Satz entweder am Anfang
+  (Promythion) oder am Ende (Epimythion). Beispiel: Wolf und Lamm (Phaedrus 1,1) mit der Lehre am Ende: Die Fabel ist
+  gegen Menschen geschrieben, die Unschuldige mit erfundenen Gründen unterdrücken. Die Lernenden finden die Lehre,
+  unterscheiden sie von der Rede der Tiere und sagen sie in eigenen Worten für Menschen von heute. Die Seite stellt die
+  Wirkungs-Lupe mit ihren drei Fragen vor: Was sagt der Text? Wie ist er gemacht? Was soll er bei den Lesern bewirken?
+  Stilmittel kommen erst auf den nächsten Seiten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Das erste Plakat
+    blocks:
+      - type: text
+        text: |
+          **Ella:** Unser erstes Plakat: Wolf und Lamm von Phaedrus. Ich habe den Text ohne den letzten Satz
+          abgeschrieben. Rate mal, was Phaedrus damit sagen will.
+
+          Nach dieser Seite kannst du die Lehre einer Fabel finden und in eigenen Worten sagen.
+      # reading-text
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-lamm-handlung
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,1–13 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,1–13, lateinisch mit Übersetzung: Ein Wolf und ein Lamm trinken am selben Bach, der Wolf
+          weiter oben. Der Wolf wirft dem Lamm vor, es habe ihm das Wasser trüb gemacht; das Lamm antwortet, das Wasser
+          fließe doch vom Wolf zu ihm herab. Dann behauptet der Wolf, das Lamm habe vor sechs Monaten schlecht über ihn
+          geredet; das Lamm war da noch nicht geboren. „Dann war es dein Vater“, sagt der Wolf, packt das Lamm und
+          zerreißt es.
+      - type: single-choice
+        id: fabel-einstieg
+        text: Was will Phaedrus mit dieser Geschichte sagen?
+        options:
+          - text: Mächtige erfinden Vorwände, um Unschuldige zu unterdrücken.
+            correct: true
+            info: Der Wolf erfindet einen Grund nach dem anderen; recht hat er nie.
+          - text: Wer im Recht ist, setzt sich am Ende durch.
+            correct: false
+            info: Das Lamm ist im Recht und wird trotzdem gefressen.
+          - text: Schwache sollen Starken nicht widersprechen.
+            correct: false
+            info: Phaedrus tadelt nicht das Lamm, sondern den Wolf.
+        explanation: Die Tiere stehen für Menschen.
+  - type: section
+    id: erklaerung
+    title: Was eine Fabel ausmacht
+    blocks:
+      - type: text
+        text: |
+          In einer **Fabel** handeln und sprechen Tiere; gemeint sind Menschen. Phaedrus war ein Freigelassener des
+          Kaisers Augustus. Er schrieb im ersten Jahrhundert n. Chr. Fabeln nach dem Vorbild des Griechen Äsop, in
+          Versen. Die **Lehre** steht als eigener Satz außerhalb der Geschichte. Steht sie am Ende, heißt sie **Lehre am
+          Ende (Epimythion)**. Manche Fabeln beginnen mit ihr: **Lehre am Anfang (Promythion)**. Den letzten Satz von
+          Wolf und Lamm schreibt Phaedrus selbst, nicht der Wolf und nicht das Lamm:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-lamm-lehre
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,14–15 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,14–15: *Haec propter illōs scrīpta est hominēs fābula, / quī fictīs causīs innocentēs
+          opprimunt.* – „Diese Fabel ist wegen jener Menschen geschrieben, die mit erfundenen Gründen Unschuldige
+          unterdrücken.“ Markiert als Lehre (Balken links neben beiden Zeilen).
+      - type: text
+        text: |
+          Das ist hier also eine Lehre am Ende. Die Lupe hilft dir, eine Fabel zu lesen:
+      - type: table
+        caption: Wolf und Lamm unter der Wirkungs-Lupe
+        header: [Frage der Lupe, Bei Wolf und Lamm]
+        rows:
+          - [Was sagt der Text?, "Ein Wolf erfindet Vorwürfe gegen ein Lamm und frisst es."]
+          - [Wie ist er gemacht?, "Vorwurf und Antwort wechseln sich ab; am Ende steht die Lehre (Epimythion)."]
+          - [
+              Was soll er bei den Lesern bewirken?,
+              "Sie sollen Menschen erkennen, die Unschuldige mit erfundenen Gründen unterdrücken.",
+            ]
+      - type: definition
+        term: Fabel
+        explanation: Kurze Erzählung mit Tieren, die wie Menschen handeln, und mit einer Lehre für Menschen.
+      - type: definition
+        term: Lehre am Anfang (Promythion)
+        explanation: Der Satz mit der Lehre steht vor der Geschichte.
+      - type: definition
+        term: Lehre am Ende (Epimythion)
+        explanation: Der Satz mit der Lehre steht nach der Geschichte.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Lehre spricht über **Menschen**, nicht über Tiere. Was ein Tier in der Geschichte sagt, ist Rede in der
+              Handlung, keine Lehre.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: "āmittere, āmittō", source: verlieren }
+          - { target: meritō, source: zu Recht }
+          - { target: proprius, source: eigen }
+          - { target: aliēnus, source: fremd }
+          - { target: "appetere, appetō", source: haben wollen }
+          - { target: numquam, source: niemals }
+          - { target: fidēlis, source: treu }
+          - { target: potēns, forms: [potentis], source: "mächtig; der Mächtige" }
+          - { target: societās, forms: [societātis], gender: f, source: das Bündnis }
+          - { target: pretium, forms: [pretiī], gender: n, source: der Lohn }
+          - { target: improbus, source: "unverschämt, böse" }
+          - { target: "peccāre, peccō", source: einen Fehler machen }
+          - { target: cōnsilium, forms: [cōnsiliī], gender: n, source: der Rat }
+          - { target: prāvus, source: schlecht }
+          - { target: "dērīdēre, dērīdeō", source: auslachen }
+          - { target: "dēsīderāre, dēsīderō", source: verlangen }
+          - { target: cautus, source: vorsichtig }
+          - { target: "perdere operam", source: seine Mühe verlieren }
+          - { target: turpiter, source: schändlich }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: fabel-promythion
+        text: "Phaedrus 1,3 beginnt so: Nē glōriārī libeat aliēnīs bonīs / suōque potius habitū vītam dēgere, / Aesōpus nōbīs hoc exemplum prōdidit. / Tumēns inānī grāculus superbiā … – „Damit man nicht mit fremden Gütern prahlen, sondern lieber in seinem eigenen Aussehen leben mag, hat uns Äsop dieses Beispiel gegeben. Eine Dohle, aufgeblasen vor leerem Stolz, …“ Wo steht die Lehre?"
+        options:
+          - text: In Zeile 4, denn dort beginnt die Geschichte von der Dohle.
+            correct: false
+            info: Mit der Dohle beginnt die Handlung. Die Lehre steht davor.
+          - text: In den Zeilen 1 bis 3, vor der Geschichte – eine Lehre am Anfang (Promythion).
+            correct: true
+            info: Erst die Lehre, dann die Geschichte.
+          - text: Nirgends, denn eine Lehre steht immer am Ende.
+            correct: false
+            info: Die Lehre kann auch am Anfang stehen; dann heißt sie Promythion.
+        explanation: Die ersten drei Zeilen sprechen über Menschen – vor der Geschichte.
+      - type: matching
+        id: fabel-lehre-zuordnen
+        text: "Ordne jeder Geschichte ihre Lehre zu. Die Wörter stehen oben im Wortblock."
+        pairs:
+          - left: Ein Hund trägt Fleisch durch einen Fluss, sieht sein Spiegelbild und schnappt nach dem anderen Stück.
+            right: Āmittit meritō proprium quī aliēnum appetit. (1,4)
+          - left: Kuh, Ziege und Schaf jagen mit dem Löwen; der Löwe nimmt die ganze Beute.
+            right: Numquam est fidēlis cum potente societās. (1,5)
+          - left: Ein Kranich zieht einem Wolf einen Knochen aus dem Hals und bekommt keinen Lohn.
+            right: Quī pretium meritī ab improbīs dēsīderat, bis peccat. (1,8)
+          - left: Ein Krokodil rät einem Hund, in Ruhe aus dem Nil zu trinken; der Hund durchschaut es.
+            right: Cōnsilia quī dant prāva cautīs hominibus, et perdunt operam et dērīdentur turpiter. (1,25)
+        explanation: "Zu Recht verliert sein Eigenes, wer Fremdes will. – Nie ist ein Bündnis mit einem Mächtigen treu. – Wer von Bösen Lohn verlangt, irrt zweimal. – Wer Vorsichtigen schlechten Rat gibt, verliert seine Mühe und wird ausgelacht."
+      - type: true-false
+        id: fabel-rede-keine-lehre
+        text: "Phaedrus 4,3: Ein Fuchs springt vergeblich nach Trauben. Dann sagt er: Nōndum mātūra est; nōlō acerbam sūmere. („Sie ist noch nicht reif; ich will keine saure nehmen.“) Dieser Satz ist die Lehre der Fabel."
+        answer: false
+        hint: Wer spricht diesen Satz – Phaedrus oder ein Tier der Geschichte?
+        explanation: "Das sagt der Fuchs in der Handlung. Die Lehre folgt danach als eigener Satz: Quī facere quae nōn possunt verbīs ēlevant, / ascrībere hoc dēbēbunt exemplum sibi. – „Wer kleinredet, was er nicht schafft, soll dieses Beispiel auf sich beziehen.“"
+      - type: multiple-choice
+        id: fabel-eigene-worte
+        text: "Die Lehre von Phaedrus 4,3 lautet übersetzt: „Wer kleinredet, was er nicht schafft, soll dieses Beispiel auf sich beziehen.“ Welche Sätze sagen sie richtig in eigenen Worten? Wähle alle passenden."
+        options:
+          - text: Füchse fressen keine sauren Trauben.
+            correct: false
+            info: Das spricht über Tiere, nicht über Menschen.
+          - text: Wer etwas nicht erreicht, redet es manchmal schlecht.
+            correct: true
+            info: Wie der Fuchs, der die Trauben „sauer“ nennt.
+          - text: Man soll Trauben erst pflücken, wenn sie reif sind.
+            correct: false
+            info: Das glaubt die Ausrede des Fuchses.
+          - text: Wer etwas nicht bekommt, behauptet oft, er habe es gar nicht gewollt.
+            correct: true
+            info: Auch das trifft die Ausrede des Fuchses.
+        explanation: Eine Lehre spricht über Menschen und trifft die Geschichte.
+      # reading-text
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: frosch-rind
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,24 (Frosch und Rind); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,24, lateinisch mit Übersetzung. Zeile 1: *Inops, potentem dum vult imitārī, perit.* – „Der
+          Schwache geht zugrunde, wenn er einen Mächtigen nachahmen will.“ Dann die Geschichte: Ein Frosch sieht auf
+          einer Wiese ein Rind, bläst sich vor Neid auf und fragt seine Kinder, ob er breiter sei als das Rind. Sie
+          sagen nein. Er bläst sich stärker auf und fragt wieder; sie sagen: das Rind. Als er sich noch kräftiger
+          aufblasen will, platzt er.
+      - type: open-task
+        id: fabel-lehre-heute
+        task: "Frosch und Rind (oben): Wo steht die Lehre? Sag sie in eigenen Worten und nenne ein Beispiel von heute."
+        points:
+          - text: Ich habe gesagt, dass die Lehre am Anfang steht (Promythion).
+            source: /fabeln/fabel/#erklaerung
+          - text: Meine Lehre spricht über Menschen, nicht über Frösche und Rinder.
+            source: /fabeln/fabel/#erklaerung
+          - text: Mein Beispiel von heute zeigt jemanden, der Stärkere nachahmen will und dabei scheitert.
+            source: /fabeln/fabel/#erklaerung
+          - text: Ich habe ganze Sätze in eigenen Worten geschrieben.
+            kind: form
+        solution: |
+          Die Lehre steht am Anfang, also ist es ein Promythion: *Inops, potentem dum vult imitārī, perit.* In eigenen
+          Worten: Wer sich übernimmt, um so groß zu wirken wie ein Mächtiger, schadet sich selbst. Ein Beispiel von
+          heute: Jemand kauft sich teure Sachen, um mit Reicheren mitzuhalten, und hat am Ende Schulden.
+  - type: section
+    id: kartei
+    title: Deine Kartei
+    blocks:
+      - type: text
+        text: "Deine Kartei beginnt: ★ neu auf dieser Seite, gestrichelt: kommt auf den nächsten Seiten."
+      - type: vue-component
+        component: Kartei
+        props:
+          karten: { data: kartei }
+          neu: [lehre]
+          bisher: []
+          stand: "{neu} Karte neu, {leer} noch leer"
+          labelNeu: neu
+          labelGesammelt: gesammelt
+          labelLeer: noch leer
+        nojs: |
+          Deine Stilmittel-Kartei: neu auf dieser Seite ist **Lehre vorn oder hinten (Promythion, Epimythion)** – der
+          Satz, der sagt, was Menschen aus der Fabel lernen sollen. Noch leer: Gleicher Anlaut (Alliteration), Gleicher
+          Anfang (Anapher), Gegensatz (Antithese), Steigerung (Klimax), Bildlicher Ausdruck (Metapher), Sperrung
+          (Hyperbaton), Auslassung (Ellipse), Gleichlauf (Parallelismus), Überkreuzstellung (Chiasmus), Dreierfigur
+          (Trikolon).
+      - type: text
+        text: |
+          **Jonas:** Lehre gefunden. Für unser Plakat schauen wir als Nächstes genauer hin: Wie hat Phaedrus seine
+          Wörter gewählt?
