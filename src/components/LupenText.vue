@@ -123,7 +123,7 @@ const eintraege = computed(() => legendeVon(text.value, props.karten));
 .lupen-text-latein {
   margin: 0;
   font-size: 1.15rem;
-  line-height: 2.4;
+  line-height: 2;
 }
 
 .lupen-text-deutsch {

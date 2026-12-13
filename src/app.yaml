@@ -1,10 +1,42 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: latein
+title: "Die Wirkungs-Lupe: Literatur lesen und deuten"
+intro: |
+  Ein lateinischer Text sagt nicht nur etwas. Er will auch auf seine Leser wirken. Die **Wirkungs-Lupe** hilft dir,
+  das zu sehen. Sie stellt immer drei Fragen:
+
+  1. Was sagt der Text?
+  2. Wie ist er gemacht?
+  3. Was soll er bei den Lesern bewirken?
+
+  Du liest Fabeln des römischen Dichters Phaedrus. Was du mit der Lupe findest, sammelst du in einer
+  **Stilmittel-Kartei**, die Seite für Seite wächst.
+
+  Ella und Jonas (beide 14, erfunden) gehen in die 8. Klasse. Für den Tag der offenen Tür ihrer Schule bauen sie eine
+  kleine Ausstellung: „Tiere, die uns etwas sagen“. Zu jeder Fabel machen sie ein Plakat. Ihre Nachrichten begleiten
+  dich durch die App.
 languages: [de]
-chapters: [thema]
+chapters: [fabeln]
+sources:
+  - title: "Phaedrus, Fabulae – lateinischer Text (la.wikisource)"
+    url: "https://la.wikisource.org/wiki/Fabulae_(Phaedrus)"
+  - title: "Phaedrus, Fabulae, Buch 1 – lateinischer Text (The Latin Library)"
+    url: "https://www.thelatinlibrary.com/phaedr1.html"
+  - title: Lernlandkarte Latein
+    url: "https://lernapps.net/apps/map/latein/"
+scope:
+  text: |
+    Die App zeigt, wie lateinische Texte auf ihre Leser wirken wollen. Kapitel 1 arbeitet an Fabeln des Phaedrus
+    (1. Jahrhundert n. Chr., Fabeln nach Äsop in Versen). Die Lernenden finden die Lehre einer Fabel (Promythion vorn,
+    Epimythion hinten), erkennen und benennen zehn Stilmittel im lateinischen Originaltext (Alliteration, Anapher,
+    Antithese, Klimax, Metapher, Hyperbaton, Ellipse, Parallelismus, Chiasmus, Trikolon) und begründen, welche Wirkung
+    ein Stilmittel an einer bestimmten Stelle hat. Die Wirkung ergibt sich immer aus dem Zusammenhang der Stelle, nie
+    aus einer festen Regel. Alle Originalverse stehen mit deutscher Übersetzung da; es geht ums Erkennen, nicht ums
+    Übersetzen.
+  out:
+    - Übersetzungsmethoden und das Übersetzen selbst (App „Der Übersetzungsweg“)
+    - Versmaß und Metrik der Fabeln (jambischer Senar)
+    - weitere Stilmittel wie Personifikation, Asyndeton oder Periphrase
+    - Mythen und Sagen, Roms Geschichte
+    - Caesar und Ovid (spätere Kapitel)

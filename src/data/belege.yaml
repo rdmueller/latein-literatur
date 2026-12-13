@@ -1,0 +1,43 @@
+# Textbelege for the generated exercises: each a place of Phaedrus where a stylistic device really stands. Text after
+# la.wikisource, compared with The Latin Library; translations our own. seite: the page that practises it; optionen:
+# the choices of the exercise, richtig among them, its place varied.
+- id: dohle-male
+  stelle: Phaedrus 1,3,9
+  latein: Male mulcātus grāculus
+  deutsch: die übel zugerichtete Dohle
+  stilmittel: alliteration
+  seite: gleiche-laute
+  richtig: Male – mulcātus
+  falsch: Male – grāculus
+  falschGrund: "male und grāculus beginnen mit verschiedenen Lauten: m und g."
+  optionen: [Male – grāculus, mulcātus – grāculus, Male – mulcātus]
+- id: frosch-merkur
+  stelle: Phaedrus 1,2,27
+  latein: Fūrtim igitur dant Mercuriō mandāta ad Iovem
+  deutsch: Heimlich geben sie also Merkur Aufträge an Jupiter mit.
+  stilmittel: alliteration
+  seite: gleiche-laute
+  richtig: Mercuriō – mandāta
+  falsch: Fūrtim – igitur
+  falschGrund: "fūrtim beginnt mit f, igitur mit i."
+  optionen: [Fūrtim – igitur, Mercuriō – mandāta, dant – Iovem]
+- id: hunde-nil
+  stelle: Phaedrus 1,25,3
+  latein: Canēs currentēs bibere in Nīlō flūmine
+  deutsch: dass Hunde im Laufen aus dem Fluss Nil trinken
+  stilmittel: alliteration
+  seite: gleiche-laute
+  richtig: Canēs – currentēs
+  falsch: Nīlō – flūmine
+  falschGrund: "Nīlō beginnt mit n, flūmine mit f."
+  optionen: [Nīlō – flūmine, bibere – flūmine, Canēs – currentēs]
+- id: maultier-nacken
+  stelle: Phaedrus 2,7,4
+  latein: Ille onere dīves celsā cervīce ēminēns
+  deutsch: Jener, reich an Last, ragte mit hoch erhobenem Nacken hervor.
+  stilmittel: alliteration
+  seite: gleiche-laute
+  richtig: celsā – cervīce
+  falsch: onere – ēminēns
+  falschGrund: "onere beginnt mit o, ēminēns mit e."
+  optionen: [celsā – cervīce, onere – ēminēns, dīves – cervīce]

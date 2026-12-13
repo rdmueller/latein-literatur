@@ -1,0 +1,266 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gleiche Laute, gleiche Wörter
+description: "Alliteration und Anapher in Fabeln des Phaedrus erkennen und benennen."
+competencies: [stilmittel-wort-und-klang]
+scope: |
+  Die Seite führt zwei Stilmittel ein, die mit Wiederholung arbeiten. Alliteration: Mindestens zwei Inhaltswörter in
+  enger Folge beginnen mit demselben Laut; kleine Wörter wie in, et oder nōn dürfen dazwischen stehen. Es zählt der
+  Laut nach der Schulaussprache (c wie k, v wie w, qu wie kw), nicht der Buchstabe in der Mitte eines Wortes.
+  Beispiel: vēritātis vīribus (Phaedrus 1,1,9, die Kraft der Wahrheit). Anapher: Dasselbe Wort steht am Anfang
+  aufeinanderfolgender Sätze, Verse oder Glieder. Beispiel: Nec illam … nec hanc … (Phaedrus 1,3,15–16), die zwei
+  Vorwürfe an die eitle Dohle. Ein Stilmittel wird nur benannt, wenn es im Text wirklich steht. Was es bewirkt, hängt
+  von der Stelle ab; die Wirkung wird erst auf der letzten Seite des Kapitels geübt. Die übrigen drei Stilmittel des
+  Bausteins (Antithese, Klimax, Metapher) kommen auf der nächsten Seite.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Satz zum Vorlesen
+    blocks:
+      - type: text
+        text: |
+          **Jonas:** Ich übe für unser Plakat zu Wolf und Lamm. Der Wolf will das Lamm anklagen, aber das Lamm hat
+          recht. Phaedrus schreibt: *Repulsus ille vēritātis vīribus* – „Jener, zurückgeschlagen von der Kraft der
+          Wahrheit“. Ich lese „feritatis firibus“.
+
+          **Ella:** Lies es mal so, wie wir es in Latein sprechen. Dann hörst du was.
+
+          Nach dieser Seite kannst du zwei Stilmittel erkennen und benennen: die **Alliteration** und die **Anapher**.
+          Auf der Seite davor hast du die Lehre einer Fabel gefunden. Jetzt stellst du die zweite Frage der Lupe: Wie
+          ist der Text gemacht?
+      - type: single-choice
+        id: alliteration-einstieg
+        text: Mit welchem Laut beginnen vēritātis und vīribus, wenn man sie in der Schulaussprache liest?
+        options:
+          - text: mit einem f-Laut wie in „Vater“
+            correct: false
+            info: So liest man v in vielen deutschen Wörtern. Im Latein der Schule klingt v anders.
+          - text: mit einem w-Laut wie in „Wasser“
+            correct: true
+            info: In der Schulaussprache spricht man lateinisches v wie deutsches w.
+          - text: mit zwei verschiedenen Lauten, weil danach ē und ī folgen
+            correct: false
+            info: Der erste Laut ist hier das v. Was danach kommt, ändert ihn nicht.
+        explanation: Beide Wörter beginnen mit demselben Laut, einem w.
+  - type: section
+    id: erklaerung
+    title: Wiederholte Laute und Wörter
+    blocks:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-wahrheit
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,9 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,9: *Repulsus ille vēritātis vīribus* – „Jener [der Wolf], zurückgeschlagen von der Kraft
+          der Wahrheit“. Markiert als Alliteration (blau, gepunktet unterstrichen, Anlaut fett): **v**ēritātis,
+          **v**īribus.
+      - type: text
+        text: |
+          *vēritātis* und *vīribus* stehen direkt nebeneinander und beginnen mit demselben Laut. Es zählt der Laut nach
+          der Schulaussprache: c klingt wie k, v wie w, qu wie kw. Kleine Wörter wie *in*, *et* oder *nōn* dürfen
+          dazwischen stehen, ein anderes Inhaltswort nicht. An dieser Stelle hebt der gleiche Anlaut die zwei Wörter
+          heraus, die sagen, was den Wolf zurückschlägt: die Kraft der Wahrheit.
+      - type: definition
+        term: Alliteration
+        explanation: Mindestens zwei Inhaltswörter in enger Folge beginnen mit demselben Laut.
+      - type: text
+        text: |
+          Nicht nur Laute, auch ganze Wörter kann ein Dichter wiederholen. In Phaedrus 1,3 schmückt sich eine Dohle mit
+          Pfauenfedern. Die Pfauen jagen sie weg, und ihre eigene Art nimmt sie nicht mehr auf. Eine der anderen Dohlen
+          sagt zu ihr:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: dohle-anapher
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,3,13–16 (Die eitle Dohle); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,3,13–16: „*Contentus nostrīs sī fuissēs sēdibus / et quod nātūra dederat voluissēs patī, /
+          nec illam expertus essēs contumēliam / nec hanc repulsam tua sentīret calamitās.*“ – „Wenn du mit unseren
+          Wohnsitzen zufrieden gewesen wärst und hättest ertragen wollen, was die Natur dir gegeben hatte, dann hättest
+          du weder jene Schmach erfahren, noch müsste dein Unglück diese Zurückweisung spüren.“ Markiert als Anapher
+          (orange, mit Rahmen): **nec** am Anfang der dritten und **nec** am Anfang der vierten Zeile.
+      - type: definition
+        term: Anapher
+        explanation: Dasselbe Wort steht am Anfang von zwei oder mehr aufeinanderfolgenden Sätzen, Versen oder Gliedern.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Stilmittel nennst du nur, wenn du die Wörter im Text zeigen kannst. Bei der Alliteration zählt der
+              **erste Laut** von Wörtern, die nah beieinander stehen, nicht ein gleicher Buchstabe irgendwo im Satz. Bei
+              der Anapher steht das wiederholte Wort **am Anfang** jedes Glieds.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: vulpēs, forms: [vulpis], gender: f, source: der Fuchs }
+          - { target: vīnea, forms: [vīneae], gender: f, source: die Weinlaube }
+          - { target: ūva, forms: [ūvae], gender: f, source: die Traube }
+          - { target: "saliēns", source: springend }
+          - { target: "summīs vīribus", source: mit allen Kräften }
+          - { target: persōna, forms: [persōnae], gender: f, source: die Maske (eines Schauspielers) }
+          - { target: "vīderat", source: er/sie hatte gesehen }
+          - { target: lāniger, source: der Wollträger (gemeint ist das Lamm) }
+          - { target: "aliī … aliī", source: die einen … die anderen }
+          - { target: fūstis, forms: [fūstis], gender: m, source: der Knüppel }
+          - { target: saxum, forms: [saxī], gender: n, source: der Stein }
+          - { target: quīdam, source: "einige (Plural: quīdam)" }
+          - { target: "affirmāre, affirmō", source: behaupten }
+          - { target: "tū", source: du }
+          - { target: fōrma, forms: [fōrmae], gender: f, source: die Schönheit }
+          - { target: grāculus, forms: [grāculī], gender: m, source: die Dohle }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: alliteration-erkennen
+        text: In welcher Stelle steht eine Alliteration?
+        options:
+          - text: "Laniger contrā timēns (Phaedrus 1,1,6) – „Der Wollträger [das Lamm] dagegen, ängstlich“"
+            correct: false
+            info: "Die drei Wörter beginnen mit l, c (k) und t: kein Anlaut kommt zweimal vor."
+          - text: "Ad rīvum eundem lupus et agnus vēnerant (Phaedrus 1,1,1) – „An denselben Bach waren ein Wolf und ein Lamm gekommen“"
+            correct: false
+            info: "Ad und agnus beginnen mit a, aber vier Wörter stehen dazwischen."
+          - text: "Persōnam tragicam forte vulpēs vīderat (Phaedrus 1,7,1) – „Zufällig hatte ein Fuchs eine Theatermaske gesehen“"
+            correct: true
+            info: "vulpēs und vīderat stehen direkt nebeneinander und beginnen beide mit v, gesprochen w."
+        explanation: Eine Alliteration braucht Wörter in enger Folge mit demselben ersten Laut.
+      - type: true-false
+        id: alliteration-abstand
+        text: "In Fāme coācta vulpēs altā in vīneā („Vom Hunger getrieben, [sprang] der Fuchs an einer hohen Weinlaube“, Phaedrus 4,3,1) bilden vulpēs und vīneā eine Alliteration."
+        answer: false
+        hint: Zähle, welche Wörter zwischen vulpēs und vīneā stehen. Sind alle davon kleine Wörter?
+        explanation: "Zwischen vulpēs und vīneā steht altā, ein Inhaltswort. Darum stehen die beiden nicht in enger Folge."
+      - type: vue-component
+        id: alliteration-markieren
+        component: Markieren
+        props:
+          aufgaben:
+            - aufgabe: Tippe die Wörter an, die die Alliteration bilden.
+              stelle: Phaedrus 4,3,2
+              woerter: [Ūvam, appetēbat, summīs, saliēns, vīribus.]
+              deutsch: "Er wollte die Traube erreichen und sprang mit allen Kräften."
+              loesung: [2, 3]
+              fehler:
+                - woerter: [2, 3, 4]
+                  meldung: Eine Alliteration verbindet Wörter mit demselben ersten Laut. Mit welchem Laut beginnt vīribus?
+                - woerter: [0, 1]
+                  meldung: Ūvam und appetēbat beginnen mit verschiedenen Lauten. Wo beginnen zwei Nachbarn gleich?
+              weitere: "In dieser Zeile steckt noch ein zweites Stilmittel. Du lernst es auf der Seite „Weit getrennt und doch zusammen“ kennen."
+            - aufgabe: Tippe die Wörter an, die die Alliteration bilden.
+              stelle: Phaedrus 1,3,5
+              woerter: ["Pennās,", pāvōnī, quae, "dēciderant,", sustulit]
+              deutsch: "Sie [die Dohle] hob Federn auf, die einem Pfau ausgefallen waren."
+              loesung: [0, 1]
+              fehler:
+                - woerter: [0, 4]
+                  meldung: Bei einer Alliteration beginnen die Wörter mit demselben Laut. Mit welchem Laut beginnt sustulit?
+            - aufgabe: Tippe die Wörter an, die die Alliteration bilden.
+              stelle: Phaedrus 5,3,1
+              woerter: [Calvī, momordit, musca, nūdātum, caput]
+              deutsch: "Eine Fliege biss einem Glatzkopf in den kahlen Kopf."
+              loesung: [1, 2]
+              fehler:
+                - woerter: [0, 4]
+                  meldung: Calvī und caput beginnen beide mit k, aber drei Wörter stehen dazwischen. Welche Nachbarn beginnen gleich?
+          zuWenig: Zur Alliteration gehören alle Wörter in enger Folge mit demselben Anlaut. Fehlt eins?
+          zuViel: Mindestens ein angetipptes Wort beginnt mit einem anderen Laut. Welches?
+          nichts: Tippe zuerst die Wörter an, die du für die Alliteration hältst.
+          angesagt: "{wort} gewählt, {n} Wörter gewählt"
+          zurueck: "{wort} abgewählt, {n} Wörter gewählt"
+        examples:
+          accepted:
+            - { answer: [2, 3], seed: 1 }
+            - { answer: [3, 2], seed: 1 }
+            - { answer: [0, 1], seed: 2 }
+            - { answer: [2, 1], seed: 3 }
+          rejected:
+            - { answer: [2, 3, 4], seed: 1 }
+            - { answer: [2], seed: 1 }
+            - { answer: [0, 4], seed: 3 }
+            - { answer: [0, 1], seed: 1 }
+      - type: multiple-choice
+        id: anapher-erkennen
+        text: In welchen Stellen steht eine Anapher? Wähle alle passenden.
+        options:
+          - text: "Tū fōrmam nē corrumpās nēquitiae malīs, / tū faciem ut istam mōribus vincās bonīs. (Phaedrus 3,8,15–16) – Ein Vater zu Sohn und Tochter: „Du sollst deine Schönheit nicht durch schlechtes Verhalten verderben, du sollst dein Aussehen durch gute Sitten übertreffen.“"
+            correct: true
+            info: "Beide Glieder beginnen mit tū: erst an den Sohn, dann an die Tochter."
+          - text: "Et quem tenēbat ōre dīmīsit cibum, / nec quem petēbat potuit attingere. (Phaedrus 1,4,6–7, gekürzt) – „Er ließ das Fleisch fallen, das er im Maul hielt, und konnte das nicht erreichen, wonach er schnappte.“"
+            correct: false
+            info: "quem steht zweimal an zweiter Stelle. Am Anfang stehen et und nec."
+          - text: "Quīdam affirmant mortuum, / quīdam in cōnspectum prōditūrum sine morā. (Phaedrus 5,7,21–22) – Über einen Flötenspieler: „Einige behaupten, er sei tot, einige, er werde gleich vor das Publikum treten.“"
+            correct: true
+            info: "Beide Glieder beginnen mit quīdam. Nebenbei: quīdam in cōnspectum ist auch eine Alliteration (k-Laut, nur in steht dazwischen)."
+          - text: "Canēs currentēs bibere in Nīlō flūmine (Phaedrus 1,25,3) – „dass Hunde im Laufen aus dem Fluss Nil trinken“"
+            correct: false
+            info: "Hier wiederholt sich kein ganzes Wort, nur ein Laut: canēs und currentēs beginnen mit k."
+        explanation: Eine Anapher ist dasselbe Wort am Anfang von Gliedern, die aufeinander folgen.
+      - type: language-task
+        id: anapher-ergaenzen
+        task: "Phaedrus 3,2: Ein Panther ist in eine Grube gefallen. Ergänze das fehlende Wort so, dass eine Anapher entsteht. Längenstriche brauchst du nicht zu schreiben."
+        languages: { source: de, target: la }
+        mode: gap
+        form: { accents: ok, case: ok }
+        items:
+          - source: "Die Bauern sahen es: Die einen tragen Knüppel zusammen, die anderen bewerfen ihn mit Steinen."
+            target: "Vīdēre agrestēs: aliī fūstēs congerunt, [aliī] onerant saxīs."
+            mistakes:
+              - answer: alius
+                message: Eine Anapher wiederholt dasselbe Wort in derselben Form. Wie heißt das erste Wort des ersten Glieds genau?
+              - answer: quidam
+                message: quīdam heißt „einige“, aber eine Anapher braucht dasselbe Wort wie am Anfang des ersten Glieds. Welches ist das?
+            examples:
+              accepted: [alii, aliī]
+              rejected: [alius, alios]
+      - type: generated
+        id: alliteration-paar
+        given:
+          b: { pick: 1, from: { data: belege } }
+        where: ['b.seite == "gleiche-laute"']
+        task:
+          text: "{{b.latein}} ({{b.stelle}}) – „{{b.deutsch}}“. Welche zwei Wörter bilden hier die Alliteration?"
+        answer: { value: b.richtig, compare: { choice: b.optionen } }
+        mistakes:
+          - value: b.falsch
+            message: "{{b.falschGrund}} Welche zwei Wörter beginnen mit demselben Laut und stehen nah beieinander?"
+        hint: Sprich die Wörter halblaut und achte auf den ersten Laut.
+        steps:
+          - "{{b.richtig}}: Die beiden Wörter stehen nah beieinander und beginnen mit demselben Laut."
+  - type: section
+    id: kartei
+    title: Deine Kartei
+    blocks:
+      - type: vue-component
+        component: Kartei
+        props:
+          karten: { data: kartei }
+          neu: [alliteration, anapher]
+          bisher: [lehre]
+          stand: "{neu} Karten neu, {gesammelt} schon gesammelt, {leer} noch leer"
+          labelNeu: neu
+          labelGesammelt: gesammelt
+          labelLeer: "noch leer · Kapitel {kapitel}"
+        nojs: |
+          Deine Stilmittel-Kartei: neu auf dieser Seite sind **Alliteration** (Mindestens zwei Inhaltswörter in enger
+          Folge beginnen mit demselben Laut) und **Anapher** (Dasselbe Wort steht am Anfang aufeinanderfolgender Sätze,
+          Verse oder Glieder). Schon gesammelt: Lehre (Promythion, Epimythion). Noch leer: Antithese, Klimax, Metapher,
+          Hyperbaton, Ellipse, Parallelismus, Chiasmus, Trikolon sowie die Karten der Kapitel 2 und 3.
+      - type: text
+        text: |
+          **Ella:** Zwei Karten mehr! Auf unser Plakat schreiben wir: „Hör mal hin – *vēritātis vīribus*.“
+
+          **Jonas:** Und als Nächstes suchen wir Gegensätze. Beim Wolf steht einer oben und einer unten …

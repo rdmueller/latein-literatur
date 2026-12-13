@@ -342,7 +342,7 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Bausteine LupenText und Kartei bauen, mit Unit-Tests (Marken mit Farbe und Linie/Form, Legende, Tastatur, 360 px)
 - [x] Übungsbaustein Markieren mit Logik-Modul und Tests bauen (Wörter antippen, Wortmenge prüfen, Rückmeldungen nach typischem Fehler)
-- [ ] Musterseite fabeln/gleiche-laute (Alliteration, Anapher) komplett bauen, mit belege.yaml; zeigt LupenText, Markieren, Kartei
+- [x] Musterseite fabeln/gleiche-laute (Alliteration, Anapher) komplett bauen, mit belege.yaml; zeigt LupenText, Markieren, Kartei
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
