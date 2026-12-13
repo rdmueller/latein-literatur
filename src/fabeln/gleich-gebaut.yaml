@@ -51,7 +51,7 @@ blocks:
           unterschrift: "Phaedrus, Fabeln 1,4,1 (Der Hund im Fluss); Übersetzung: eigene"
           legende: Legende
         nojs: |
-          Phaedrus, Fabeln 1,4,1: *Āmittit meritō proprium / quī aliēnum appetit.* – „Zu Recht verliert sein Eigenes,
+          Phaedrus, Fabeln 1,4,1: *Āmittit meritō proprium quī aliēnum appetit.* – „Zu Recht verliert sein Eigenes,
           wer Fremdes haben will.“ Markiert als Überkreuzstellung (Chiasmus), indigo, unterstrichen, Buchstaben: āmittit
           (a, Prädikat), proprium (b, Objekt), aliēnum (b, Objekt), appetit (a, Prädikat).
       - type: text

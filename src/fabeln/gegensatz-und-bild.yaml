@@ -70,7 +70,7 @@ blocks:
         nojs: |
           Selbst gebaut, frei nach Phaedrus 1,24: *Rāna sē īnflat, magis sē īnflat, rumpitur.* – „Der Frosch bläst sich
           auf, bläst sich stärker auf, platzt.“ Markiert als Steigerung (Klimax), grün, dick unterstrichen, Stufen 1, 2,
-          3: **īnflat** (1), **magis sē īnflat** (2), **rumpitur** (3).
+          3: **sē īnflat** (1), **magis sē īnflat** (2), **rumpitur** (3).
       - type: text
         text: "Berühmt ist Caesars Meldung nach einem schnellen Sieg im Jahr 47 v. Chr. Nebenbei ist sie auch ein gleicher Anlaut (v, gesprochen w):"
       - type: vue-component
@@ -218,13 +218,13 @@ blocks:
           - text: "Agnus bibit, lupus bibit. – „Das Lamm trinkt, der Wolf trinkt.“"
             correct: false
             info: Zwei Glieder, gleich stark. Eine Steigerung braucht drei Stufen, die stärker werden.
-          - text: "Lupus clāmat, minātur, agnum necat. – „Der Wolf schreit, droht, tötet das Lamm.“"
+          - text: "Rāna bibit, plūs bibit, plūrimum bibit. – „Der Frosch trinkt, trinkt mehr, trinkt am meisten.“"
             correct: true
             info: Drei Stufen, jede geht weiter als die davor.
-          - text: "Lupus agnum necat, minātur, clāmat. – „Der Wolf tötet das Lamm, droht, schreit.“"
+          - text: "Rāna plūrimum bibit, plūs bibit, bibit. – „Der Frosch trinkt am meisten, trinkt mehr, trinkt.“"
             correct: false
-            info: "Drei Stufen, aber sie werden schwächer: Nach dem Töten kommt nur noch Drohen und Schreien."
-        explanation: Nur in clāmat – minātur – necat wird jede Stufe stärker; dieselben Wörter rückwärts steigern nicht.
+            info: "Drei Stufen, aber sie werden schwächer statt stärker."
+        explanation: Nur in bibit – plūs bibit – plūrimum bibit wird jede Stufe stärker; dieselben Stufen rückwärts steigern nicht.
   - type: section
     id: kartei
     title: Deine Kartei

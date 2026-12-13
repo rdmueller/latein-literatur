@@ -140,7 +140,7 @@
         - w: ille
         - w: vēritātis
         - w: "vīribus:"
-      deutsch: "Jener [der Wolf], zurückgeschlagen von der Kraft der Wahrheit, [sagt]:"
+      deutsch: "Jener [der Wolf], zurückgeschlagen von der Kraft der Wahrheit:"
     - woerter:
         - w: "„Ante"
         - w: hōs
@@ -301,6 +301,8 @@
     - woerter:
         - w: Rāna
         - w: sē
+          m: klimax
+          g: "1"
         - w: īnflat,
           m: klimax
           g: "1"
@@ -440,8 +442,6 @@
         - w: proprium
           m: chiasmus
           g: b
-      deutsch: "Zu Recht verliert sein Eigenes,"
-    - woerter:
         - w: quī
         - w: aliēnum
           m: chiasmus
@@ -449,7 +449,7 @@
         - w: appetit.
           m: chiasmus
           g: a
-      deutsch: "wer Fremdes haben will."
+      deutsch: "Zu Recht verliert sein Eigenes, wer Fremdes haben will."
 - id: simonides-dreierfigur
   stelle: Phaedrus 4,23,16–17
   zeilen:

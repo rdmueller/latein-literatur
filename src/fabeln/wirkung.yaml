@@ -147,14 +147,14 @@ blocks:
         explanation: Jede Wirkung hängt an dem, was die Wörter an dieser Stelle sagen.
       - type: single-choice
         id: wirkung-hund
-        text: "Phaedrus 1,4,1: Āmittit meritō proprium / quī aliēnum appetit (Überkreuzstellung). Welche Deutung passt zu dieser Stelle?"
+        text: "Phaedrus 1,4,1: Āmittit meritō proprium quī aliēnum appetit (Überkreuzstellung). Welche Deutung passt zu dieser Stelle?"
         options:
           - text: Die Überkreuzstellung macht jeden Satz schöner.
             correct: false
             info: Das passt auf jeden Text und nennt nichts von dieser Stelle.
           - text: Die Überkreuzstellung zeigt, dass das Fremde wertvoller ist als das Eigene.
             correct: false
-            info: Die Lehre sagt das Gegenteil, wer Fremdes will, verliert das Eigene.
+            info: "Über den Wert sagt die Lehre nichts. Sie sagt: Wer Fremdes will, verliert das Eigene."
           - text: proprium und aliēnum stehen in der Mitte nah beieinander; so springt ins Auge, dass man das Eigene verliert, weil man das Fremde will.
             correct: true
             info: Die Deutung nennt die Wörter und sagt, was die Stellung hier zeigt.

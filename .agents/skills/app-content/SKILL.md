@@ -48,9 +48,8 @@ recap `aussprache-und-betonung` (#528), `griechische-sagen` (#541).
 | `gleich-gebaut` | `hund-ueberkreuz` (1,4,1), `simonides-gleichlauf` (4,23,11), `simonides-dreierfigur` (4,23,16–17) | `chiasmus-einstieg`, `ueberkreuz-pruefen`, `ueberkreuz-bauen` (ordering), `satzbau-zuordnen`, `dreierfigur-erkennen` |
 | `wirkung` | `saecke-ganz` (4,10), Deutung A/B | `wirkung-einstieg`, `wirkung-feste-regel`, `wirkung-belege`, `wirkung-zuordnen`, `wirkung-hund` (1,4,1), `wirkung-urteil` (open-task) |
 
-Selbst gebaute Sätze (immer als „selbst gebaut“ gekennzeichnet): *Rāna sē īnflat, magis īnflat, rumpitur.*; *Lupus
-clāmat, minātur, agnum necat.*; *Lupus ut latrō agnum petit.*; *Agnus bibit, lupus bibit.*; *Vulpēs salit, altius
-salit, altissimē salit.*; *Vulpēs salit, cadit, salit.*; *Lupus agnum terret, vulpēs corvum fallit.* / *… fallit corvum
+Selbst gebaute Sätze (immer als „selbst gebaut“ gekennzeichnet): *Rāna sē īnflat, magis sē īnflat, rumpitur.*; *Rāna bibit, plūs bibit, plūrimum bibit.* / rückwärts; *Lupus ut latrō agnum petit.*; *Agnus bibit, lupus bibit.*; *Vulpēs salit, altius
+salit, altissimē salit.*; *Lupus agnum terret, vulpēs corvum fallit.* / *… fallit corvum
 vulpēs.*; *Vulpēs ūvās petit, imitātur bovem rāna.*; *servī magnīs saxīs mūrum aedificant.*
 
 ## Content structure
