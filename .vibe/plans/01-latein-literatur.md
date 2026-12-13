@@ -47,6 +47,7 @@ eigenes Urteil über die Wirkung mit Textbelegen.
   Fabel; kurze Chat-Nachrichten, kein Bild der Figuren.
 - Regel `exercise-needs-the-page` (Hinweis des Creators): keine Aufgabe, auch kein Einstieg, aus Alltagswissen, dem
   Titel oder über absurde Optionen lösbar; Ablenker sind echte Fehlvorstellungen der Klasse 8.
+- `scope`: ja. Seite 6 hat ein `open-task` (eigenes Urteil); der Tutor beurteilt offene Antworten nur nach `scope`, also bekommen App und jede Seite einen `scope`.
 - Sprache: nur Deutsch (Reflexionssprache), lateinische Texte mit Makrons; keine Audio-Dateien (keine Stimme für
   Latein), Klang und Betonung nur über Markierungen.
 
@@ -334,12 +335,12 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Bausteine LupenText und Kartei bauen, mit Unit-Tests (Marken mit Farbe und Linie/Form, Legende, Tastatur, 360 px)
+- [x] Bausteine LupenText und Kartei bauen, mit Unit-Tests (Marken mit Farbe und Linie/Form, Legende, Tastatur, 360 px)
 - [ ] Übungsbaustein Markieren mit Logik-Modul und Tests bauen (Wörter antippen, Wortmenge prüfen, Rückmeldungen nach typischem Fehler)
 - [ ] Musterseite fabeln/gleiche-laute (Alliteration, Anapher) komplett bauen, mit belege.yaml; zeigt LupenText, Markieren, Kartei
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->

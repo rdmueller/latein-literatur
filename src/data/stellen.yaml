@@ -1,0 +1,49 @@
+# The Latin passages that LupenText shows, each once. Text after la.wikisource (Fabulae (Phaedrus)), compared with The
+# Latin Library; long vowels marked after Wiktionary; translations our own. m: the mark of a word (an id of
+# kartei.yaml), g: its group sign; art: lehre marks a whole line as the moral of the fable.
+- id: wolf-wahrheit
+  stelle: Phaedrus 1,1,9
+  zeilen:
+    - woerter:
+        - w: Repulsus
+        - w: ille
+        - w: vēritātis
+          m: alliteration
+        - w: vīribus
+          m: alliteration
+      deutsch: "Jener [der Wolf], zurückgeschlagen von der Kraft der Wahrheit:"
+- id: dohle-anapher
+  stelle: Phaedrus 1,3,13–16
+  zeilen:
+    - woerter:
+        - w: "„Contentus"
+        - w: nostrīs
+        - w: sī
+        - w: fuissēs
+        - w: sēdibus
+      deutsch: "„Wenn du mit unseren Wohnsitzen zufrieden gewesen wärst"
+    - woerter:
+        - w: et
+        - w: quod
+        - w: nātūra
+        - w: dederat
+        - w: voluissēs
+        - w: patī,
+      deutsch: "und hättest ertragen wollen, was die Natur dir gegeben hatte,"
+    - woerter:
+        - w: Nec
+          m: anapher
+        - w: illam
+        - w: expertus
+        - w: essēs
+        - w: contumēliam
+      deutsch: "dann hättest du weder jene Schmach erfahren,"
+    - woerter:
+        - w: nec
+          m: anapher
+        - w: hanc
+        - w: repulsam
+        - w: tua
+        - w: sentīret
+        - w: calamitās.“
+      deutsch: "noch müsste dein Unglück diese Zurückweisung spüren.“"

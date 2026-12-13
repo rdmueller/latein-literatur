@@ -1,0 +1,67 @@
+# The Stilmittel-Kartei: one card per mark of the Wirkungs-Lupe, in the order of the pages. A card of a later chapter
+# stays a placeholder until that chapter exists. The id is also the mark in src/data/stellen.yaml.
+- id: lehre
+  name: Lehre (Promythion, Epimythion)
+  merkmal: Der Satz, der sagt, was Menschen aus der Fabel lernen sollen. Steht er vorn, heißt er Promythion, steht er hinten, Epimythion.
+  kapitel: 1
+  zeichen: "▌"
+- id: alliteration
+  name: Alliteration
+  merkmal: Mindestens zwei Inhaltswörter in enger Folge beginnen mit demselben Laut.
+  kapitel: 1
+  zeichen: "≈"
+- id: anapher
+  name: Anapher
+  merkmal: Dasselbe Wort steht am Anfang von zwei oder mehr aufeinanderfolgenden Sätzen, Versen oder Gliedern.
+  kapitel: 1
+  zeichen: "▭"
+- id: antithese
+  name: Antithese
+  merkmal: Gegensätzliche Begriffe werden einander gegenübergestellt.
+  kapitel: 1
+  zeichen: "⇄"
+- id: klimax
+  name: Klimax
+  merkmal: Eine Steigerung über mindestens drei Glieder.
+  kapitel: 1
+  zeichen: "↗"
+- id: metapher
+  name: Metapher
+  merkmal: Ein Ausdruck wird in einen anderen Bereich übertragen, ohne „wie“.
+  kapitel: 1
+  zeichen: "∿"
+- id: hyperbaton
+  name: Hyperbaton (Sperrung)
+  merkmal: Wörter, die nach KNG zusammengehören, stehen durch andere Wörter getrennt.
+  kapitel: 1
+  zeichen: "⌒"
+- id: ellipse
+  name: Ellipse
+  merkmal: Ein leicht ergänzbares Wort fehlt, oft est oder sunt.
+  kapitel: 1
+  zeichen: "[ ]"
+- id: parallelismus
+  name: Parallelismus
+  merkmal: Aufeinanderfolgende Glieder haben dieselbe Reihenfolge der Satzglieder (a b – a b).
+  kapitel: 1
+  zeichen: "∥"
+- id: chiasmus
+  name: Chiasmus
+  merkmal: Aufeinanderfolgende Glieder haben die umgekehrte Reihenfolge der Satzglieder (a b – b a).
+  kapitel: 1
+  zeichen: "✕"
+- id: trikolon
+  name: Trikolon
+  merkmal: Drei gleichartige Glieder folgen aufeinander.
+  kapitel: 1
+  zeichen: "③"
+- id: kapitel-caesar
+  name: Caesar erzählt
+  merkmal: Karten zu Erzähler, Rede und Leserlenkung.
+  kapitel: 2
+  zeichen: "…"
+- id: kapitel-verse
+  name: Verse hören
+  merkmal: Karten zu Länge, Kürze und Versmaß.
+  kapitel: 3
+  zeichen: "…"
