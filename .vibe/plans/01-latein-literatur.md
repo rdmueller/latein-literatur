@@ -45,6 +45,8 @@ eigenes Urteil über die Wirkung mit Textbelegen.
 - Geschichte (guess): zwei erfundene Jugendliche der 8. Klasse, Ella (14) und Jonas (14), bereiten für den Tag der
   offenen Tür ihrer Schule eine kleine Ausstellung „Tiere, die uns etwas sagen“ vor: pro Seite ein Plakat zu einer
   Fabel; kurze Chat-Nachrichten, kein Bild der Figuren.
+- Regel `exercise-needs-the-page` (Hinweis des Creators): keine Aufgabe, auch kein Einstieg, aus Alltagswissen, dem
+  Titel oder über absurde Optionen lösbar; Ablenker sind echte Fehlvorstellungen der Klasse 8.
 - Sprache: nur Deutsch (Reflexionssprache), lateinische Texte mit Makrons; keine Audio-Dateien (keine Stimme für
   Latein), Klang und Betonung nur über Markierungen.
 
