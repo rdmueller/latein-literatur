@@ -68,6 +68,9 @@ eigenes Urteil über die Wirkung mit Textbelegen.
   wenn gekennzeichnet.
 - Pro-/Epimythion jeder Fabel am Text prüfen (1,1 Epimythion, 1,24 Promythion, 4,3 Epimythion).
 - Originalverse immer mit vollständiger eigener Übersetzung und Glossen; Ziel ist Erkennen, nicht Übersetzen.
+- Neue gemeinsame Regeln (Creator, nach erstem Feedback): 97 Fachbegriff in Regeln, Meldungen, Aufgaben zuerst
+  deutsch, Fachbegriff in Klammern („Sperrung (Hyperbaton)“); 98 zeigt das einzige Beispiel einen Sonderfall, kommt ein
+  allgemeines dazu; 99 zwei gültige Konventionen optisch getrennt, die der App zuerst.
 - Suchwörter: „Stilmittel Latein“, „Phaedrus Fabeln“, „Stilmittel erkennen Klasse 8“, „Latein Lektüre Fabel“,
   „Phaedrus Latein“, „Wolf und Lamm Latein“.
 
