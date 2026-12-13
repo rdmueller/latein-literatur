@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fabeln und Stilmittel
 summary: Fabeln des Phaedrus unter der Wirkungs-Lupe – die Lehre finden, zehn Stilmittel erkennen und ihre Wirkung deuten.
-pages: [das-brauchst-du, fabel, gleiche-laute, gegensatz-und-bild, getrennt-und-doch-zusammen, gleich-gebaut]
+pages: [das-brauchst-du, fabel, gleiche-laute, gegensatz-und-bild, getrennt-und-doch-zusammen, gleich-gebaut, wirkung]

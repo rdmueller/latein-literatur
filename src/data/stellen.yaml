@@ -493,3 +493,63 @@
           m: trikolon
           g: "3"
       deutsch: "lassen sie nackt zurück."
+- id: saecke-ganz
+  stelle: Phaedrus 4,10
+  zeilen:
+    - woerter:
+        - w: Pērās
+          m: hyperbaton
+          g: "1"
+        - w: imposuit
+        - w: Iuppiter
+        - w: nōbīs
+        - w: "duās:"
+          m: hyperbaton
+          g: "1"
+      deutsch: "Zwei Säcke hat Jupiter uns auferlegt:"
+    - woerter:
+        - w: Propriīs
+          m: antithese
+          g: "1"
+        - w: replētam
+        - w: vitiīs
+        - w: post
+          m: antithese
+          g: "2"
+        - w: tergum
+          m: antithese
+          g: "2"
+        - w: "dedit,"
+      deutsch: "Den [Sack], gefüllt mit den eigenen Fehlern, hat er uns hinter den Rücken gegeben,"
+    - woerter:
+        - w: aliēnīs
+          m: antithese
+          g: "1"
+        - w: ante
+          m: antithese
+          g: "2"
+        - w: pectus
+          m: antithese
+          g: "2"
+        - w: suspendit
+        - w: gravem.
+      deutsch: "den [Sack], schwer von fremden [Fehlern], hat er uns vor die Brust gehängt."
+    - woerter:
+        - w: Hāc
+        - w: rē
+        - w: vidēre
+        - w: nostra
+        - w: mala
+        - w: nōn
+        - w: possumus;
+      deutsch: "Deshalb können wir unsere eigenen Fehler nicht sehen;"
+      art: lehre
+    - woerter:
+        - w: aliī
+        - w: simul
+        - w: dēlinquunt,
+        - w: cēnsōrēs
+          m: metapher
+        - w: sumus.
+      deutsch: "sobald andere einen Fehler machen, sind wir Sittenrichter."
+      art: lehre

@@ -1,0 +1,216 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was soll das bewirken?
+description: "Die Wirkung von Stilmitteln an einer Textstelle erklären und ein eigenes Urteil über eine Fabel begründen."
+competencies: [stilmittel-deuten]
+scope: |
+  Die Seite übt die dritte Frage der Wirkungs-Lupe: Was soll der Text bei den Lesern bewirken? Text ist die ganze
+  Fabel Die zwei Säcke (Phaedrus 4,10): Jupiter hat uns zwei Säcke auferlegt, den mit den eigenen Fehlern hinter den
+  Rücken, den mit den fremden vor die Brust; darum sehen wir unsere Fehler nicht, über die Fehler anderer urteilen wir
+  wie Sittenrichter (cēnsōrēs). Eine Deutung nennt das Stilmittel mit der Stelle (Zeile und Wörter), sagt, was es an
+  genau dieser Stelle bewirkt, und stützt das mit einem Textbeleg. Die Wirkung ergibt sich aus dem Zusammenhang, nie aus
+  einer festen Regel („Alliteration bewirkt immer …“ ist falsch). In Die zwei Säcke stellen die Gegensätze propriīs –
+  aliēnīs (eigene – fremde) und post tergum – ante pectus (hinter den Rücken – vor die Brust) das Bild klar vor Augen;
+  die Metapher cēnsōrēs zeigt, wie streng wir andere beurteilen. Am Ende steht ein eigenes Urteil: Überzeugt die Fabel
+  heute noch, und warum? Kapitel 2 setzt mit Caesar fort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Das letzte Plakat
+    blocks:
+      - type: text
+        text: |
+          **Ella:** Für das letzte Plakat nehmen wir die Fabel von den zwei Säcken. Meine Deutung: „Phaedrus will, dass
+          wir zuerst auf unsere eigenen Fehler schauen.“
+
+          **Jonas:** Klingt gut. Aber wo steht das im Text?
+
+          Nach dieser Seite kannst du erklären, was ein Stilmittel an einer Stelle bewirken soll, und ein eigenes Urteil
+          über eine Fabel begründen.
+      # reading-text
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: saecke-ganz
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 4,10 (Die zwei Säcke); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 4,10, ganz: *Pērās imposuit Iuppiter nōbīs duās: / Propriīs replētam vitiīs post tergum dedit,
+          / aliēnīs ante pectus suspendit gravem. / Hāc rē vidēre nostra mala nōn possumus; / aliī simul dēlinquunt,
+          cēnsōrēs sumus.* – „Zwei Säcke hat Jupiter uns auferlegt: Den [Sack], gefüllt mit den eigenen Fehlern, hat er
+          uns hinter den Rücken gegeben, den [Sack], schwer von fremden [Fehlern], hat er uns vor die Brust gehängt.
+          Deshalb können wir unsere eigenen Fehler nicht sehen; sobald andere einen Fehler machen, sind wir
+          Sittenrichter.“ Markiert: Sperrung (Hyperbaton) Pērās … duās (1); Gegensatz (Antithese) propriīs – aliēnīs (1)
+          und post tergum – ante pectus (2); bildlicher Ausdruck (Metapher) cēnsōrēs; die Zeilen 4 und 5 als Lehre am
+          Ende.
+      - type: single-choice
+        id: wirkung-einstieg
+        text: Welche Zeile ist der beste Textbeleg für Ellas Deutung?
+        options:
+          - text: "Zeile 1: Pērās imposuit Iuppiter nōbīs duās."
+            correct: false
+            info: Zeile 1 sagt nur, dass es zwei Säcke gibt, nicht, wohin wir schauen sollen.
+          - text: "Zeile 4: Hāc rē vidēre nostra mala nōn possumus."
+            correct: true
+            info: Hier steht, dass wir unsere eigenen Fehler nicht sehen – genau davor warnt Ella.
+          - text: "Zeile 3: aliēnīs ante pectus suspendit gravem."
+            correct: false
+            info: Zeile 3 zeigt die fremden Fehler vor der Brust. Ellas Deutung spricht von den eigenen.
+        explanation: Ein Textbeleg muss die Aussage wirklich stützen.
+  - type: section
+    id: erklaerung
+    title: Stilmittel, Stelle, Wirkung
+    blocks:
+      - type: text
+        text: |
+          Jetzt stellst du die dritte Frage der Lupe: **Was soll der Text bei den Lesern bewirken?** Eine Deutung hat
+          drei Teile:
+
+          1. **Stilmittel und Stelle:** Welches Stilmittel, in welcher Zeile, mit welchen Wörtern?
+          2. **Wirkung an dieser Stelle:** Was soll es hier bei den Lesern auslösen?
+          3. **Beleg:** Wie stützt der Text das?
+
+          Was ein Stilmittel bewirkt, ergibt sich aus der Stelle, nicht aus einer festen Regel.
+      - type: example
+        title: Zwei Deutungen zum Gegensatz in Zeile 2 und 3
+        blocks:
+          - type: text
+            text: |
+              **Deutung A:** „Die Antithese macht den Text spannend.“
+
+              **Deutung B:** „In Zeile 2 und 3 stellt Phaedrus *propriīs* und *aliēnīs* (eigene – fremde) und *post
+              tergum* und *ante pectus* (hinter dem Rücken – vor der Brust) gegeneinander. So sehen die Leser das Bild
+              sofort vor sich: Die eigenen Fehler hängen hinten, wo wir nicht hinschauen, die fremden vorn. Darum können
+              wir unsere eigenen Fehler nicht sehen (Zeile 4).“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Deutung A passt auf jeden Text und nennt keine Stelle. Deutung B nennt Stilmittel, Zeile und Wörter,
+              sagt, was es **hier** bewirkt, und belegt es mit Zeile 4. So sieht eine gute Deutung aus.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: pēra, forms: [pērae], gender: f, source: der Sack (zum Umhängen) }
+          - { target: "impōnere, impōnō, imposuī", source: auferlegen }
+          - { target: proprius, source: eigen }
+          - { target: aliēnus, source: fremd }
+          - { target: vitium, forms: [vitiī], gender: n, source: der Fehler }
+          - { target: "post tergum", source: hinter den Rücken }
+          - { target: "ante pectus", source: vor die Brust }
+          - { target: "suspendere, suspendō", source: aufhängen }
+          - { target: "hāc rē", source: deshalb }
+          - { target: "dēlinquere, dēlinquō", source: einen Fehler machen }
+          - { target: cēnsor, forms: [cēnsōris], gender: m, source: der Sittenrichter }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: true-false
+        id: wirkung-feste-regel
+        text: Ein gleicher Anlaut (Alliteration) bewirkt immer, dass ein Text eindringlich klingt.
+        answer: false
+        hint: Hängt die Wirkung vom Stilmittel allein ab oder auch von der Stelle?
+        explanation: Was ein Stilmittel bewirkt, ergibt sich aus der Stelle. Eine feste Regel gibt es nicht.
+      - type: multiple-choice
+        id: wirkung-belege
+        text: "Deutung: „Wir sehen die Fehler anderer leichter als unsere eigenen.“ Welche Stellen aus Die zwei Säcke stützen sie? Wähle alle passenden."
+        options:
+          - text: "Zeile 1: Pērās imposuit Iuppiter nōbīs duās."
+            correct: false
+            info: Zeile 1 sagt nur, dass es zwei Säcke gibt.
+          - text: "Zeile 2 und 3: eigene Fehler post tergum, fremde ante pectus"
+            correct: true
+            info: Was hinten hängt, sehen wir nicht; was vorn hängt, haben wir immer vor Augen.
+          - text: "Zeile 4: Hāc rē vidēre nostra mala nōn possumus."
+            correct: true
+            info: Hier steht ausdrücklich, dass wir unsere Fehler nicht sehen.
+        explanation: Zeile 2 bis 4 zeigen, wo die Säcke hängen und was daraus folgt.
+      - type: matching
+        id: wirkung-zuordnen
+        text: Ordne jeder Stelle die Wirkung zu, die sie in Die zwei Säcke hat.
+        pairs:
+          - left: "cēnsōrēs sumus (bildlicher Ausdruck, Zeile 5)"
+            right: Wir erscheinen als strenge Richter über die Fehler anderer.
+          - left: "propriīs – aliēnīs (Gegensatz, Zeile 2 und 3)"
+            right: Eigene und fremde Fehler stehen deutlich gegeneinander.
+          - left: "post tergum – ante pectus (Gegensatz, Zeile 2 und 3)"
+            right: Man sieht vor sich, warum wir nur die vorderen Fehler bemerken.
+        explanation: Jede Wirkung hängt an dem, was die Wörter an dieser Stelle sagen.
+      - type: single-choice
+        id: wirkung-hund
+        text: "Phaedrus 1,4,1: Āmittit meritō proprium / quī aliēnum appetit (Überkreuzstellung). Welche Deutung passt zu dieser Stelle?"
+        options:
+          - text: Die Überkreuzstellung macht jeden Satz schöner.
+            correct: false
+            info: Das passt auf jeden Text und nennt nichts von dieser Stelle.
+          - text: Die Überkreuzstellung zeigt, dass der Hund gut schwimmen kann.
+            correct: false
+            info: Vom Schwimmen sagt die Lehre nichts.
+          - text: proprium und aliēnum stehen in der Mitte nebeneinander; so springt ins Auge, dass Eigenes gegen Fremdes getauscht wird.
+            correct: true
+            info: Die Deutung nennt die Wörter und sagt, was die Stellung hier zeigt.
+        explanation: Eine passende Deutung nennt Wörter der Stelle und ihre Wirkung genau hier.
+      - type: open-task
+        id: wirkung-urteil
+        task: "Wähle ein Stilmittel aus Die zwei Säcke. Schreib zwei bis vier Sätze: Wo steht es (Zeile, Wörter)? Was soll es an dieser Stelle bewirken? Überzeugt dich die Fabel heute noch – warum oder warum nicht?"
+        points:
+          - text: Ich habe das Stilmittel richtig benannt und Zeile und Wörter angegeben.
+            source: /fabeln/wirkung/#erklaerung
+          - text: Ich habe gesagt, was es an dieser Stelle bewirkt, nicht eine allgemeine Regel.
+            source: /fabeln/wirkung/#erklaerung
+          - text: Ich habe ein eigenes Urteil mit einem Grund von heute geschrieben.
+            source: /fabeln/wirkung/#einstieg
+          - text: Ich habe ganze Sätze geschrieben.
+            kind: form
+        solution: |
+          In Zeile 5 nennt Phaedrus uns *cēnsōrēs*, Sittenrichter – ein bildlicher Ausdruck (Metapher). An dieser Stelle
+          zeigt er, wie streng wir über andere urteilen, obwohl wir unsere eigenen Fehler nicht sehen. Mich überzeugt die
+          Fabel heute noch: In Gruppenchats wird oft über Fehler anderer gelästert, die eigenen bemerkt man kaum.
+  - type: section
+    id: kartei
+    title: Deine Kartei und ein Rückblick
+    blocks:
+      - type: vue-component
+        component: Kartei
+        props:
+          karten: { data: kartei }
+          neu: []
+          bisher:
+            [
+              lehre,
+              alliteration,
+              anapher,
+              antithese,
+              klimax,
+              metapher,
+              hyperbaton,
+              ellipse,
+              parallelismus,
+              chiasmus,
+              trikolon,
+            ]
+          stand: "{gesammelt} Karten gesammelt – Kapitel 1 ist voll."
+          labelNeu: neu
+          labelGesammelt: gesammelt
+          labelLeer: noch leer
+        nojs: |
+          Deine Stilmittel-Kartei für Kapitel 1 ist voll, alle elf Karten gesammelt: Lehre vorn oder hinten
+          (Promythion, Epimythion), Gleicher Anlaut (Alliteration), Gleicher Anfang (Anapher), Gegensatz (Antithese),
+          Steigerung (Klimax), Bildlicher Ausdruck (Metapher), Sperrung (Hyperbaton), Auslassung (Ellipse), Gleichlauf
+          (Parallelismus), Überkreuzstellung (Chiasmus), Dreierfigur (Trikolon).
+      - type: text
+        text: |
+          Du kannst jetzt eine Fabel mit allen drei Fragen der Lupe lesen: Was sagt sie (die Lehre)? Wie ist sie gemacht
+          (die Stilmittel deiner Kartei)? Was soll sie bewirken (die Deutung mit Beleg)?
+
+          **Ella:** Die Plakate hängen! Neben jedem steht jetzt nicht nur „Alliteration“, sondern warum.
+
+          **Jonas:** Im nächsten Kapitel erzählt einer von sich selbst: Caesar. Mal sehen, was die Lupe da findet.
