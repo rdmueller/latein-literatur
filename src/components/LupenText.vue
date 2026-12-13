@@ -15,13 +15,15 @@ const props = defineProps<{
     zeilen: { woerter: { w: string; m?: string; g?: string }[]; deutsch: string; art?: string }[];
   }[];
   /** The cards of the Stilmittel-Kartei, for the names in the legend: { data: kartei }. */
-  karten: { id: string; name: string; zeichen: string }[];
+  karten: { id: string; name: string; zeichen: string; aussehen: string }[];
   /** The caption below the passage: where it is from and who translated it. */
   unterschrift: string;
   /** The title of the legend. */
   legende: string;
 }>();
 
+// marks that carry a group sign (a number or a letter) beside the word
+const MIT_ZEICHEN: string[] = ["klimax", "hyperbaton", "parallelismus", "chiasmus", "trikolon"];
 const text = computed(() => findeStelle(props.stellen, props.stelle));
 const eintraege = computed(() => legendeVon(text.value, props.karten));
 </script>
@@ -66,9 +68,14 @@ const eintraege = computed(() => legendeVon(text.value, props.karten));
               class="lupen-muster"
               :class="eintrag.marke === 'lehre' ? 'lupen-muster-lehre' : `lupen-wort lupen-marke-${eintrag.marke}`"
               aria-hidden="true"
-              >{{ eintrag.zeichen }}</span
+              ><template v-if="eintrag.marke === 'alliteration'"><b>A</b>bc</template
+              ><template v-else-if="eintrag.marke !== 'lehre'">Abc</template
+              ><sup v-if="MIT_ZEICHEN.includes(eintrag.marke)">1</sup></span
             >
-            {{ eintrag.name }}
+            <span
+              ><b>{{ eintrag.name }}</b
+              >: {{ eintrag.aussehen }}</span
+            >
           </li>
         </ul>
       </div>

@@ -4,7 +4,7 @@
 // words tapped with answer, and the explainer draws "Prüfen", checks, gives the feedback and the solution. Its logic
 // is in Markieren.ts.
 import { computed, ref } from "vue";
-import { generate } from "./Markieren.ts";
+import { generate, ohneSatzzeichen } from "./Markieren.ts";
 
 const props = defineProps<{
   /** The tasks, in turn by task number. */
@@ -23,10 +23,10 @@ const props = defineProps<{
   zuViel: string;
   /** The message when nothing is marked. */
   nichts: string;
-  /** What a screen reader hears after a tap, with {wort} and {n} (the words marked). */
-  angesagt: string;
-  /** The same after a word is taken back. */
-  zurueck: string;
+  /** The line below the words after a tap, with {woerter} for the words marked. */
+  auswahl: string;
+  /** The same line when no word is marked. */
+  keine: string;
   /** The task number, which the explainer gives. */
   seed: number;
   /** Whether the explainer checked the answer shown now. */
@@ -38,15 +38,11 @@ const aufgabe = computed(() => generate(props.seed, props));
 const gewaehlt = ref<boolean[]>(aufgabe.value.woerter.map(() => false));
 const ansage = ref("");
 
-function fuelle(text: string, wort: string, n: number): string {
-  return text.replace(/\{wort\}/g, wort).replace(/\{n\}/g, String(n));
-}
-
 function tippe(index: number): void {
   gewaehlt.value[index] = !gewaehlt.value[index];
   const auswahl = gewaehlt.value.flatMap((an, i) => (an ? [i] : []));
-  const wort = aufgabe.value.woerter[index] ?? "";
-  ansage.value = fuelle(gewaehlt.value[index] ? props.angesagt : props.zurueck, wort, auswahl.length);
+  const woerter = auswahl.map((i) => ohneSatzzeichen(aufgabe.value.woerter[i] ?? "")).join(" · ");
+  ansage.value = auswahl.length === 0 ? props.keine : props.auswahl.replace(/\{woerter\}/g, woerter);
   emit("answer", auswahl.length === 0 ? undefined : auswahl);
 }
 </script>

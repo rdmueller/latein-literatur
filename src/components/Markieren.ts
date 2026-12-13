@@ -85,10 +85,15 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
   return [erster ? sortiert(erster) : undefined];
 }
 
-/** The app's message for a wrong answer: that of its typical mistake, else missing or too many words. */
+/**
+ * The app's message for a wrong answer: that of its typical mistake (the same words, or all of its words among
+ * others), else missing or too many words.
+ */
 export function reason(task: Task, answer: Answer | undefined, props: Props, _lang?: string): string | undefined {
   if (answer === undefined || answer.length === 0) return props.nichts;
-  const typisch = task.fehler?.find((f) => gleich(f.woerter, answer));
+  const typisch =
+    task.fehler?.find((f) => gleich(f.woerter, answer)) ??
+    task.fehler?.find((f) => f.woerter.every((i) => answer.includes(i)));
   if (typisch) return typisch.meldung;
   const loesung = new Set(task.loesung);
   const fremd = answer.some((i) => !loesung.has(i));
@@ -97,11 +102,14 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   return undefined;
 }
 
-/** The words of a passage, those of `answer` in bold. */
+/** A word without the punctuation printed after it. */
+export const ohneSatzzeichen = (wort: string) => wort.replace(/[.,;:!?“”„"]+$/u, "").replace(/^[„"]+/u, "");
+
+/** The words of `answer`, without punctuation, joined by " · ". */
 export function show(answer: Answer, task: Task, _props?: Props, _lang?: string): string {
   const gewaehlt = new Set(answer);
-  const woerter = task.woerter.filter((_, i) => gewaehlt.has(i));
-  return woerter.length === 0 ? "kein Wort" : woerter.join(", ");
+  const woerter = task.woerter.filter((_, i) => gewaehlt.has(i)).map(ohneSatzzeichen);
+  return woerter.length === 0 ? "kein Wort" : woerter.join(" · ");
 }
 
 /** The task as a learner sees it, and its solution. */

@@ -48,6 +48,8 @@ test("each wrong answer gets the message that fits it, never the solution", () =
   expect(reason(task, [4, 3, 2], props)).toBe("vīribus beginnt mit einem anderen Laut.");
   expect(reason(task, [2], props)).toBe("Es fehlt ein Wort.");
   expect(reason(task, [0, 2], props)).toBe("Ein Wort gehört nicht dazu.");
+  // a typical mistake among other words still gets its own message
+  expect(reason(task, [1, 2, 3, 4], props)).toBe("vīribus beginnt mit einem anderen Laut.");
   expect(reason(task, [], props)).toBe("Tippe zuerst Wörter an.");
   expect(reason(task, undefined, props)).toBe("Tippe zuerst Wörter an.");
 });
@@ -55,7 +57,9 @@ test("each wrong answer gets the message that fits it, never the solution", () =
 test("describe and show give the task and its words", () => {
   const task = generate(2, props);
   expect(describe(task, props, "de").solution).toBe("**Tū** fōrmam nē corrumpās **tū** faciem");
-  expect(show([0, 4], task)).toBe("Tū, tū");
+  expect(show([0, 4], task)).toBe("Tū · tū");
   expect(show([], task)).toBe("kein Wort");
+  expect(show([2, 3], generate(1, props))).toBe("summīs · saliēns");
+  expect(show([4], generate(1, props))).toBe("vīribus");
   expect(mistakes(task)).toEqual([undefined]);
 });

@@ -62,6 +62,17 @@ Die Übungs-ids jeder Seite stehen in ihrer Datei; sie beginnen mit dem Kürzel 
 ## Terminology
 
 - Anrede: „du“.
+- **Fachbegriffe zuerst deutsch** (Regel 97): in Regeln, Meldungen, Aufgaben und Kartennamen steht der deutsche
+  Name zuerst, der Fachbegriff in Klammern: Gleicher Anlaut (Alliteration), Gleicher Anfang (Anapher), Gegensatz
+  (Antithese), Steigerung (Klimax), Bildlicher Ausdruck (Metapher), Sperrung (Hyperbaton), Auslassung (Ellipse),
+  Gleichlauf (Parallelismus), Überkreuzstellung (Chiasmus), Dreierfigur (Trikolon), Lehre vorn oder hinten
+  (Promythion, Epimythion). Die Namen stehen in `src/data/kartei.yaml`.
+- Erklärt auf Seite `gleiche-laute` und danach vorausgesetzt: Stilmittel (eine besondere Art, Wörter zu wählen oder
+  anzuordnen, damit ein Text wirkt), Anlaut (erster Laut), Inhaltswort (Substantiv, Verb, Adjektiv, Adverb; kleine
+  Wörter: Präpositionen, Bindewörter, *nōn*), Glied (gleich gebauter Satz oder Satzteil).
+- Ein Beispiel darf eine Regel nicht vereinfacht zeigen (Regel 98): zeigt das erste Beispiel einen Sonderfall (z. B.
+  paariges *nec … nec*), kommt ein allgemeines dazu (*tū … tū*). Zwei gültige Konventionen stehen getrennt, die der
+  App zuerst (Regel 99).
 - Begriffe (überall gleich): Wirkungs-Lupe, die drei Lupen-Fragen, Stilmittel-Kartei, Karteikarte, Textbeleg (wie
   #537), Lehre, Promythion (Lehre vor der Geschichte), Epimythion (Lehre nach der Geschichte), Glied (ein Satz oder
   Satzteil, der mit anderen gleich gebaut ist), KNG (Kasus, Numerus, Genus).
@@ -94,7 +105,11 @@ summus, saliō, lāniger, contrā, timeō, alius, fūstis, congerō, onerō, sax
 malus (schlecht; *mālus* = Apfelbaum), faciēs, iste, mōs, vincō, bonus, quīdam, affirmō, mortuus, cōnspectus,
 prōdeō, sine, mora, teneō, ōs (ōris, Mund), dīmittō, cibus, petō, possum, adeō, attingō, canis, currō, bibō, Nīlus,
 flūmen, penna, pāvō, dēcidō, tollō (sustulī), calvus, mordeō (momordī), musca, clārus, collum, iactō,
-tintinnābulum, pretium, prex (precis), addūcō, agnus, respondeō, equidem, nāscor (nātus).
+tintinnābulum, pretium, prex (precis), addūcō, agnus, respondeō, equidem, nāscor (nātus), persōna, tragicus, fors
+(forte), videō (vīdī), rīvus, īdem, lupus, veniō (vēnī), contentus, noster, sī, sēdēs, nātūra, dō (dedī), volō,
+patior, agrestis, nūdō, caput, misereor (miseritus), pānis, mittō (mīsī), rāna, palūs (palūdis), pugna, taurus,
+intueor, Mercurius, mandātum, fūrtim, igitur, Iuppiter (Iovis), onus, dīves, celsus, cervīx, ēmineō, zōna,
+pretiōsus, colligō, hic (Pl. hī), rēs.
 
 ## Exercise patterns
 
@@ -103,8 +118,9 @@ tintinnābulum, pretium, prex (precis), addūcō, agnus, respondeō, equidem, n�
 | Stilmittel finden | `vue-component` `Markieren` (Wörter antippen; geprüft wird die genaue Wortmenge; Rückmeldung je typischem Fehler) | Stelle, Stilmittel | `fabeln/gleiche-laute`, `alliteration-markieren` |
 | Stilmittel erkennen | `single-choice` / `multiple-choice`: Welche Stelle hat …? Ablenker = echte Fehlvorstellungen (gleicher Buchstabe, aber nicht in enger Folge; Wort wiederholt, aber nicht am Anfang) | Stellen | `alliteration-erkennen`, `anapher-erkennen` |
 | Fehlvorstellung prüfen | `true-false` mit `hint` | Aussage | `alliteration-abstand` |
-| Lücke im Muster | `language-task` `mode: gap` (`accents: ok`, im Aufgabentext gesagt; `mistakes` ohne Makron) oder `mode: choice` (KNG) | Stelle | `anapher-ergaenzen` |
-| Benennen aus der Datei | `generated` aus `src/data/belege.yaml` (`pick: 1`, `where` auf `seite` und `rolle`) | Beleg | `belege-benennen` |
+| Lücke im Muster | `language-task` `mode: gap` (`accents: ok`, im Aufgabentext gesagt; `mistakes` ohne Makron) oder `mode: choice` (KNG); die Übersetzung darf das Lückenwort nicht verraten | Stelle | Seite `getrennt-und-doch-zusammen` |
+| Benennen aus der Datei | `generated` aus `src/data/belege.yaml` (`pick: 1`, `where` auf `seite`; `compare: { choice: b.optionen }`; zwei `mistakes` aus `falsch`/`falschGrund` und `falsch2`/`falschGrund2`; Ablenker sind Fehlvorstellungen: gleiche Endung, Buchstabe mitten im Wort, Buchstabe gegen Laut) | Beleg | `alliteration-paar` |
+| Wo endet das Muster? | `language-task` `mode: gap`: das Wort schreiben, mit dem das Muster aufhört (prüft Verstehen statt Abschreiben) | Stelle | `anapher-ende` |
 | Belege wählen / Musterantwort | `multiple-choice` „Welche Stellen stützen …?“, `open-task` mit Selbstprüfpunkten | Deutung | Seite `wirkung` |
 
 - Kein Markdown in Übungsfeldern. Beispiele aus Erklärung, Merke oder Kartei nie in einer Übung derselben Seite.
@@ -122,11 +138,17 @@ tintinnābulum, pretium, prex (precis), addūcō, agnus, respondeō, equidem, n�
     `antithese` (violett, doppelte Linie, ⇄), `klimax` (grün, ↗ + Stufenzahl), `metapher` (petrol, Wellenlinie),
     `hyperbaton` (braun, Bogen + gleiche Zahl), `ellipse` (grau, ergänztes Wort in [ ] gestrichelt),
     `parallelismus` / `chiasmus` (Glied-Buchstaben a, b hochgestellt), `trikolon` (①②③), `lehre` (Balken links).
-    Farbe und Linie/Form immer zusammen; die Legende unter dem Text nennt jede gezeigte Marke mit dem Namen aus
-    `kartei.yaml`.
+    Farbe und Linie/Form immer zusammen; die Legende unter dem Text zeigt ein Musterwort („Abc“) in der Marke, den
+    Namen und `aussehen` aus `kartei.yaml`.
   - Ohne JavaScript: `nojs` gibt den Text mit den Marken in Worten.
-- `Kartei` zeigt alle Karten aus `src/data/kartei.yaml` (`id`, `name`, `merkmal`, `kapitel`, `zeichen`); Props
-  `neu` und `bisher` (ids) sagen, welche auf dieser Seite dazukommen und welche schon gesammelt sind.
+- `Kartei` zeigt alle Karten aus `src/data/kartei.yaml` (`id`, `name`, `merkmal`, `kapitel`, `zeichen`, `aussehen`);
+  Props `neu` und `bisher` (ids) sagen, welche auf dieser Seite dazukommen und welche schon gesammelt sind. Ein Satz
+  davor erklärt die Zeichen (★ neu, ✓ gesammelt, gestrichelt kommt noch). Keine Platzhalter-Karten für spätere
+  Kapitel: Kapitel 2–3 hängen ihre Karten an.
+- `Markieren`: Props `aufgaben` (je `aufgabe`, `stelle`, `woerter`, `deutsch`, `loesung`, `fehler`, `weitere`),
+  `zuWenig`, `zuViel`, `nichts`, `auswahl` („Gewählt: {woerter}“), `keine`. Ein typischer Fehler greift auch, wenn
+  seine Wörter unter anderen gewählt sind. Mindestens drei Aufgaben je Block. `weitere` nennt kein Stilmittel einer
+  späteren Seite beim Namen, nur die Seite.
 - Tabellen bei 360 px höchstens zwei Spalten. Unten ≥ 50 px frei.
 
 ## Sources
@@ -139,6 +161,8 @@ tintinnābulum, pretium, prex (precis), addūcō, agnus, respondeō, equidem, n�
   - 1,5,7: Löwenrede unterscheidet sich (*nominor quoniam leo* / *nomine hoc quia rex cluo*) – nicht verwendet.
   - 4,3,2: *appetēbat* (Wikisource) statt *adpetēbat*.
   - 1,3,5: *Pennās* (Wikisource) statt *pinnās*.
+  - 1,30,1: *Rāna in palūde* (Wikisource) statt *Rana e palude*.
+  - 1,4,7: gekürzt ohne *adeō*, als „gekürzt“ gekennzeichnet.
   Zeilenzählung nach Wikisource.
 - Phaedrus' Angaben: Prolog Buch 1 (*versibus senariis*, Aesop als Quelle), Titel *Phaedri Augusti liberti*.
 - Wikipedia (de): Fabel (Aufbau: Promythion/Epimythion), Phaedrus, Alliteration, Anapher, Hyperbaton, Chiasmus,
@@ -160,4 +184,9 @@ tintinnābulum, pretium, prex (precis), addūcō, agnus, respondeō, equidem, n�
 
 ## Rules learned from mistakes
 
-None yet.
+- Kein „falsches“ Beispiel, das nach der eigenen Definition auch richtig sein kann (*quem … quem* in 1,4: Glieder
+  beginnen mit *quem*) – aus der Fachprüfung der Musterseite.
+- Begründung muss stimmen, nicht nur das Ergebnis: *ad* zählt als kleines Wort gar nicht mit (nicht „zu weit weg“).
+- Lückenaufgaben: Übersetzung und Wortblock dürfen das Lückenwort nicht verraten (*aliī … aliī* war abschreibbar).
+- Ablenker der generierten Aufgabe sind Fehlvorstellungen, nicht einfach andere Wortpaare.
+- Seitenverweise nur auf Seiten, die es gibt; Kartei ohne Platzhalter späterer Kapitel (Lernenden-Prüfung).

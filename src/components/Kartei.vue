@@ -27,7 +27,7 @@ const zahl = computed(() => zaehle(karten.value));
 </script>
 
 <template>
-  <div class="kartei">
+  <div class="kartei" lang="de">
     <p class="kartei-stand">{{ fuelle(stand, zahl) }}</p>
     <ul class="kartei-karten">
       <li v-for="karte in karten" :key="karte.id" class="kartei-karte" :class="`kartei-${karte.zustand}`">
@@ -43,7 +43,7 @@ const zahl = computed(() => zaehle(karten.value));
           <span class="kartei-name"
             ><span aria-hidden="true">{{ karte.zeichen }}</span> {{ karte.name }}</span
           >
-          <span v-if="karte.zustand === 'neu'" class="kartei-merkmal">{{ karte.merkmal }}</span>
+          <span class="kartei-merkmal">{{ karte.merkmal }}</span>
         </template>
       </li>
     </ul>
@@ -62,7 +62,7 @@ const zahl = computed(() => zaehle(karten.value));
 
 .kartei-karten {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
   gap: 0.5rem;
   margin: 0;
   padding: 0;
@@ -100,9 +100,13 @@ const zahl = computed(() => zaehle(karten.value));
 
 .kartei-name {
   font-weight: bold;
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 
 .kartei-merkmal {
   font-size: 0.9rem;
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 </style>

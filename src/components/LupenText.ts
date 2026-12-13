@@ -47,6 +47,7 @@ export interface Karte {
   id: string;
   name: string;
   zeichen: string;
+  aussehen: string;
 }
 
 /** A line of the legend: the mark, its name from the Kartei and its sign. */
@@ -54,6 +55,7 @@ export interface LegendenEintrag {
   marke: Marke;
   name: string;
   zeichen: string;
+  aussehen: string;
 }
 
 const istMarke = (wert: string): wert is Marke => (MARKEN as readonly string[]).includes(wert);
@@ -85,7 +87,7 @@ export function legende(stelle: Stelle, karten: readonly Karte[]): LegendenEintr
   return markenIn(stelle).map((marke) => {
     const karte = karten.find((k) => k.id === marke);
     if (!karte) throw new Error(`LupenText: keine Karteikarte für die Marke "${marke}" in src/data/kartei.yaml`);
-    return { marke, name: karte.name, zeichen: karte.zeichen };
+    return { marke, name: karte.name, zeichen: karte.zeichen, aussehen: karte.aussehen };
   });
 }
 

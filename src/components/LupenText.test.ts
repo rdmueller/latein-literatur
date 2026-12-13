@@ -2,9 +2,9 @@ import { expect, test } from "vite-plus/test";
 import { anlaut, findeStelle, legende, markenIn, vorlesen, type Karte, type Stelle } from "./LupenText.ts";
 
 const karten: Karte[] = [
-  { id: "alliteration", name: "Alliteration", zeichen: "≈" },
-  { id: "hyperbaton", name: "Hyperbaton", zeichen: "⌒" },
-  { id: "lehre", name: "Lehre", zeichen: "▌" },
+  { id: "alliteration", name: "Alliteration", zeichen: "≈", aussehen: "blau" },
+  { id: "hyperbaton", name: "Hyperbaton", zeichen: "⌒", aussehen: "braun" },
+  { id: "lehre", name: "Lehre", zeichen: "▌", aussehen: "Balken" },
 ];
 
 const stelle: Stelle = {

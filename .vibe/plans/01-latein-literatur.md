@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: latein-literatur, first version
@@ -347,7 +347,7 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
 - [x] Übungsbaustein Markieren mit Logik-Modul und Tests bauen (Wörter antippen, Wortmenge prüfen, Rückmeldungen nach typischem Fehler)
 - [x] Musterseite fabeln/gleiche-laute (Alliteration, Anapher) komplett bauen, mit belege.yaml; zeigt LupenText, Markieren, Kartei
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.

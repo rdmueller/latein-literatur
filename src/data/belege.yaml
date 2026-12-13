@@ -8,36 +8,44 @@
   stilmittel: alliteration
   seite: gleiche-laute
   richtig: Male – mulcātus
-  falsch: Male – grāculus
-  falschGrund: "male und grāculus beginnen mit verschiedenen Lauten: m und g."
-  optionen: [Male – grāculus, mulcātus – grāculus, Male – mulcātus]
+  falsch: mulcātus – grāculus
+  falschGrund: "mulcātus und grāculus enden beide auf -us, aber der gleiche Anlaut zählt, nicht die gleiche Endung."
+  falsch2: Male – grāculus
+  falschGrund2: "male beginnt mit m, grāculus mit g."
+  optionen: [mulcātus – grāculus, Male – mulcātus, Male – grāculus]
 - id: frosch-merkur
   stelle: Phaedrus 1,2,27
   latein: Fūrtim igitur dant Mercuriō mandāta ad Iovem
-  deutsch: Heimlich geben sie also Merkur Aufträge an Jupiter mit.
+  deutsch: Heimlich geben sie also Merkur Aufträge an Jupiter mit
   stilmittel: alliteration
   seite: gleiche-laute
   richtig: Mercuriō – mandāta
-  falsch: Fūrtim – igitur
-  falschGrund: "fūrtim beginnt mit f, igitur mit i."
-  optionen: [Fūrtim – igitur, Mercuriō – mandāta, dant – Iovem]
-- id: hunde-nil
-  stelle: Phaedrus 1,25,3
-  latein: Canēs currentēs bibere in Nīlō flūmine
-  deutsch: dass Hunde im Laufen aus dem Fluss Nil trinken
+  falsch: igitur – Iovem
+  falschGrund: "igitur beginnt mit dem Vokal i, Iovem mit einem j-Laut. Außerdem stehen Inhaltswörter dazwischen."
+  falsch2: Fūrtim – dant
+  falschGrund2: "fūrtim beginnt mit f, dant mit d."
+  optionen: [igitur – Iovem, Fūrtim – dant, Mercuriō – mandāta]
+- id: frosch-schlacht
+  stelle: Phaedrus 1,30,1
+  latein: Rāna in palūde pugnam taurōrum intuēns
+  deutsch: Ein Frosch, der im Sumpf einen Kampf von Stieren beobachtete
   stilmittel: alliteration
   seite: gleiche-laute
-  richtig: Canēs – currentēs
-  falsch: Nīlō – flūmine
-  falschGrund: "Nīlō beginnt mit n, flūmine mit f."
-  optionen: [Nīlō – flūmine, bibere – flūmine, Canēs – currentēs]
+  richtig: palūde – pugnam
+  falsch: taurōrum – intuēns
+  falschGrund: "In intuēns steckt ein t, aber nicht am Anfang. Es zählt der erste Laut."
+  falsch2: Rāna – taurōrum
+  falschGrund2: "In taurōrum steckt ein r, aber nicht am Anfang. Es zählt der erste Laut."
+  optionen: [palūde – pugnam, taurōrum – intuēns, Rāna – taurōrum]
 - id: maultier-nacken
   stelle: Phaedrus 2,7,4
   latein: Ille onere dīves celsā cervīce ēminēns
-  deutsch: Jener, reich an Last, ragte mit hoch erhobenem Nacken hervor.
+  deutsch: Jener, reich an Last, ragte mit hoch erhobenem Nacken hervor
   stilmittel: alliteration
   seite: gleiche-laute
   richtig: celsā – cervīce
-  falsch: onere – ēminēns
-  falschGrund: "onere beginnt mit o, ēminēns mit e."
-  optionen: [celsā – cervīce, onere – ēminēns, dīves – cervīce]
+  falsch: dīves – cervīce
+  falschGrund: "In dīves und cervīce steckt ein v, aber nicht am Anfang. Es zählt der erste Laut."
+  falsch2: onere – ēminēns
+  falschGrund2: "onere beginnt mit o, ēminēns mit e."
+  optionen: [onere – ēminēns, celsā – cervīce, dīves – cervīce]
