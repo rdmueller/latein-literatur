@@ -37,15 +37,15 @@
   falsch2: Rāna – taurōrum
   falschGrund2: "In taurōrum steckt ein r, aber nicht am Anfang. Es zählt der erste Laut."
   optionen: [palūde – pugnam, taurōrum – intuēns, Rāna – taurōrum]
-- id: maultier-nacken
-  stelle: Phaedrus 2,7,4
-  latein: Ille onere dīves celsā cervīce ēminēns
-  deutsch: Jener, reich an Last, ragte mit hoch erhobenem Nacken hervor
+- id: maultier-glocke
+  stelle: Phaedrus 2,7,5
+  latein: Clārumque collō iactāns tintinnābulum
+  deutsch: und es schwenkte am Hals eine hell klingende Glocke
   stilmittel: alliteration
   seite: gleiche-laute
-  richtig: celsā – cervīce
-  falsch: dīves – cervīce
-  falschGrund: "In dīves und cervīce steckt ein v, aber nicht am Anfang. Es zählt der erste Laut."
-  falsch2: onere – ēminēns
-  falschGrund2: "onere beginnt mit o, ēminēns mit e."
-  optionen: [onere – ēminēns, celsā – cervīce, dīves – cervīce]
+  richtig: Clārumque – collō
+  falsch: iactāns – tintinnābulum
+  falschGrund: "In iactāns steckt ein t, aber nicht am Anfang. Es zählt der erste Laut."
+  falsch2: collō – iactāns
+  falschGrund2: "collō beginnt mit k, iactāns mit einem j-Laut."
+  optionen: [iactāns – tintinnābulum, collō – iactāns, Clārumque – collō]

@@ -80,7 +80,12 @@ Die Übungs-ids jeder Seite stehen in ihrer Datei; sie beginnen mit dem Kürzel 
   Werkzeugkasten, Gliederungsband). Hier nur verlinken, nicht neu erklären.
 - **Definitionen (so und nicht anders):**
   - Alliteration: gleicher Anlaut von mindestens zwei Inhaltswörtern in enger Folge; kleine Wörter (*in*, *et*,
-    *nōn* …) dürfen dazwischen stehen. Es zählt der Laut nach der Schulaussprache (c = k, v = w, qu = kw).
+    *nōn* …) dürfen dazwischen stehen. Es zählt der Laut in der Aussprache dieser Apps (c = k, v = w, qu = kw).
+    Nie „Schulaussprache“ dazu sagen (in #528 heißt so die Aussprache mit c vor e/i wie z); Text: „die Aussprache,
+    die du in diesen Apps lernst (c = k, v = w, qu = kw)“, Link
+    https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/aussprache/. Keine Alliteration, die an c vor e,
+    i, ae, oe hängt (dort klingt c in der anderen Aussprache wie z); als Ablenker nur mit Meldung, die beide
+    Aussprachen nennt.
   - Anapher: dasselbe Wort am Anfang aufeinanderfolgender Sätze, Verse oder Glieder.
   - Antithese: Gegenüberstellung gegensätzlicher Begriffe.
   - Klimax: Steigerung über mindestens drei Glieder.
@@ -117,7 +122,7 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
 |---|---|---|---|
 | Stilmittel finden | `vue-component` `Markieren` (Wörter antippen; geprüft wird die genaue Wortmenge; Rückmeldung je typischem Fehler) | Stelle, Stilmittel | `fabeln/gleiche-laute`, `alliteration-markieren` |
 | Stilmittel erkennen | `single-choice` / `multiple-choice`: Welche Stelle hat …? Ablenker = echte Fehlvorstellungen (gleicher Buchstabe, aber nicht in enger Folge; Wort wiederholt, aber nicht am Anfang) | Stellen | `alliteration-erkennen`, `anapher-erkennen` |
-| Fehlvorstellung prüfen | `true-false` mit `hint` | Aussage | `alliteration-abstand` |
+| Fehlvorstellung prüfen | `true-false` mit `hint`; nur klare Fälle, nie eine strittige Grenze (z. B. Abstand) | Aussage | `alliteration-endung` |
 | Lücke im Muster | `language-task` `mode: gap` (`accents: ok`, im Aufgabentext gesagt; `mistakes` ohne Makron) oder `mode: choice` (KNG); die Übersetzung darf das Lückenwort nicht verraten | Stelle | Seite `getrennt-und-doch-zusammen` |
 | Benennen aus der Datei | `generated` aus `src/data/belege.yaml` (`pick: 1`, `where` auf `seite`; `compare: { choice: b.optionen }`; zwei `mistakes` aus `falsch`/`falschGrund` und `falsch2`/`falschGrund2`; Ablenker sind Fehlvorstellungen: gleiche Endung, Buchstabe mitten im Wort, Buchstabe gegen Laut) | Beleg | `alliteration-paar` |
 | Wo endet das Muster? | `language-task` `mode: gap`: das Wort schreiben, mit dem das Muster aufhört (prüft Verstehen statt Abschreiben) | Stelle | `anapher-ende` |
@@ -162,6 +167,7 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
   - 4,3,2: *appetēbat* (Wikisource) statt *adpetēbat*.
   - 1,3,5: *Pennās* (Wikisource) statt *pinnās*.
   - 1,30,1: *Rāna in palūde* (Wikisource) statt *Rana e palude*.
+  - 2,7,5: *tintinnābulum* (Wikisource) statt *tintinabulum*.
   - 1,4,7: gekürzt ohne *adeō*, als „gekürzt“ gekennzeichnet.
   Zeilenzählung nach Wikisource.
 - Phaedrus' Angaben: Prolog Buch 1 (*versibus senariis*, Aesop als Quelle), Titel *Phaedri Augusti liberti*.
@@ -184,6 +190,7 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
 
 ## Rules learned from mistakes
 
+- Keine Aufgabe auf einer strittigen Grenze (Inhaltswort zwischen zwei gleichen Anlauten) – Creator zur Musterseite.
 - Kein „falsches“ Beispiel, das nach der eigenen Definition auch richtig sein kann (*quem … quem* in 1,4: Glieder
   beginnen mit *quem*) – aus der Fachprüfung der Musterseite.
 - Begründung muss stimmen, nicht nur das Ergebnis: *ad* zählt als kleines Wort gar nicht mit (nicht „zu weit weg“).

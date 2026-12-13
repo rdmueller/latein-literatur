@@ -6,7 +6,7 @@ scope: |
   Die Seite erklärt, was ein Stilmittel ist, und führt zwei Stilmittel ein, die mit Wiederholung arbeiten. Gleicher
   Anlaut (Alliteration): Mindestens zwei Inhaltswörter (Substantive, Verben, Adjektive, Adverbien) in enger Folge
   beginnen mit demselben Laut; kleine Wörter wie Präpositionen (in, ad), Bindewörter (et) oder nōn dürfen dazwischen
-  stehen. Es zählt der erste Laut nach der Schulaussprache (c wie k, v wie w, qu wie kw), nicht ein Buchstabe in der
+  stehen. Es zählt der erste Laut in der Aussprache dieser Apps (c wie k, v wie w, qu wie kw), nicht ein Buchstabe in der
   Mitte und nicht die Endung. Beispiel: vēritātis vīribus (Phaedrus 1,1,9, die Kraft der Wahrheit). Gleicher Anfang
   (Anapher): Dasselbe Wort steht am Anfang aufeinanderfolgender Sätze, Verse oder Glieder; ein Glied ist ein Satz oder
   Satzteil, der mit einem anderen gleich gebaut ist. Beispiele: Tū … tū … (Phaedrus 3,8,15–16, ein Vater zu Sohn und
@@ -40,7 +40,7 @@ blocks:
             info: vēritātis endet auf -tis, vīribus auf -bus.
           - text: Sie beginnen mit demselben Laut.
             correct: true
-            info: Beide beginnen mit v, in der Schulaussprache wie ein deutsches w.
+            info: Beide beginnen mit v, gesprochen wie ein deutsches w.
         explanation: Zwei Nachbarwörter beginnen mit demselben Laut, einem w.
   - type: section
     id: erklaerung
@@ -60,8 +60,9 @@ blocks:
           Buchstabe fett: **v**ēritātis, **v**īribus.
       - type: text
         text: |
-          Der erste Laut eines Wortes heißt **Anlaut** (in der Markierung fett). Es zählt die Schulaussprache: c wie k,
-          v wie w, qu wie kw. Der **gleiche Anlaut (Alliteration)** braucht **Inhaltswörter**: Substantive, Verben,
+          Der erste Laut eines Wortes heißt **Anlaut** (in der Markierung fett). Es zählt die Aussprache, die du in
+          diesen Apps lernst: c = k, v = w, qu = kw ([Aussprache](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/aussprache/)).
+          Der **gleiche Anlaut (Alliteration)** braucht **Inhaltswörter**: Substantive, Verben,
           Adjektive, Adverbien. Kleine Wörter (*in*, *ad*, *et*, *nōn*) dürfen dazwischen stehen, ein anderes
           Inhaltswort nicht.
       - type: definition
@@ -122,7 +123,6 @@ blocks:
         languages: { source: de, target: la }
         entries:
           - { target: vulpēs, forms: [vulpis], gender: f, source: der Fuchs }
-          - { target: vīnea, forms: [vīneae], gender: f, source: die Weinlaube }
           - { target: ūva, forms: [ūvae], gender: f, source: die Traube }
           - { target: "saliēns", source: springend }
           - { target: "summīs vīribus", source: mit allen Kräften }
@@ -135,6 +135,7 @@ blocks:
           - { target: "affirmāre, affirmō", source: behaupten }
           - { target: grāculus, forms: [grāculī], gender: m, source: die Dohle }
           - { target: "zōna", forms: [zōnae], gender: f, source: der Gürtel (darin trug man Geld) }
+          - { target: subdolus, source: hinterlistig }
   - type: section
     id: uebung
     title: Übung
@@ -154,11 +155,11 @@ blocks:
             info: "vulpēs und vīderat stehen direkt nebeneinander und beginnen beide mit v, gesprochen w."
         explanation: Richtig ist vulpēs vīderat – zwei Inhaltswörter in enger Folge mit demselben ersten Laut.
       - type: true-false
-        id: alliteration-abstand
-        text: "In Famē coācta vulpēs altā in vīneā („Vom Hunger getrieben, [griff] der Fuchs in einer hohen Weinlaube [nach einer Traube]“, Phaedrus 4,3,1) bilden vulpēs und vīneā einen gleichen Anlaut (Alliteration)."
+        id: alliteration-endung
+        text: "In verbīs subdolīs („mit hinterlistigen Worten“, Phaedrus 1,13,1) steht ein gleicher Anlaut (Alliteration), denn beide Wörter enden auf -īs."
         answer: false
-        hint: Zähle, welche Wörter zwischen vulpēs und vīneā stehen. Sind alle davon kleine Wörter?
-        explanation: "Zwischen vulpēs und vīneā steht altā, ein Inhaltswort. Darum stehen die beiden nicht in enger Folge."
+        hint: Schau auf den ersten Laut von verbīs und von subdolīs. Ist er gleich?
+        explanation: "verbīs beginnt mit v, subdolīs mit s. Eine gleiche Endung ist kein gleicher Anlaut."
       - type: vue-component
         id: alliteration-markieren
         component: Markieren
