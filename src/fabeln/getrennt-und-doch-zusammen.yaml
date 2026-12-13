@@ -1,0 +1,263 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Weit getrennt und doch zusammen
+description: "Sperrung (Hyperbaton) mit der KNG-Regel erkennen und eine Auslassung (Ellipse) ergänzen."
+competencies: [stilmittel-satzbau]
+scope: |
+  Die Seite führt zwei Stilmittel des Satzbaus ein. Sperrung (Hyperbaton): Wörter, die nach KNG (Kasus, Numerus,
+  Genus) zusammengehören, stehen durch andere Wörter getrennt, z. B. turbulentam … aquam (Phaedrus 1,1,5–6) und
+  Pērās … duās (Phaedrus 4,10,1). Mit der KNG-Regel findet man, was zusammengehört. Auslassung (Ellipse): ein leicht
+  ergänzbares Wort fehlt, oft est oder sunt, z. B. longēque īnferior agnus [stābat] (Phaedrus 1,1,3) und dubiā [rē]
+  [est] fugāx (Phaedrus 5,2,15). Ein Subjekt, das nur in der Verbendung steckt (vīdit, er sah), ist keine Ellipse;
+  das ist im Lateinischen normal. Die übrigen drei Stilmittel des Bausteins (Gleichlauf, Überkreuzstellung,
+  Dreierfigur) kommen auf der nächsten Seite. Die Wirkung wird auf der letzten Seite des Kapitels geübt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist trüb?
+    blocks:
+      - type: text
+        text: |
+          **Ella:** Der Wolf sagt zum Lamm: *Cūr turbulentam fēcistī mihi aquam bibentī?* Ich weiß, dass *turbulentam*
+          „trüb“ heißt. Aber was genau ist trüb?
+
+          Nach dieser Seite kannst du zwei Stilmittel des Satzbaus erkennen. Dabei hilft dir die KNG-Regel, die du
+          schon kennst.
+      - type: single-choice
+        id: hyperbaton-einstieg
+        text: Zu welchem Wort gehört turbulentam (Akkusativ Singular, feminin)?
+        options:
+          - text: "zu mihi (mir)"
+            correct: false
+            info: mihi ist Dativ. Kasus und Genus passen nicht.
+          - text: "zu aquam (das Wasser)"
+            correct: true
+            info: aquam ist Akkusativ Singular, feminin – wie turbulentam.
+          - text: "zu fēcistī (du hast gemacht)"
+            correct: false
+            info: fēcistī ist ein Verb. Ein Adjektiv richtet sich nach einem Substantiv.
+        explanation: turbulentam und aquam stimmen in Kasus, Numerus und Genus überein, stehen aber weit auseinander.
+  - type: section
+    id: erklaerung
+    title: Getrennt, ergänzt
+    blocks:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-truebes-wasser
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,5–6 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,5–6: *„Cūr“ inquit „turbulentam fēcistī mihi / aquam bibentī?“* – „‚Warum‘, sagte er,
+          ‚hast du mir das Wasser trüb gemacht, während ich trinke?‘“ Markiert als Sperrung (Hyperbaton), braun, Bogen
+          darüber, Zahl 1: **turbulentam** und **aquam**.
+      - type: text
+        text: |
+          *turbulentam* und *aquam* gehören nach KNG zusammen, aber drei Wörter stehen dazwischen. Das heißt
+          **Sperrung (Hyperbaton)**. Das Substantiv kann auch vorn stehen:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: saecke-sperrung
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 4,10,1 (Die zwei Säcke); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 4,10,1: *Pērās imposuit Iuppiter nōbīs duās:* – „Zwei Säcke hat Jupiter uns auferlegt:“.
+          Markiert als Sperrung (Hyperbaton), Zahl 1: **Pērās** am Anfang und **duās** am Ende der Zeile.
+      - type: definition
+        term: Sperrung (Hyperbaton)
+        explanation: Wörter, die nach KNG zusammengehören, stehen durch andere Wörter getrennt.
+      - type: text
+        text: |
+          Manchmal fehlt ein Wort, das man leicht ergänzen kann. Phaedrus sagt *stābat* nur einmal, für den Wolf; beim
+          Lamm denkt man es mit:
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: wolf-auslassung
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 1,1,2–3 (Wolf und Lamm); Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 1,1,2–3: *Superior stābat lupus, / longēque īnferior agnus [stābat].* – „Weiter oben stand
+          der Wolf, weit unterhalb [stand] das Lamm.“ Markiert als Auslassung (Ellipse), grau, in eckigen Klammern und
+          gestrichelt: das ergänzte **stābat**.
+      - type: text
+        text: "Am häufigsten fehlt est oder sunt. Hier fehlen sogar zwei Wörter:"
+      - type: vue-component
+        component: LupenText
+        props:
+          stelle: feigling-auslassung
+          stellen: { data: stellen }
+          karten: { data: kartei }
+          unterschrift: "Phaedrus, Fabeln 5,2,15; Übersetzung: eigene"
+          legende: Legende
+        nojs: |
+          Phaedrus, Fabeln 5,2,15: *Quī rē secundā fortis est, dubiā [rē] [est] fugāx.* – „(gesagt über den,) der in
+          günstiger Lage tapfer ist, in unsicherer [Lage] zur Flucht bereit [ist].“ Markiert als Auslassung (Ellipse):
+          die ergänzten Wörter **rē** und **est**.
+      - type: definition
+        term: Auslassung (Ellipse)
+        explanation: Ein leicht ergänzbares Wort fehlt, oft est oder sunt.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Bei der Sperrung prüfst du mit **KNG**, welche Wörter zusammengehören; das gleiche Ende allein reicht nicht.
+              Ein Subjekt, das nur in der Verbendung steckt (*vīdit* – er sah), ist **keine** Auslassung: Das ist im
+              Lateinischen normal.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: rūgōsus, source: runzlig }
+          - { target: pellis, forms: [pellis], gender: f, source: die Haut }
+          - { target: "īnflāre, īnflō", source: aufblasen }
+          - { target: "rumpere, rumpō, rūpī, ruptum", source: platzen lassen; ruptus geplatzt }
+          - { target: corpus, forms: [corporis], gender: n, source: der Körper }
+          - { target: celsus, source: hoch }
+          - { target: "residēre, resideō", source: sitzen }
+          - { target: arbor, forms: [arboris], gender: f, source: der Baum }
+          - { target: dolōsus, source: listig }
+          - { target: avidus, source: gierig }
+          - { target: dēns, forms: [dentis], gender: m, source: der Zahn }
+          - { target: proprius, source: eigen }
+          - { target: vitium, forms: [vitiī], gender: n, source: der Fehler }
+          - { target: tergum, forms: [tergī], gender: n, source: der Rücken }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: language-task
+        id: hyperbaton-kng
+        task: Wähle die Form, die nach KNG zum gesperrten Adjektiv passt.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: "Er blies seine runzlige Haut auf. (Frosch und Rind, Phaedrus 1,24,4)"
+            target: "rūgōsam īnflāvit [pellem]"
+            distractors: [[pellis, pellēs]]
+            mistakes:
+              - answer: pellis
+                message: rūgōsam ist Akkusativ Singular. Steht pellis im selben Kasus?
+              - answer: pellēs
+                message: rūgōsam ist Singular. Passt der Numerus von pellēs?
+          - source: "Er lag mit geplatztem Körper da. (Phaedrus 1,24,10)"
+            target: "ruptō iacuit [corpore]"
+            distractors: [[corpus, corporis]]
+            mistakes:
+              - answer: corpus
+                message: ruptō ist Ablativ. In welchem Kasus steht corpus?
+              - answer: corporis
+                message: corporis ist Genitiv. Welcher Kasus passt zu ruptō?
+      - type: vue-component
+        id: hyperbaton-markieren
+        component: Markieren
+        props:
+          aufgaben:
+            - aufgabe: Tippe die zwei Wörter an, die die Sperrung (Hyperbaton) bilden.
+              stelle: Phaedrus 1,13,4
+              woerter: [comēsse, "vellet,", celsā, residēns, arbore]
+              deutsch: "(als der Rabe den Käse) fressen wollte, während er auf einem hohen Baum saß"
+              loesung: [2, 4]
+              fehler:
+                - woerter: [2, 3]
+                  meldung: celsā ist Ablativ Singular feminin, residēns passt nicht dazu. Welches Substantiv weiter hinten passt nach KNG?
+            - aufgabe: Tippe die zwei Wörter an, die die Sperrung (Hyperbaton) bilden.
+              stelle: Phaedrus 1,13,11
+              woerter: [Dolōsa, vulpēs, avidīs, rapuit, dentibus.]
+              deutsch: "Der listige Fuchs schnappte ihn [den Käse] mit gierigen Zähnen."
+              loesung: [2, 4]
+              fehler:
+                - woerter: [0, 1]
+                  meldung: Dolōsa und vulpēs gehören zusammen, stehen aber direkt nebeneinander. Wo steht ein Wort dazwischen?
+            - aufgabe: Tippe die zwei Wörter an, die die Sperrung (Hyperbaton) bilden.
+              stelle: Phaedrus 4,10,2
+              woerter: [Propriīs, replētam, vitiīs, post, tergum, dedit]
+              deutsch: "Den [Sack], gefüllt mit den eigenen Fehlern, hat er uns hinter den Rücken gegeben."
+              loesung: [0, 2]
+              fehler:
+                - woerter: [3, 4]
+                  meldung: post tergum ist eine Ortsangabe und steht zusammen. Welches Adjektiv im Ablativ Plural ist von seinem Substantiv getrennt?
+          zuWenig: Eine Sperrung hat zwei Teile. Welches Wort gehört nach KNG zum angetippten?
+          zuViel: Mindestens ein angetipptes Wort gehört nach KNG nicht dazu. Prüfe Kasus, Numerus und Genus.
+          nichts: Tippe zuerst die zwei Wörter an, die nach KNG zusammengehören und getrennt stehen.
+          auswahl: "Gewählt: {woerter}"
+          keine: Noch kein Wort gewählt.
+        examples:
+          accepted:
+            - { answer: [2, 4], seed: 1 }
+            - { answer: [4, 2], seed: 2 }
+            - { answer: [0, 2], seed: 3 }
+          rejected:
+            - { answer: [2, 3], seed: 1 }
+            - { answer: [0, 1], seed: 2 }
+            - { answer: [3, 4], seed: 3 }
+      - type: true-false
+        id: ellipse-subjekt
+        text: "In vīdit (er sah) fehlt das Subjekt. Das ist eine Auslassung (Ellipse)."
+        answer: false
+        hint: Steckt „er“ vielleicht schon in der Endung von vīdit?
+        explanation: Das Subjekt steckt in der Verbendung -it. Das ist im Lateinischen normal, keine Ellipse.
+      - type: single-choice
+        id: ellipse-ergaenzen
+        text: "Frosch und Rind (Phaedrus 1,24,8): Der Frosch fragt, wer größer sei. Illī dīxērunt bovem – „Sie sagten: das Rind.“ Was muss man im Lateinischen ergänzen?"
+        options:
+          - text: "nōn esse (sei nicht)"
+            correct: false
+            info: Dann würden die Kinder sagen, das Rind sei nicht da. Sie antworten aber auf die Frage, wer größer sei.
+          - text: "bibere (trinken)"
+            correct: false
+            info: Vom Trinken ist in der Frage keine Rede.
+          - text: "maiōrem esse (sei größer)"
+            correct: true
+            info: Die Frage war, wer größer sei. Die Antwort lässt das leicht Ergänzbare weg.
+        explanation: Aus der Frage ergänzt man leicht, was fehlt.
+      - type: multiple-choice
+        id: hyperbaton-erkennen
+        text: In welchen Stellen steht eine Sperrung (Hyperbaton)? Wähle alle passenden.
+        options:
+          - text: "summīs saliēns vīribus (Phaedrus 4,3,2) – „mit allen Kräften springend“"
+            correct: true
+            info: summīs und vīribus sind beide Ablativ Plural; saliēns steht dazwischen.
+          - text: "lacerat iniūstā nece (Phaedrus 1,1,13) – „er zerreißt es in einem ungerechten Tod“"
+            correct: false
+            info: iniūstā und nece gehören zusammen, stehen aber direkt nebeneinander.
+          - text: "tācta invidiā tantae magnitūdinis (Phaedrus 1,24,3) – „gepackt vom Neid auf so große Größe“"
+            correct: false
+            info: tantae und magnitūdinis gehören zusammen und stehen nebeneinander.
+        explanation: Nur bei summīs … vīribus trennt ein anderes Wort, was nach KNG zusammengehört.
+  - type: section
+    id: kartei
+    title: Deine Kartei
+    blocks:
+      - type: text
+        text: "★ neu auf dieser Seite, ✓ schon gesammelt, gestrichelt: kommt auf den nächsten Seiten."
+      - type: vue-component
+        component: Kartei
+        props:
+          karten: { data: kartei }
+          neu: [hyperbaton, ellipse]
+          bisher: [lehre, alliteration, anapher, antithese, klimax, metapher]
+          stand: "{neu} Karten neu, {gesammelt} schon gesammelt, {leer} noch leer"
+          labelNeu: neu
+          labelGesammelt: gesammelt
+          labelLeer: noch leer
+        nojs: |
+          Deine Stilmittel-Kartei: neu auf dieser Seite sind **Sperrung (Hyperbaton)** und **Auslassung (Ellipse)**.
+          Schon gesammelt: Lehre vorn oder hinten (Promythion, Epimythion), Gleicher Anlaut (Alliteration), Gleicher
+          Anfang (Anapher), Gegensatz (Antithese), Steigerung (Klimax), Bildlicher Ausdruck (Metapher). Noch leer:
+          Gleichlauf (Parallelismus), Überkreuzstellung (Chiasmus), Dreierfigur (Trikolon).
+      - type: text
+        text: |
+          **Jonas:** Bei den zwei Säcken (*Pērās … duās*) geht es weiter: Die beiden nächsten Zeilen sind fast gleich
+          gebaut. Das schauen wir uns auf dem nächsten Plakat an.

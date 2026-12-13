@@ -342,3 +342,66 @@
         - w: causam
         - w: intulit.
       deutsch: "Da brachte der Räuber [der Wolf], von seinem gierigen Rachen getrieben, einen Grund für einen Streit vor."
+- id: wolf-truebes-wasser
+  stelle: Phaedrus 1,1,5–6
+  zeilen:
+    - woerter:
+        - w: "„Cūr“"
+        - w: inquit
+        - w: "„turbulentam"
+          m: hyperbaton
+          g: "1"
+        - w: fēcistī
+        - w: mihi
+      deutsch: "„Warum“, sagte er, „hast du mir das Wasser trüb gemacht,"
+    - woerter:
+        - w: aquam
+          m: hyperbaton
+          g: "1"
+        - w: "bibentī?“"
+      deutsch: "während ich trinke?“"
+- id: saecke-sperrung
+  stelle: Phaedrus 4,10,1
+  zeilen:
+    - woerter:
+        - w: Pērās
+          m: hyperbaton
+          g: "1"
+        - w: imposuit
+        - w: Iuppiter
+        - w: nōbīs
+        - w: "duās:"
+          m: hyperbaton
+          g: "1"
+      deutsch: "Zwei Säcke hat Jupiter uns auferlegt:"
+- id: wolf-auslassung
+  stelle: Phaedrus 1,1,2–3
+  zeilen:
+    - woerter:
+        - w: Superior
+        - w: stābat
+        - w: "lupus,"
+      deutsch: "Weiter oben stand der Wolf,"
+    - woerter:
+        - w: longēque
+        - w: īnferior
+        - w: agnus
+        - w: stābat
+          m: ellipse
+      deutsch: "weit unterhalb [stand] das Lamm."
+- id: feigling-auslassung
+  stelle: Phaedrus 5,2,15
+  zeilen:
+    - woerter:
+        - w: Quī
+        - w: rē
+        - w: secundā
+        - w: fortis
+        - w: "est,"
+        - w: dubiā
+        - w: rē
+          m: ellipse
+        - w: est
+          m: ellipse
+        - w: fugāx.
+      deutsch: "(gesagt über den,) der in günstiger Lage tapfer ist, in unsicherer [Lage] zur Flucht bereit [ist]."

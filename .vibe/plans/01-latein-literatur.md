@@ -355,7 +355,7 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
 - [x] Wiederholungsseite fabeln/das-brauchst-du (Textsorten, Gliedern, Deuten, KNG) bauen
 - [x] Seite fabeln/fabel (Tiere mit einer Lehre: Promythion, Epimythion, Wirkungs-Lupe) bauen
 - [x] Seite fabeln/gegensatz-und-bild (Antithese, Klimax, Metapher) bauen
-- [ ] Seite fabeln/getrennt-und-doch-zusammen (Hyperbaton über KNG, Ellipse) bauen
+- [x] Seite fabeln/getrennt-und-doch-zusammen (Hyperbaton über KNG, Ellipse) bauen
 - [ ] Seite fabeln/gleich-gebaut (Parallelismus, Chiasmus, Trikolon) bauen
 - [ ] Seite fabeln/wirkung (Wirkung deuten, eigenes Urteil mit open-task und scope) bauen
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
