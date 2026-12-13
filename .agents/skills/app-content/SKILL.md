@@ -36,8 +36,22 @@ Kapitel 2 (später): `erzaehlperspektive-und-leserlenkung`, `rede-und-argumentat
 Kapitel 3 (später): `metrik-grundbegriffe`, `hexameter`, `elegisches-distichon`, `epigramm`, `ovid-und-der-mythos`;
 recap `aussprache-und-betonung` (#528), `griechische-sagen` (#541).
 
-Die Übungs-ids jeder Seite stehen in ihrer Datei; sie beginnen mit dem Kürzel des Stilmittels oder der Seite
-(`alliteration-…`, `anapher-…`, `fabel-…`).
+### Seiten, wie gebaut (Texte in `src/data/stellen.yaml`, Übungs-ids)
+
+| Seite | Erklärung (Stelle-ids) | Übungen |
+|---|---|---|
+| `das-brauchst-du` | – | drei `self-test` (Dialog, Textbeleg, KNG *magnīs saxīs*) |
+| `fabel` | `wolf-lamm-handlung` (1,1,1–13), `wolf-lamm-lehre` (1,1,14–15), Lupen-Tabelle | `fabel-einstieg`, `fabel-promythion` (1,3,1–4), `fabel-lehre-zuordnen` (1,4; 1,5; 1,8; 1,25), `fabel-rede-keine-lehre` (4,3), `fabel-eigene-worte` (4,3), `frosch-rind` + `fabel-lehre-heute` (open-task) |
+| `gleiche-laute` | `wolf-wahrheit` (1,1,9), `geschwister-anapher` (3,8,15–16), `dohle-anapher` (1,3,13–16) | `alliteration-einstieg`, `alliteration-erkennen`, `alliteration-endung`, `alliteration-markieren` (4,3,2; 1,3,5; 5,3,1), `anapher-erkennen`, `anapher-ende` (3,2), `alliteration-paar` (generated, `belege.yaml`) |
+| `gegensatz-und-bild` | `wolf-oben-unten` (1,1,2–3), `frosch-klimax` (selbst gebaut), `caesar-klimax`, `wolf-raeuber` (1,1,3–4) | `antithese-einstieg`, `antithese-markieren` (1,24,1; 1,7,3–4; 3,9,1), `metapher-vergleich`, `metapher-spiegel` (1,4,3), `stilmittel-zuordnen`, `klimax-erkennen` |
+| `getrennt-und-doch-zusammen` | `wolf-truebes-wasser` (1,1,5–6), `saecke-sperrung` (4,10,1), `wolf-auslassung` (1,1,2–3), `feigling-auslassung` (5,2,15) | `hyperbaton-einstieg`, `hyperbaton-kng` (choice), `hyperbaton-markieren` (1,13,4; 1,13,11; 4,10,2), `ellipse-subjekt`, `ellipse-ergaenzen` (1,24,8), `hyperbaton-erkennen` |
+| `gleich-gebaut` | `hund-ueberkreuz` (1,4,1), `saecke-gleichlauf` (4,10,2–3), `simonides-dreierfigur` (4,23,16–17) | `chiasmus-einstieg`, `gleichlauf-gleiche-woerter`, `gleichlauf-erkennen` (1,7,3–4), `ueberkreuz-bauen` (ordering), `satzbau-zuordnen`, `dreierfigur-erkennen` |
+| `wirkung` | `saecke-ganz` (4,10), Deutung A/B | `wirkung-einstieg`, `wirkung-feste-regel`, `wirkung-belege`, `wirkung-zuordnen`, `wirkung-hund` (1,4,1), `wirkung-urteil` (open-task) |
+
+Selbst gebaute Sätze (immer als „selbst gebaut“ gekennzeichnet): *Rāna sē īnflat, magis īnflat, rumpitur.*; *Lupus
+clāmat, minātur, agnum necat.*; *Lupus ut latrō agnum petit.*; *Agnus bibit, lupus bibit.*; *Vulpēs salit, altius
+salit, altissimē salit.*; *Vulpēs salit, cadit, salit.*; *Lupus agnum terret, vulpēs corvum fallit.* / *… fallit corvum
+vulpēs.*; *Vulpēs ūvās petit, imitātur bovem rāna.*; *servī magnīs saxīs mūrum aedificant.*
 
 ## Content structure
 
@@ -127,6 +141,9 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
 | Benennen aus der Datei | `generated` aus `src/data/belege.yaml` (`pick: 1`, `where` auf `seite`; `compare: { choice: b.optionen }`; zwei `mistakes` aus `falsch`/`falschGrund` und `falsch2`/`falschGrund2`; Ablenker sind Fehlvorstellungen: gleiche Endung, Buchstabe mitten im Wort, Buchstabe gegen Laut) | Beleg | `alliteration-paar` |
 | Wo endet das Muster? | `language-task` `mode: gap`: das Wort schreiben, mit dem das Muster aufhört (prüft Verstehen statt Abschreiben) | Stelle | `anapher-ende` |
 | Belege wählen / Musterantwort | `multiple-choice` „Welche Stellen stützen …?“, `open-task` mit Selbstprüfpunkten | Deutung | Seite `wirkung` |
+| Zuordnen | `matching`: Geschichte ↔ lateinische Lehre, Stelle ↔ Stilmittel (mit Vergleich „wie“ als Ablenker-Paar), Stelle ↔ Wirkung | Stellen | `fabel-lehre-zuordnen`, `stilmittel-zuordnen`, `satzbau-zuordnen`, `wirkung-zuordnen` |
+| Muster bauen | `ordering`: die Satzglieder eines Glieds so ordnen, dass eine Überkreuzstellung entsteht | selbst gebauter Satz | `ueberkreuz-bauen` |
+| Eigene Worte, eigenes Urteil | `open-task` (Lehre in eigenen Worten + Beispiel von heute; Stilmittel, Stelle, Wirkung, Urteil) | Fabel | `fabel-lehre-heute`, `wirkung-urteil` |
 
 - Kein Markdown in Übungsfeldern. Beispiele aus Erklärung, Merke oder Kartei nie in einer Übung derselben Seite.
 - Position der richtigen Option über die App wechseln (Optionen werden nicht gemischt).
@@ -139,10 +156,13 @@ pretiōsus, colligō, hic (Pl. hī), rēs.
 - Keine Bilder. Markierte Texte zeigt der eigene Baustein `LupenText`:
   - Daten: `src/data/stellen.yaml`, je Stelle `id`, `stelle` (z. B. „Phaedrus 1,1,9“), `zeilen` (je Zeile `woerter`:
     Liste von `{ w, m?, g? }` – Wort, Marke, Gruppenzeichen – und `deutsch`), optional `quelle`.
-  - Marken (`m`) und ihr Aussehen: `alliteration` (blau, Anlaut fett, gepunktete Linie), `anapher` (orange, Rahmen),
-    `antithese` (violett, doppelte Linie, ⇄), `klimax` (grün, ↗ + Stufenzahl), `metapher` (petrol, Wellenlinie),
-    `hyperbaton` (braun, Bogen + gleiche Zahl), `ellipse` (grau, ergänztes Wort in [ ] gestrichelt),
-    `parallelismus` / `chiasmus` (Glied-Buchstaben a, b hochgestellt), `trikolon` (①②③), `lehre` (Balken links).
+  - Marken (`m`) und ihr Aussehen (wie in `aussehen` der Kartei): `lehre` (Balken links, als `art` der Zeile),
+    `alliteration` (blau, gepunktet, Anlaut fett), `anapher` (orange, Rahmen), `antithese` (violett, doppelt
+    unterstrichen, Zahl je Paar), `klimax` (grün, dick unterstrichen, Stufe 1–3), `metapher` (petrol, wellig),
+    `hyperbaton` (braun, Bogen darüber, gleiche Zahl), `ellipse` (grau, ergänztes Wort in [ ], gestrichelt; das
+    ergänzte Wort steht als eigenes Wort in `woerter`), `parallelismus` (pink, gestrichelt, Buchstaben a b c),
+    `chiasmus` (indigo, unterstrichen, Buchstaben a b), `trikolon` (gold, fett, gepunktet, Zahl 1–3). Ein Wort trägt
+    höchstens eine Marke; für eine andere Sicht auf dieselbe Stelle eine eigene Stelle-id anlegen.
     Farbe und Linie/Form immer zusammen; die Legende unter dem Text zeigt ein Musterwort („Abc“) in der Marke, den
     Namen und `aussehen` aus `kartei.yaml`.
   - Ohne JavaScript: `nojs` gibt den Text mit den Marken in Worten.

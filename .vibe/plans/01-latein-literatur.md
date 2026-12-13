@@ -359,7 +359,7 @@ Karten in der `Kartei`-Liste; `belege.yaml` um neue Belege erweitern. Der Conten
 - [x] Seite fabeln/gleich-gebaut (Parallelismus, Chiasmus, Trikolon) bauen
 - [x] Seite fabeln/wirkung (Wirkung deuten, eigenes Urteil mit open-task und scope) bauen
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
