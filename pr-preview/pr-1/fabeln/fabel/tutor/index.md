@@ -134,10 +134,10 @@ Wörter gewählt?
 - Aufgabe: Was will Phaedrus mit dieser Geschichte sagen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer stärker ist, findet gegen Schwächere immer einen Vorwand. – Der Wolf erfindet einen Grund nach dem anderen; recht hat er nie.
+  - ✓ Mächtige erfinden Vorwände, um Unschuldige zu unterdrücken. – Der Wolf erfindet einen Grund nach dem anderen; recht hat er nie.
   - ✗ Wer im Recht ist, setzt sich am Ende durch. – Das Lamm ist im Recht und wird trotzdem gefressen.
   - ✗ Schwache sollen Starken nicht widersprechen. – Phaedrus tadelt nicht das Lamm, sondern den Wolf.
-- Lösung: Wer stärker ist, findet gegen Schwächere immer einen Vorwand.
+- Lösung: Mächtige erfinden Vorwände, um Unschuldige zu unterdrücken.
 - Erklärung: Die Tiere stehen für Menschen.
 - Link: [../?via=tutor#fabel-einstieg](../?via=tutor#fabel-einstieg)
 
